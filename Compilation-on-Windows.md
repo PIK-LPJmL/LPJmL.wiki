@@ -1,6 +1,13 @@
 # Compilation of LPJmL on a Windows machine
 
+{:toc max_level=3 }
+
+[TOC]
+
 [[_TOC_]]
+
+* auto-gen TOC:
+{:toc}
 
 ## Compiling using nmake in a windows shell
 
