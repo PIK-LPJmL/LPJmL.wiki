@@ -1,0 +1,38 @@
+# LAI
+
+The leaf area index (LAI) measures the leaf area per area ground. The
+leaf area index thus is a measure of how efficiently the plants can
+capture the incoming light. Depending on the architecture, thickness and
+other properties of the leaf, almost all light (i.e. energy) is
+intercepted at an LAI of 3 (e.g. maize) to 5.
+
+The LAI is closely related to the [fpar](fpar) computations based on
+Lambert and Beer’s law  
+
+$`fpar = 1 - \exp (-0.5  \cdot LAI)`$
+
+but this may not be suitable for all crops. It works well for wheat, but
+not for maize.  
+For maize, which basically does not ever reach LAI values of \>5, a
+linear relationship of LAI and fpar has been described,  
+
+$`fpar = 0.2558 \cdot LAI-0.0024`$
+
+![fpar_maize](/uploads/2edc195188bff13f5aac329002adbb4d/fpar_maize.png)
+
+For the phenology of crops, a maximum LAI (LAImax) is prescribed,
+currently at country level, which can vary between 7 (5 for maize) and
+1.
+
+See more details in the
+[calibration](Scripts_for_post-processing#R-script-for-LAI-max-calibration)
+of agricultural production [intensity](intensity). The current
+[calibration](Scripts_for_post-processing#R-script-for-LAI-max-calibration)
+of agricultural production [intensity](intensity) uses a combined calibration
+of LAImax (plant performance, density), [alphaA](alphaA) (homogeneity of
+the stand) and [harvest index](harvest_index) (high-yielding [varieties](varieties) in
+intensely managed stands only).
+
+## See also
+
+\#304
