@@ -6,7 +6,7 @@
 
 ### compiler
 On Windows based systems, you need to have a compiler, e.g. the one
-that comes with the Visual Studio Express. See also [[configure visual studio express](Configure_visual_studio_2015)
+that comes with the Visual Studio Express. See also [configure visual studio express](Configure_visual_studio_2015)
 
 **** have a look at your *LPJROOT/config/Makefile.win32* and make sure
 that the system include and lib directories are specified. The paths below are just (outdated) exmaples, please make sure these are correct for your systems' settings:
