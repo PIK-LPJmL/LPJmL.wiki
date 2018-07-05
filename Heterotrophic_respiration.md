@@ -13,11 +13,11 @@ Taylor,
 
 ### Main function(s)
 
-[littersom.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/soil/littersom.c)
+[littersom.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/soil/littersom.c)
 
 ### Input and parameters
 
-Parameters are defined in [param.par](https://github.com/PIK-LPJmL/LPJmL /blob/master/par/param.par) or [lpjparam.js](https://github.com/PIK-LPJmL/LPJmL /blob/master/par/lpjparam.js) respectively
+Parameters are defined in [param.par](https://github.com/PIK-LPJmL/LPJmL/blob/master/par/param.par) or [lpjparam.js](https://github.com/PIK-LPJmL/LPJmL/blob/master/par/lpjparam.js) respectively
 
 ### References
 

@@ -97,13 +97,13 @@ FIRE
 
 ## Code
 
-For [src/soil/fire_sum.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/soil/fire_sum.c) have a look at the function [src/lpj/update_daily.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/lpj/update_daily.c) look for
+For [src/soil/fire_sum.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/soil/fire_sum.c) have a look at the function [src/lpj/update_daily.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/lpj/update_daily.c) look for
 setting.fire==FIRE.
 
 
 
 
-For [src/soil/fire.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/soil/fire_prob.c) have a look at the function [src/lpj/annual_natural.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/lpj/annual_natural.c) look for
+For [src/soil/fire.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/soil/fire_prob.c) have a look at the function [src/lpj/annual_natural.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/lpj/annual_natural.c) look for
 setting.fire==FIRE.
 
 ## Output
@@ -116,7 +116,7 @@ Number of fires (nfire)
 Burnt area (burntarea) in ha  
 Fire return interval (firef) as 1/fraction of grid cell burned
 
-Check in source:trunk/par/outputvars.par [par/outputvars.par](https://github.com/PIK-LPJmL/LPJmL /blob/master/par/outputvars.par) all the possible outputs.
+Check in source:trunk/par/outputvars.par [par/outputvars.par](https://github.com/PIK-LPJmL/LPJmL/blob/master/par/outputvars.par) all the possible outputs.
 
 
 

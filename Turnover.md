@@ -4,7 +4,7 @@
 
 Each living tissue of trees and grass (leafs, fine roots, sapwood) is
 assigned a PFT specific tissue turnover time (Schoettle Fahey, 1994; to
-find in [pft.par](https://github.com/PIK-LPJmL/LPJmL /tree/master/par/pft.par). The reciprocal of these values gives
+find in [pft.par](https://github.com/PIK-LPJmL/LPJmL/tree/master/par/pft.par). The reciprocal of these values gives
 the fraction of tissue that dies each year. This fraction is either
 transferred into the above/below ground litter pools (dead leafs and
 fine root) or from living sapwood into dead heartwood. The following
@@ -36,9 +36,9 @@ hm_ind_new = new heartwood mass pool for current simulation year
 hm_ind_old = old heartwood mass pool of last simulation year  
 rm_ind_new = new fine root mass pool for current simulation year  
 rm_ind_old = old fine root mass pool of last simulation year  
-t_leaf = leaf turnover time; in [pft.par](https://github.com/PIK-LPJmL/LPJmL /tree/master/par/pft.par)
-t_sapwood = sapwood turnover time; in [pft.par](https://github.com/PIK-LPJmL/LPJmL /tree/master/par/pft.par)
-t_fineroot = fine root turnover time; in [pft.par](https://github.com/PIK-LPJmL/LPJmL /tree/master/par/pft.par)
+t_leaf = leaf turnover time; in [pft.par](https://github.com/PIK-LPJmL/LPJmL/tree/master/par/pft.par)
+t_sapwood = sapwood turnover time; in [pft.par](https://github.com/PIK-LPJmL/LPJmL/tree/master/par/pft.par)
+t_fineroot = fine root turnover time; in [pft.par](https://github.com/PIK-LPJmL/LPJmL/tree/master/par/pft.par)
 nind = individual density of PFT
 
 ## t_leaf, leaf longevity and connections to phenology in LPJmL:
@@ -91,11 +91,11 @@ a very short time!!!
 
 ### Main function(s)
 
-[turnover_grass.c](https://github.com/PIK-LPJmL/LPJmL /tree/master/src/grass/turnover_grass.c) and [turnover_tree.c](https://github.com/PIK-LPJmL/LPJmL /tree/master/src/tree/turnover_tree.c) 
+[turnover_grass.c](https://github.com/PIK-LPJmL/LPJmL/tree/master/src/grass/turnover_grass.c) and [turnover_tree.c](https://github.com/PIK-LPJmL/LPJmL/tree/master/src/tree/turnover_tree.c) 
 
 ### Input and parameters
 
-Parameters are defined in [pft.par](https://github.com/PIK-LPJmL/LPJmL /tree/master/par/pft.par)
+Parameters are defined in [pft.par](https://github.com/PIK-LPJmL/LPJmL/tree/master/par/pft.par)
 
 ## See Also
 

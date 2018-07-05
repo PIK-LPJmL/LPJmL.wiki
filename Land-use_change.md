@@ -16,8 +16,8 @@ irrigated and rainfed to prevent that irrigation water from irrigated stands is 
 
 Spatial units in LPJmL are grid-cells (dependent on spatial resolution
 of [inputs](Model_and_data_documentation#model-evaluation-and-data-io), which can be separated into [stands](stands) with specific land use ([crops](Crop_functional_types), [managed grassland](Pastures_and_meadows), [natural](natural), [bioenergy](bioenergy)) and irrigation
-(yes/no). The core of the land-use change routine is at [landusechange.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/landuse/landusechange.c) adding up all the crop- and irrigation specific land use fractions to total cropland and total grassland. Total agricultural land cannot exceed 100% of the land, sequential cropping systems are covered by
-[multiple cropping](multiple_cropping) systems. Natural land fraction is increased/decreased accordingly. Land use data is read with [landuse.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/landuse/landuse.c)
+(yes/no). The core of the land-use change routine is at [landusechange.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/landuse/landusechange.c) adding up all the crop- and irrigation specific land use fractions to total cropland and total grassland. Total agricultural land cannot exceed 100% of the land, sequential cropping systems are covered by
+[multiple cropping](multiple_cropping) systems. Natural land fraction is increased/decreased accordingly. Land use data is read with [landuse.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/landuse/landuse.c)
 
 To make room for agricultural land, natural-vegetation land is liberated
 via [reclaim_land](reclaim_land).  
@@ -26,15 +26,15 @@ All liberated cropland is assigned to irrigation-specific
 At the crop-specific [sowing dates](sowing_dates), the corresponding fraction is
 extracted from the setaside (copying all stand-specifics) after harvest,
 the crop-specific stands are returned to the corresponding setaside
-(irrigated/non-irrigated) stand and soil pools are mixed: [setaside.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/landuse/setaside.c)
+(irrigated/non-irrigated) stand and soil pools are mixed: [setaside.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/landuse/setaside.c)
 
 Sowing dates are determined by as described in Waha et al. and if
 sowing dates are reached in the daily loop in  
-[iterateyear.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/lpj/iterateyear.c)  
-[iterateyear_river.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/lpj/iterateyear_river.c)  
+[iterateyear.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/lpj/iterateyear.c)  
+[iterateyear_river.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/lpj/iterateyear_river.c)  
 land is cultivated and sown.c  
-[sowing.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/landuse/sowing.c)  
-[cultivate.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/landuse/sowing.c)  
+[sowing.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/landuse/sowing.c)  
+[cultivate.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/landuse/sowing.c)  
 
 
 ## Technical Note
@@ -43,16 +43,16 @@ Land-use settings can be any of the following: off (simulation with
 natural vegetation only), annually prescribed (default), constant, or
 allcrops (forcing all crops and all irrigation schemes everywhere). This
 is specified in  
-[lpjml.conf](https://github.com/PIK-LPJmL/LPJmL /blob/master/lpjml.conf)  
+[lpjml.conf](https://github.com/PIK-LPJmL/LPJmL/blob/master/lpjml.conf)  
 with the pre-compiler flag  
 \#define WITH\_LANDUSE  
 with the arguments
 
-  - 1 (default, annually prescribed data from [input](https://github.com/PIK-LPJmL/LPJmL /wikis/Model_and_data_documentation#model-evaluation-and-data-io) file)
+  - 1 (default, annually prescribed data from [input](https://github.com/PIK-LPJmL/LPJmL/wikis/Model_and_data_documentation#model-evaluation-and-data-io) file)
   - CONST_LANDUSE (or 3, constant land-use pattern in time, year for
     land-use pattern fixation is hard-coded in
-    [iterate.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/lpj/iterate.c) to the year 2000, but ideally this
-    could be specified in [param.par](https://github.com/PIK-LPJmL/LPJmL /blob/master/par/param.par), see \#764)
+    [iterate.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/lpj/iterate.c) to the year 2000, but ideally this
+    could be specified in [param.par](https://github.com/PIK-LPJmL/LPJmL/blob/master/par/param.par), see \#764)
   - ALL_CROPS (or 4, forces all crops/management types everywhere,
     standard application for generating data for the project:magpie
     model)

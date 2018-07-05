@@ -1,6 +1,6 @@
 # Time loop over the years
 
-Time loop over `tstart` to `tend` with in [iterate.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/lpj/iterate.c):
+Time loop over `tstart` to `tend` with in [iterate.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/lpj/iterate.c):
 
 ```ruby
     iterate()
@@ -19,7 +19,7 @@ Time loop over `tstart` to `tend` with in [iterate.c](https://github.com/PIK-LPJ
 ```
 
   
-Yearly update of LPj grid in [iterateyear.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/lpj/iterateyear.c):
+Yearly update of LPj grid in [iterateyear.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/lpj/iterateyear.c):
 
 ```ruby
     iterateyear()

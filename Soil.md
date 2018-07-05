@@ -17,13 +17,13 @@ Each [stand](stand) in each [Grid_cells](Grid_cells) has a separate
 soil, i.e. it has it’s own [the soil water routine](water balance)
 and [carbon pools](carbon_pools). There are routines to consistently transfer
 water and carbon under [land-use change](land-use_change), e.g.
-[src/soil/copysoil.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/soil/copysoil.c) and
-[src/landuse/reclaim_land.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/landuse/reclaim_land.c). 
+[src/soil/copysoil.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/soil/copysoil.c) and
+[src/landuse/reclaim_land.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/landuse/reclaim_land.c). 
 Soil has 6 layers, of which 5 are hydrologically active (i.e. where soil
 water dynamcis are computed) and the *BOTTOMLAYER* is only a large
 [heat capacity](heat_capacity) reservoir.  
 The evaporation layer depth is currently set to 300mm in
-[src/soil/waterbalance.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/soil/waterbalance.c) but we also reduced that
+[src/soil/waterbalance.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/soil/waterbalance.c) but we also reduced that
 value to sometimes 10mm for some AgMIP sites to better match
 observations. A better relationship to soil texture and soil organic
 matter content (capilar rise) would be desirable.  
@@ -41,7 +41,7 @@ via [soil code](soil codes) (classes), which is a static
 [soil parameter](parameters). The current
 implementation has 12 different soil classes (and one void one) but in
 principle we can define as many soil classes as we want. In that case
-the code is prepared to read a soil class input file with a header, see [src/soil/fopensoilcode.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/soil/fopensoilcode.c) Soil parameters are defined in source:trunk/par/soil\_new.par
+the code is prepared to read a soil class input file with a header, see [src/soil/fopensoilcode.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/soil/fopensoilcode.c) Soil parameters are defined in source:trunk/par/soil\_new.par
 
 ## Technical Note
 

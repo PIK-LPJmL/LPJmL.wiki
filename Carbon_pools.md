@@ -28,7 +28,7 @@ Litter carbon pools are kept on a [stand](Grid_cells) basis.
 vegetation to the litter pool of the same stand. Litter pools are
 [PFT](plant_functional_types) specific for the aboveground part and
 are created with establishment of the corresponding plants.
-[src/soil/addlitter.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/soil/addlitter.c) (Litter pools that have been created
+[src/soil/addlitter.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/soil/addlitter.c) (Litter pools that have been created
 once do continue to exist even if the respective PFTs are not present
 anymore). There is one belowground (bg) litter pool. The aboveground
 (ag) component consists of one litteritem per PFT. The litteritem has a
@@ -38,7 +38,7 @@ pointer to the corresponding
 litter pools that are distinguished by [fuel classes](fuel_classes). See
 source:trunk/include/soil.h  
 Decomposition of soil organic matter (SOM) in the litter pools is
-computed in [src/soil/littersom.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/soil/littersom.c). A linear decay function
+computed in [src/soil/littersom.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/soil/littersom.c). A linear decay function
 is also implemented technically (compile with [pre-compiler
 switch](pre-compiler_switch) *LINEAR_DECAY*), but the default setting has an exponential
 decay function.  
@@ -55,9 +55,9 @@ distribution](http://www.biogeosciences.net/9/565/2012/)
 basis. Litter decomposition feeds carbon into the [atmosphere](atmosphere),
 and slow and fast soil carbon pools. Soil carbon pools are distributed
 over the [soil](soil layers) by layer-specific shift rates, see
-[src/soil/equilsoil.c\#L155](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/soil/equilsoil.c#L155) ff.  
+[src/soil/equilsoil.c\#L155](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/soil/equilsoil.c#L155) ff.  
 Decomposition of soil organic matter (SOM) is computed in
-[src/soil/littersom.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/soil/littersom.c). A linear decay function is also
+[src/soil/littersom.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/soil/littersom.c). A linear decay function is also
 implemented technically (compile with [pre-compiler switch](pre-compiler_switch)
 *LINEAR\_DECAY*), but the default setting has an exponential decay
 function.  

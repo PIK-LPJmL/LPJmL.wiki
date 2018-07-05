@@ -22,8 +22,8 @@ assumed as surface runoff.
 
 In the code, Sibyll also implemented the GREEN_AMPT approach, which she
 considers to be better. However it is commented in the code
-[waterbalance.c (line 121)](https://github.com/PIK-LPJmL/LPJmL /tree/master/src/soil/waterbalance.c\#L121) and
-[waterbalance.c (line 159)](https://github.com/PIK-LPJmL/LPJmL /tree/master/src/soil/waterbalance.c\#L159) because it requires data on
+[waterbalance.c (line 121)](https://github.com/PIK-LPJmL/LPJmL/tree/master/src/soil/waterbalance.c\#L121) and
+[waterbalance.c (line 159)](https://github.com/PIK-LPJmL/LPJmL/tree/master/src/soil/waterbalance.c\#L159) because it requires data on
 duration of rain and rain intensity, which are not available in
 sufficient quality at the global scale. This approach, however, can be
 used for regional applications, where better data may be available.
@@ -117,7 +117,7 @@ the seepage can be assumed as groundwater runoff (output MSEEPAGE).
 
 [Soilwater](Soilwater) describes the routine:
 
-[waterbalance.c](https://github.com/PIK-LPJmL/LPJmL /tree/master/src/soil/waterbalance.c)
+[waterbalance.c](https://github.com/PIK-LPJmL/LPJmL/tree/master/src/soil/waterbalance.c)
 
 ## Technical Note
 

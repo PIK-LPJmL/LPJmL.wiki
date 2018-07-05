@@ -102,7 +102,7 @@ here in Table 1.
 
 ## Technical Note
 
-https://github.com/PIK-LPJmL/LPJmL /blob/master/par/pft.par
+https://github.com/PIK-LPJmL/LPJmL/blob/master/par/pft.par
 
 ## See Also
 

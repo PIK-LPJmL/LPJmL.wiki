@@ -321,13 +321,13 @@ LAI development is prescribed by a sigmoid curve, for which the 2
 turning points $`fphuc`$ and $`flaimaxc`$ and $`fphuk`$ and $`flaimaxk`$ and the
 maximum $`laimax`$ [LAI](LAI) are specified (see [parameter](parameter)).
 Daily LAI increments from this prescribed curve are scaled with the
-daily ratio of supply vs. demand, $`wscal`$, see [phenology_crop.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/crop/phenology_crop.c).
+daily ratio of supply vs. demand, $`wscal`$, see [phenology_crop.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/crop/phenology_crop.c).
 
 ```math
 LAI_{inc}=(lai000 - lai00)\cdot wscal  
 ```
 
-$`wscal`$ is computed in [water_stressed.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/lpj/water_stressed.c). $`lai00`$
+$`wscal`$ is computed in [water_stressed.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/lpj/water_stressed.c). $`lai00`$
 is the theoretical value the LAI curve should have reached on the day
 before and $`lai000`$ is the theoretical value the LAI curve should have
 reached on the current day. If there was water stress on the previous days (i.e.
@@ -341,11 +341,11 @@ are in the cylindrical nodes.
 
 ## Technical Note
 
-For CFT allocation, see [allocation_daily_crop.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/crop/allocation_daily_crop.c) 
+For CFT allocation, see [allocation_daily_crop.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/crop/allocation_daily_crop.c) 
 
-For the functions of CFT-phenology, see [phenology_crop.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/crop/phenology_crop.c)  
-For the definition of the crop variables and parameters, see [crop.h](https://github.com/PIK-LPJmL/LPJmL /blob/master/include/crop.h) (Pftcrop; Pftcroppar)  
-for the settings of parameters values, see [pft.par](https://github.com/PIK-LPJmL/LPJmL /blob/master/par/pft.par)
+For the functions of CFT-phenology, see [phenology_crop.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/crop/phenology_crop.c)  
+For the definition of the crop variables and parameters, see [crop.h](https://github.com/PIK-LPJmL/LPJmL/blob/master/include/crop.h) (Pftcrop; Pftcroppar)  
+for the settings of parameters values, see [pft.par](https://github.com/PIK-LPJmL/LPJmL/blob/master/par/pft.par)
 
 ## Developer(s)
 

@@ -20,15 +20,15 @@ In LPJmL5, with nitrogen, that looks different, of course.
 
 Residues in or out can so far only be specified at the global level.
 There’s a flag in  
-[lpjml.conf|js](https://github.com/PIK-LPJmL/LPJmL /blob/master/lpjml.conf#L138) 
+[lpjml.conf|js](https://github.com/PIK-LPJmL/LPJmL/blob/master/lpjml.conf#L138) 
 that specifies whether residues are in or out.  
 Several things are still hard-coded (and in principle could be moved to
 param.par as well)  
 Whether to burn residues is specified here  
-[lpjml.conf|js](https://github.com/PIK-LPJmL/LPJmL /blob/master/lpjml.conf#L139) 
+[lpjml.conf|js](https://github.com/PIK-LPJmL/LPJmL/blob/master/lpjml.conf#L139) 
 and the fraction to remove is set to 90% by default, see parameter in 
-[par/param.par](https://github.com/PIK-LPJmL/LPJmL /blob/master/par/param.par) 
-and the computation in [src/crop/harvest_crop.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/crop/harvest_crop.c)   
+[par/param.par](https://github.com/PIK-LPJmL/LPJmL/blob/master/par/param.par) 
+and the computation in [src/crop/harvest_crop.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/crop/harvest_crop.c)   
 
 If residues are removed, the [output](output) file pft\_rharvest is filled
 with values.

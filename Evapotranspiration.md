@@ -113,10 +113,10 @@ routine.
 
 ## Technical note
 
-[source:trunk/src/lpj/interception.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/lpj/interception.c)  
-[source:trunk/src/lpj/water_stressed.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/lpj/water_stressed.c)  
-[source:trunk/src/lpj/gp_sum.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/lpj/gp_sum.c)  
-[source:trunk/src/soil/waterbalance.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/soil/waterbalance.c)
+[source:trunk/src/lpj/interception.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/lpj/interception.c)  
+[source:trunk/src/lpj/water_stressed.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/lpj/water_stressed.c)  
+[source:trunk/src/lpj/gp_sum.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/lpj/gp_sum.c)  
+[source:trunk/src/soil/waterbalance.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/soil/waterbalance.c)
 
 ## Developers
 

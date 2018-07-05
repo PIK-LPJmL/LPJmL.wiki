@@ -24,13 +24,13 @@ precipitation and temperature being especially important. Precipitation
 and temperature seasonality of each location are characterized by the
 annual variation coefficients for precipitation (CV <sub>prec</sub>) and
 temperature (CV <sub>temp</sub>), calculated from past monthly climate
-data (Fig. 1, [src/crop/calc_seasonality.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/srcunk/src/crop/calc_seasonality.c)  
+data (Fig. 1, [src/crop/calc_seasonality.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/srcunk/src/crop/calc_seasonality.c)  
 In order to simulate a reasonable global distribution of temperate and
 tropical regions, we assumed temperature seasonality if CV
 <sub>temp</sub> exceeds 0.01. We assume precipitation seasonality if CV
 <sub>prec</sub> exceeds 0.4.
 
-Accordingly, four seasonality types can be distinguished (Fig.2) (see [src/crop/calc_seasonality.c]    (https://github.com/PIK-LPJmL/LPJmL /blob/master/src/crop/calc_seasonality.c)):
+Accordingly, four seasonality types can be distinguished (Fig.2) (see [src/crop/calc_seasonality.c]    (https://github.com/PIK-LPJmL/LPJmL/blob/master/src/crop/calc_seasonality.c)):
 
 1.  no temperature and no precipitation seasonality 
 2.  precipitation seasonality
@@ -149,9 +149,9 @@ FIX\_SDATES: fix sowing dates after year specified in param.par
 
 ### Main function(s)
 
-[src/crop/calc_seasonality.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/crop/calc_seasonality.c)
-[src/crop/sowing_season.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/crop/sowing_season.c) 
-with READ\_SDATES: [src/crop/sowing_prescribe.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/crop/sowing_prescribe.c)
+[src/crop/calc_seasonality.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/crop/calc_seasonality.c)
+[src/crop/sowing_season.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/crop/sowing_season.c) 
+with READ\_SDATES: [src/crop/sowing_prescribe.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/crop/sowing_prescribe.c)
 
 ### Input and parameters
 

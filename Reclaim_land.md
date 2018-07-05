@@ -10,7 +10,7 @@ in the general idea, but has a few caveats technically.
 
 ## Details
 
-The routine [reclaim_land](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/landuse/reclaim_land.c)
+The routine [reclaim_land](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/landuse/reclaim_land.c)
 creates a copy of an existing natural vegetation stand.  
 All vegetation of the to-be-cleared natural stand fraction (which
 becomes a new stand here) will be removed. Technically, it is not even
@@ -46,7 +46,7 @@ adjustments in the subsequent carbon distribution steps:
   - Secondly, a fraction of the remaining vegetation carbon
     (non-harvested tree biomass) is burnt, as specified by the variable
     `image_data->fburnt`, which is passed on from IMAGE.  
-    Technically, [source:trunk/src/landuse/timber_burn.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/landuse/timber_burn.c) actually burns
+    Technically, [source:trunk/src/landuse/timber_burn.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/landuse/timber_burn.c) actually burns
     a fraction of the litter carbon that corresponds to the fraction of
     the vegetation carbon. The burnt litter carbon (which is virtual
     vegetation carbon if you want) is filled by the
@@ -72,5 +72,5 @@ Sibyll Schaphoff, Christoph Müller, Elke Stehfest
 
 ## See Also
 
-[land-use change](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/landuse/landusechange.c), [IMAGE coupling](IMAGE_coupling), [stand](stand), [grid
-cells](https://github.com/PIK-LPJmL/LPJmL /wikis/Grid_cells)
+[land-use change](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/landuse/landusechange.c), [IMAGE coupling](IMAGE_coupling), [stand](stand), [grid
+cells](https://github.com/PIK-LPJmL/LPJmL/wikis/Grid_cells)

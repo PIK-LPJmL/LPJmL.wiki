@@ -44,7 +44,7 @@ Carbon compensation point is determined with the partial pressure of
 oxygen $`pO_2`$ and $`\tau`$: $`\Gamma_* = (pO_2)/(2\tau)`$
 
 $`\tau$ in the code is calculated in
-[photosynthesis.c[(https://github.com/PIK-LPJmL/LPJmL /blob/master/src/lpj/photosynthesis.c) as  
+[photosynthesis.c[(https://github.com/PIK-LPJmL/LPJmL/blob/master/src/lpj/photosynthesis.c) as  
 ```math 
 \tau=\tau_{25}\cdot q10_{\tau}^{(T-25)\cdot 0.1}  
 ``` 

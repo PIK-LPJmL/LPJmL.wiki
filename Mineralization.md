@@ -1,6 +1,6 @@
 # Mineralization of nitrogen
 
-Mineralization of nitrogen follows that of carbon (see [src/soil/littersum.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/soil/littersom.c). First, for each soil layer the
+Mineralization of nitrogen follows that of carbon (see [src/soil/littersum.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/soil/littersom.c). First, for each soil layer the
 fluxes of carbon from the soil into the atmosphere is calculated and the
 respective fluxes of nitrogen go to the soil pools of nitrate and
 ammonia. Then the litter decomposition is calculated.

@@ -27,9 +27,9 @@ Shading mortality is partitioned among woody PFTs in proportion to the
 FPC increment resulting from their biomass increment for that year. The
 same rule is applied for herbaceous plants.
 
-[light.c](https://github.com/PIK-LPJmL/LPJmL /tree/master/src/lpj/light.c),
-[light_tree.c](https://github.com/PIK-LPJmL/LPJmL /tree/master/src/tree/light_tree.c),
-[light_grass.c](https://github.com/PIK-LPJmL/LPJmL /tree/master/src/grass/light\_grass.c)
+[light.c](https://github.com/PIK-LPJmL/LPJmL/tree/master/src/lpj/light.c),
+[light_tree.c](https://github.com/PIK-LPJmL/LPJmL/tree/master/src/tree/light_tree.c),
+[light_grass.c](https://github.com/PIK-LPJmL/LPJmL/tree/master/src/grass/light\_grass.c)
 
 ## See Also
 

@@ -19,7 +19,7 @@ For a detailed description see Sitch et al. 2003
 
 ## Details
 
-In [src/tree/mortality_tree.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/tree/mortality_tree.c) :  
+In [src/tree/mortality_tree.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/tree/mortality_tree.c) :  
 Growth efficiency mortality:  
 
 $`bm_{\delta}=\frac{bm_inc}{nind}-turnover_{ind}`$ 
@@ -40,4 +40,4 @@ if(mtemp\_max\>pft~~<span style="text-align:right;">par</span>~~\>twmax)
 }  
 </code>
 
-Mortality from light competition: in [src/lpj/light.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/lpj/light.c)
+Mortality from light competition: in [src/lpj/light.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/lpj/light.c)

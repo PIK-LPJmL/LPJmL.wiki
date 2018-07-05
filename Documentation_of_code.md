@@ -16,5 +16,5 @@ or without manage land **“lpj.conf”**.
   - Initialization of input data by **initinput** (initclimate, initlanduse, initwateruse, initpopdens).
   - Allocation of grid cell structure by grid= **newgrid** (grid cells are allocated and soil code is read as well as country code and coordinates. Also reads standlist->stand->pftlist from file. If restart filename is set, state of grid cells is recovered from a restart file).
   - Creation of output files by **fopenoutput**.
-  - Main yearly time loop by [iterate (grid)](iterateyear) which calls [iterateyear](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/lpj/iterateyear.c) or [iterateyear_river](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/lpj/iterateyear_river.c).
+  - Main yearly time loop by [iterate (grid)](iterateyear) which calls [iterateyear](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/lpj/iterateyear.c) or [iterateyear_river](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/lpj/iterateyear_river.c).
   - Closing of output by **fcloseoutput**, releasing structures by **freegrid(grid)**, **freeinput** and **freeconfig**.

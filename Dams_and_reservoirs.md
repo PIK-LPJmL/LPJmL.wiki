@@ -146,7 +146,7 @@ with limited or potential irrigation setting.
 
 ### Main function(s)
 
-all functions in https://github.com/PIK-LPJmL/LPJmL /blob/master/src/reservoir/
+all functions in https://github.com/PIK-LPJmL/LPJmL/blob/master/src/reservoir/
 
 ### Input and parameters
 

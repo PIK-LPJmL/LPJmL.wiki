@@ -26,7 +26,7 @@ period\[1\].
 ### Wheat and Rapeseed
 
 A winter cultivar is grown if the winter is not too long and this
-condition is defined in [calc_seasonality.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/crop/calc_seasonality.c)
+condition is defined in [calc_seasonality.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/crop/calc_seasonality.c)
 as:
 
   - northern hemisphere: winter wheat if daily temperatures fall below
@@ -41,7 +41,7 @@ as:
 Phu is calculated:
 
   - for winter wheat/rapeseed (Fig1 and 2, left panel and [phen_variety.c](
-    https://github.com/PIK-LPJmL/LPJmL /blob/master/src/crop/phen_variety.c))
+    https://github.com/PIK-LPJmL/LPJmL/blob/master/src/crop/phen_variety.c))
 
 ```math
 Phu_{winter}    =    max(Phu_{low},-0.1081*(sdate-keyday)^2+3.1633*(sdate-keyday)+Phu_{high})  
@@ -62,7 +62,7 @@ and
 
   - for spring wheat/rapeseed (Fig1 and 2, right panel and
     [phen_variety.c](
-    https://github.com/PIK-LPJmL/LPJmL /blob/master/src/crop/phen_variety.c))
+    https://github.com/PIK-LPJmL/LPJmL/blob/master/src/crop/phen_variety.c))
 
 ```math 
 PHU_{spring} = min(PHU_{low},max(T_{B},T_{A20})*200)  

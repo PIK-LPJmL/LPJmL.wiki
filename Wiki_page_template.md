@@ -14,7 +14,7 @@ preparation, meaning, usage…).
 Refer to references if you have any using footnotes[^1] (syntax is `[^1]`)  or via normal citations.
 
 You can refer to a specific file by using direct URLs. Unlike in redmine, you cannot refer to specific revisions or lines of the file:  
-[source:master/src/crop/calc\_seasonality.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/crop/calc_seasonality.c)  
+[source:master/src/crop/calc\_seasonality.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/crop/calc_seasonality.c)  
 
 You can refer to an issue by using:  
 Issue #12

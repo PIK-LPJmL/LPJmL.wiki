@@ -6,7 +6,7 @@
 
 Intercrops refer to grass grown on the [setaside](setaside) during fallow
 periods. Intercrops can be switched on or off globally only:  
-[lpjml.conf](https://github.com/PIK-LPJmL/LPJmL /blob/master/lpjml.conf#L137)
+[lpjml.conf](https://github.com/PIK-LPJmL/LPJmL/blob/master/lpjml.conf#L137)
 
 ## Developer(s)
 

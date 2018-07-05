@@ -109,9 +109,9 @@ communication structure works in the following way:
 
 ### Main function(s)
 
-https://github.com/PIK-LPJmL/LPJmL /blob/master/src/lpj/initdrain.c  
-https://github.com/PIK-LPJmL/LPJmL /blob/master/src/lpj/drain.c  
-https://github.com/PIK-LPJmL/LPJmL /blob/master/src/lpj/transfer_function.c
+https://github.com/PIK-LPJmL/LPJmL/blob/master/src/lpj/initdrain.c  
+https://github.com/PIK-LPJmL/LPJmL/blob/master/src/lpj/drain.c  
+https://github.com/PIK-LPJmL/LPJmL/blob/master/src/lpj/transfer_function.c
 
 ### Input and parameters
 

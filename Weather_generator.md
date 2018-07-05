@@ -11,8 +11,8 @@ rain is more likely if it also rained yesterday).
 
 ## technical details
 
-[src/climate/prdaily.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/climate/prdaily.c)  
-[src/numeric/interpolate.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/src/numeric/interpolate.c)
+[src/climate/prdaily.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/climate/prdaily.c)  
+[src/numeric/interpolate.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/numeric/interpolate.c)
 
 ## References
 

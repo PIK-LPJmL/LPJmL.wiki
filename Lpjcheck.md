@@ -10,7 +10,7 @@ directories (also that for the restart file) exist.
 
 ## Technical Note
 
-The source code is in [lpjcheck.c](https://github.com/PIK-LPJmL/LPJmL /blob/master/) and it uses
+The source code is in [lpjcheck.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/) and it uses
 some other LPJmL functions and data types, too.  
 To use `lpjcheck` you need to compile LPJmL with `make all`.
 

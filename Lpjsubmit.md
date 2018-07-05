@@ -35,9 +35,9 @@ mainly
 | \-e        | specify where to write the error log to                                                                                                                                                                                                                                                                                                      |
 | ..         |                                                                                                                                                                                                                                                                                                                                              |
 
-[lpjsubmit_intel](https://github.com/PIK-LPJmL/LPJmL /blob/master/bin/lpjsubmit_intel )  
+[lpjsubmit_intel](https://github.com/PIK-LPJmL/LPJmL/blob/master/bin/lpjsubmit_intel )  
 for the cluster at PIK  
-[lpjsubmit_slurm](https://github.com/PIK-LPJmL/LPJmL /blob/master/bin/lpjsubmit_slurm)  
+[lpjsubmit_slurm](https://github.com/PIK-LPJmL/LPJmL/blob/master/bin/lpjsubmit_slurm)  
 
 ## Developer(s)
 
