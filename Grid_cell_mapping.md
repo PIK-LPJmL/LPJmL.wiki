@@ -19,5 +19,3 @@ The cells 31627, 31628, 31817, 31818 and 32021 belong to Kosovo which is
 only partially recognized state and should whether become the ISO code
 of Serbia or the official ISO code of Kosovo (KOS?).
 
-[CountriesToCellsManual.pdf](/uploads/e51e8c3fa03f10be8eab228e5105e4f7/CountriesToCellsManual.pdf)  
-[LPJ_CellBelongingsToCountries.csv](/uploads/ec79099c76fa9c523ed4fd319ddca702/LPJ_CellBelongingsToCountries.csv)
