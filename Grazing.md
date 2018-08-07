@@ -51,7 +51,7 @@ landuse/daily\_grassland.c and landuse/harvest\_stand.c
 1.  **Default = GS\_DEFAULT = 0**  
     This option is the current harvest function. When phenology is
     complete and the biomass increment since the last harvest event
-    exceed 100 g C m<sup>{-2}</sup>, 50% of the leaf biomass is stored in the
+    exceed 100 g C m<sup>-2</sup>, 50% of the leaf biomass is stored in the
     harvest structure. Growing degree days and phenology are set back to
     zero.  
     Results differ slightly because of a change in the allocation
@@ -60,7 +60,7 @@ landuse/daily\_grassland.c and landuse/harvest\_stand.c
     Defined harvest events twice a year. The harvest function
     harvest\_grass\_mowing is nearly the same as for the default but
     leaf biomass is reduced to a stubble height of 5 cm (= 25 g C
-    m<sup>{-2}</sup>). At the moment, the events take place at the first of June
+    m<sup>-2</sup>). At the moment, the events take place at the first of June
     and December. In the long run, these dates should be adapted to
     climatic factors such as farmers use. The seasonality, which is
     computed with the new sowing dates, could give the necessary
@@ -84,16 +84,16 @@ landuse/daily\_grassland.c and landuse/harvest\_stand.c
     \#define MANURE 0.25; // \[-\] 25 % of grazed biomass. The portion
     going to the fast soil litter pool comes from some literature
     estimates.  
-    \#define DEMAND\_COW\_EXT 4000.0; // \[g C day<sup>{-1}</sup>\] Now the same
+    \#define DEMAND\_COW\_EXT 4000.0; // \[g C day<sup>-1</sup>\] Now the same
     for extensive and intensive grazing; corresponds to 8.9 kg DW which
     is in between the observed values of 6 and 12.  
-    \#define STOCKING\_DENSITY\_EXT 0.5; // \[LSU ha<sup>{-1}</sup>\]
+    \#define STOCKING\_DENSITY\_EXT 0.5; // \[LSU ha<sup>-1</sup>\]
     (LiveStockUnit). Stocking densities for both grazing systems are
     rough estimates. These values have to be tested when doing global
     runs.  
     \#define STUBBLE\_HEIGHT\_GRAZING\_EXT 5; // \[g C m<sup>{-2}</sup>\]
     Minimal threshold to start extensive grazing  
-    \#define GRAZING\_STUBLE 5; // \[g C m<sup>{-2}</sup>\] Grazing stops when
+    \#define GRAZING\_STUBLE 5; // \[g C m<sup>-2</sup>\] Grazing stops when
     less than this threshold is left in the leaves 
 4.  **Intensive grazing = GS\_GRAZING\_INT = 3**  
     Here, a lot of cows graze for a short period until there is only
@@ -129,12 +129,12 @@ landuse/daily\_grassland.c and landuse/harvest\_stand.c
     \#define MAX\_ROTATION\_LENGTH 50; // \[days\] Rough estimate when
     usually rotations take 20 to 35 days  
     \#define MIN\_ROTATION\_LENGTH 5; // \[days\] Rough estimate  
-    \#define DEMAND\_COW\_INT 4000.0; // \[g C day$`^{-1}`$\] Now the same
+    \#define DEMAND\_COW\_INT 4000.0; // \[g C day<sup>-1</sup>\] Now the same
     for extensive and intensive grazing; corresponds to 8.9 kg DW which
     is in between the observed values of 6 and 12.  
-    \#define STOCKING\_DENSITY\_INT 1.2; // \[LSU ha$`^{-1}`$\]
+    \#define STOCKING\_DENSITY\_INT 1.2; // \[LSU ha<sup>-1</sup>\]
     (LiveStockUnit).  
-    \#define STUBBLE\_HEIGHT\_GRAZING\_INT 40; // \[g C m$`^{-2}`$\]
+    \#define STUBBLE\_HEIGHT\_GRAZING\_INT 40; // \[g C m<sup>-2</sup>\]
     equals 7-8 cm. Threshold to start intensive grazing 
 
 ### Potential links
