@@ -40,9 +40,9 @@ of extinction. This is a threshold value of fuel moisture content which
 is defined as the fuel moisture content above which a fire would not
 spread. An exponential function is used to approximate the probability
 of the occurrence of at least one fire in a day:
-<center>
-<a href="https://www.codecogs.com/eqnedit.php?latex=p(w_{l,d})=e^{-&space;\pi&space;\left(\frac&space;{w_{l,d}}{m_e}&space;\right)^2}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?p(w_{l,d})=e^{-&space;\pi&space;\left(\frac&space;{w_{l,d}}{m_e}&space;\right)^2}" title="p(w_{l,d})=e^{- \pi \left(\frac {w_{l,d}}{m_e} \right)^2}" /></a>
-</center>
+
+<a <center> href="https://www.codecogs.com/eqnedit.php?latex=p(w_{l,d})=e^{-&space;\pi&space;\left(\frac&space;{w_{l,d}}{m_e}&space;\right)^2}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?p(w_{l,d})=e^{-&space;\pi&space;\left(\frac&space;{w_{l,d}}{m_e}&space;\right)^2}" title="p(w_{l,d})=e^{- \pi \left(\frac {w_{l,d}}{m_e} \right)^2}" /> </center> </a>
+
 
 where $`w_{l,d}`$ is the daily moisture status in the upper soil layer,
 used as a surrogate for litter moisture, and $`m_e`$ is the threshold
