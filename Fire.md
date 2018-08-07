@@ -41,23 +41,20 @@ is defined as the fuel moisture content above which a fire would not
 spread. An exponential function is used to approximate the probability
 of the occurrence of at least one fire in a day:
 
-<a <center> href="https://www.codecogs.com/eqnedit.php?latex=p(w_{l,d})=e^{-&space;\pi&space;\left(\frac&space;{w_{l,d}}{m_e}&space;\right)^2}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?p(w_{l,d})=e^{-&space;\pi&space;\left(\frac&space;{w_{l,d}}{m_e}&space;\right)^2}" title="p(w_{l,d})=e^{- \pi \left(\frac {w_{l,d}}{m_e} \right)^2}" /> </center> </a>
+<a href="https://www.codecogs.com/eqnedit.php?latex=p(w_{l,d})=e^{-&space;\pi&space;\left(\frac&space;{w_{l,d}}{m_e}&space;\right)^2}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?p(w_{l,d})=e^{-&space;\pi&space;\left(\frac&space;{w_{l,d}}{m_e}&space;\right)^2}" title="p(w_{l,d})=e^{- \pi \left(\frac {w_{l,d}}{m_e} \right)^2}" /> </a>
 
 
-where $`w_{l,d}`$ is the daily moisture status in the upper soil layer,
-used as a surrogate for litter moisture, and $`m_e`$ is the threshold
+where <a w<sub>{1,d}</sub> </a> is the daily moisture status in the upper soil layer,
+used as a surrogate for litter moisture, and <a m<sub>e</sub> </a> is the threshold
 fuel moisture. The length of the fire season is estimated by adding
 these probabilities over the whole year:
 
-
-```math
-N=\sum_{d=1}^{365}p(w_{l,d})
-```
+<a href="https://www.codecogs.com/eqnedit.php?latex=N=\sum_{d=1}^{365}p(w_{l,d})" target="_blank"><img src="https://latex.codecogs.com/gif.latex?N=\sum_{d=1}^{365}p(w_{l,d})" title="N=\sum_{d=1}^{365}p(w_{l,d})" /></a>
 
 It is assumed that a given length of fire season results in the same
 annual area burnt, irrespective of the dry-day distribution. By fitting
 a function to observed data (Thonicke *et al.*, 2001) related annual
-fractional area burnt *A* to fire season *s*:
+fractional area burnt <a A </a> to fire season <a s </a>:
 ```math
 e^{\left(\frac{s-1}{{-0.13{(s-1)}^3}+0.6{(s-1)}^2+0.8(s-1)+0.45}\right)}
 ```
