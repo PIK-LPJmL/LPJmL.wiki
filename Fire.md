@@ -29,13 +29,13 @@ severity.
 
 ## Assumptions
 
-1. Fire occurrence is taken to be dependent only upon fuel load (acting
+1.Fire occurrence is taken to be dependent only upon fuel load (acting
 as a threshold of 200 gC/m²) and litter moisture (i.e. the amount of dry
 combustible material available). This concept combines both the
 influence of climate and vegetation but ignition sources are implicitly
 assumed to be present whenever there is a risk of fire.
 
-2. Plant (or PFT) influence on fire ignition is depending on the moisture
+2.Plant (or PFT) influence on fire ignition is depending on the moisture
 of extinction. This is a threshold value of fuel moisture content which
 is defined as the fuel moisture content above which a fire would not
 spread. An exponential function is used to approximate the probability
