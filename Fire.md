@@ -44,8 +44,8 @@ of the occurrence of at least one fire in a day:
 <a href="https://www.codecogs.com/eqnedit.php?latex=p(w_{l,d})=e^{-&space;\pi&space;\left(\frac&space;{w_{l,d}}{m_e}&space;\right)^2}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?p(w_{l,d})=e^{-&space;\pi&space;\left(\frac&space;{w_{l,d}}{m_e}&space;\right)^2}" title="p(w_{l,d})=e^{- \pi \left(\frac {w_{l,d}}{m_e} \right)^2}" /> </a>
 
 
-where <a w<sub>{1,d}</sub> </a> is the daily moisture status in the upper soil layer,
-used as a surrogate for litter moisture, and <a m<sub>e</sub> </a> is the threshold
+where w<sub>{1,d}</sub> is the daily moisture status in the upper soil layer,
+used as a surrogate for litter moisture, and m<sub>e</sub> is the threshold
 fuel moisture. The length of the fire season is estimated by adding
 these probabilities over the whole year:
 
@@ -54,10 +54,10 @@ these probabilities over the whole year:
 It is assumed that a given length of fire season results in the same
 annual area burnt, irrespective of the dry-day distribution. By fitting
 a function to observed data (Thonicke *et al.*, 2001) related annual
-fractional area burnt <a A </a> to fire season <a s </a>:
-```math
-e^{\left(\frac{s-1}{{-0.13{(s-1)}^3}+0.6{(s-1)}^2+0.8(s-1)+0.45}\right)}
-```
+fractional area burnt *A* to fire season *s*:
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=e^{\left(\frac{s-1}{{-0.13{(s-1)}^3}&plus;0.6{(s-1)}^2&plus;0.8(s-1)&plus;0.45}\right)}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?e^{\left(\frac{s-1}{{-0.13{(s-1)}^3}&plus;0.6{(s-1)}^2&plus;0.8(s-1)&plus;0.45}\right)}" title="e^{\left(\frac{s-1}{{-0.13{(s-1)}^3}+0.6{(s-1)}^2+0.8(s-1)+0.45}\right)}" /></a>
+
 This formulation is based on the hypothesis that the annual fractional
 area burnt increases at first slowly, when the length of the fire season
 *s* is relatively short, but increases more rapidly, when *s* approaches
