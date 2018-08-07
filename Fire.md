@@ -29,13 +29,13 @@ severity.
 
 ## Assumptions
 
-1.Fire occurrence is taken to be dependent only upon fuel load (acting
+1. Fire occurrence is taken to be dependent only upon fuel load (acting
 as a threshold of 200 gC/m²) and litter moisture (i.e. the amount of dry
 combustible material available). This concept combines both the
 influence of climate and vegetation but ignition sources are implicitly
 assumed to be present whenever there is a risk of fire.
 
-2.Plant (or PFT) influence on fire ignition is depending on the moisture
+2. Plant (or PFT) influence on fire ignition is depending on the moisture
 of extinction. This is a threshold value of fuel moisture content which
 is defined as the fuel moisture content above which a fire would not
 spread. An exponential function is used to approximate the probability
@@ -44,7 +44,7 @@ of the occurrence of at least one fire in a day:
 <a href="https://www.codecogs.com/eqnedit.php?latex=p(w_{l,d})=e^{-&space;\pi&space;\left(\frac&space;{w_{l,d}}{m_e}&space;\right)^2}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?p(w_{l,d})=e^{-&space;\pi&space;\left(\frac&space;{w_{l,d}}{m_e}&space;\right)^2}" title="p(w_{l,d})=e^{- \pi \left(\frac {w_{l,d}}{m_e} \right)^2}" /> </a>
 
 
-where w<sub>{1,d}</sub> is the daily moisture status in the upper soil layer,
+where w<sub>{l,d}</sub> is the daily moisture status in the upper soil layer,
 used as a surrogate for litter moisture, and m<sub>e</sub> is the threshold
 fuel moisture. The length of the fire season is estimated by adding
 these probabilities over the whole year:
