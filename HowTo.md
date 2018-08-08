@@ -51,7 +51,7 @@ There are several dependencies on standard libraries and compiler setting, pleas
 
 Next, on linux based systems, go to your LPJROOT directory. This is the
 folder, where your LPJmL code resides ([Get the model
-running](HowTo#Get-the-model-running\)).  
+running](HowTo#Get-the-model-running\))).  
 Run *configure.sh* which configures your Makefile.inc for your system.
 Remember that all compiled executables are specific to the machine on
 which it has been compiled.
