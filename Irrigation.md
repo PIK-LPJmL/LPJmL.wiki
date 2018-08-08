@@ -48,48 +48,48 @@ in the way they distribute water across the field. Surface systems
 (basin and furrow combined) flood the field, sprinkler uses pressurized
 sprinkler nozzles and micro/drip is the most cost-intensive system using
 localized water application directly to the plants’ root zone.
-Indicative efficiency values ($`E_i`$) associated with the three system
+Indicative efficiency values (*E<sub>i</sub>*) associated with the three system
 are roughly 30-60, 50-70 and 70-90%, respectively (Brouwer et al. 1989,
 VanHalsema et al. 2012).
 
 Irrigation water is supplied based on daily soil water deficit. Daily
 net irrigation requirement (NIR, mm) is requested for withdrawal, if
-supply ($`S`$) falls below demand ($`D`$). We define $`NIR`$ as the amount of
+supply (*S*) falls below demand (*D*). We define *NIR* as the amount of
 water required in the upper 50 cm soil to avoid crop water limitation.
 It is calculated to meet field capacity:  
-```math  
-NIR=max(0,(W\_{fc}-w\_a)),  
-```  
-where $`w_a`$ is the actual available soil water in mm. Due to the
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=NIR=max(0,(W\_{fc}-w\_a))" target="_blank"><img src="https://latex.codecogs.com/gif.latex?NIR=max(0,(W\_{fc}-w\_a))" title="NIR=max(0,(W\_{fc}-w\_a))" /></a>,  
+ 
+where *w<sub>a</sub>* is the actual available soil water in mm. Due to the
 above-described system inefficiencies, additional water needs to be
 requested to meet crop water demand. Therefore, we account for
-conveyance efficiency and calculate application requirements ($`AR`$) for
-each system, which add up to gross irrigation requirements ($`GIR`$,
+conveyance efficiency and calculate application requirements (*AR*) for
+each system, which add up to gross irrigation requirements (*GIR*,
 mm), the water amount requested for abstraction (Fig. 2):  
-```math  
-GIR=\frac{NIR+AR-Store}{E\_c},  
-````
-where $`Store`$ is a storage buffer (see below).
+ 
+<a href="https://www.codecogs.com/eqnedit.php?latex=GIR=\frac{NIR&plus;AR-Store}{E\_c}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?GIR=\frac{NIR&plus;AR-Store}{E\_c}" title="GIR=\frac{NIR+AR-Store}{E\_c}" /></a>,  
 
-For pressurized water transportation (sprinkler and drip), $`E_c`$ is set
+where *Store* is a storage buffer (see below).
+
+For pressurized water transportation (sprinkler and drip), *E<sub>c</sub>* is set
 to 0.95, as we assume inevitable losses from leakage of 5% (Brouwer et
 al. 1989). We associate surface irrigation with open canal
-transportation and we further link $`E_c`$ to the hydraulic conductivity
-($`Ks`$) of the soil type. $`E_c`$ estimates from (Brouwer et al. 1989) are
+transportation and we further link *E<sub>c</sub> to the hydraulic conductivity
+(*Ks*) of the soil type. *E<sub>c</sub> estimates from (Brouwer et al. 1989) are
 adopted, see Table 1. We assume half of conveyance losses are due to
 evaporation from water surfaces and the remainder is drainage and added
 to return flow.
 
-$`AR`$ is the additional amount of water necessary to distribute
+*AR* is the additional amount of water necessary to distribute
 irrigation uniformly across the field, indicative of the farmer’s
 estimate of application losses (that are simulated by the model). We
-calculate $`AR`$ as a system-specific scalar of the free water capacity:  
-```math  
-AR=max(0,(W_{sat}-W_{fc}) \times du - w_{fw}),  
-```
-where $`W_{sat}`$ is soil water content at saturation point, in $mm$;
+calculate *AR* as a system-specific scalar of the free water capacity: 
+ 
+<a href="https://www.codecogs.com/eqnedit.php?latex=AR=max(0,(W_{sat}-W_{fc})&space;\times&space;du&space;-&space;w_{fw})" target="_blank"><img src="https://latex.codecogs.com/gif.latex?AR=max(0,(W_{sat}-W_{fc})&space;\times&space;du&space;-&space;w_{fw})" title="AR=max(0,(W_{sat}-W_{fc}) \times du - w_{fw})" /></a>,  
+
+where *W<sub>sat</sub>* is soil water content at saturation point, in *mm*;
 $DU$ is the water distribution uniformity scalar, depending on the
-irrigation system (Table 1) and $`w_{fw}`$ is the available free water
+irrigation system (Table 1) and *w<sub>fw</sub>* is the available free water
 (actual soil water content between saturation and field capacity).
 
 <img src="Fig2_irrigation_flow_chart.png" alt="Figure 2" width="80%"/>  
@@ -103,48 +103,48 @@ parameters that are presented in Table 1.
 Surface irrigation systems use large amounts of water to flood the field
 in order to uniformly distribute water, which results in considerable
 surface runoff and seepage (Rogers 1997). This is represented through
-$`DU=1.15`$, leading to temporary over-saturation of the field. For
-sprinkler systems, $`DU`$ must not be smaller than 0.55 to securely
-deliver $`NIR`$ into the upper 50 cm of the soil (Fig. S1). Drip systems
+*DU=1.15*, leading to temporary over-saturation of the field. For
+sprinkler systems, *DU* must not be smaller than 0.55 to securely
+deliver *NIR* into the upper 50 cm of the soil (Fig. S1). Drip systems
 apply water localized to the plant and therefore distribution
-requirements are much lower, with $`DU=0.05`$ average yield levels are
+requirements are much lower, with *DU=0.05* average yield levels are
 slightly below the potential (modest form of deficit irrigation), yet
 allocating salt leaching requirements (Fig. S1).
 
-Daily $`GIR`$ and $`HIL`$ add up to the total withdrawal request in each
+Daily *GIR* and *HIL* add up to the total withdrawal request in each
 cell. This demand is met from local surface water, including reservoir
 water and if not sufficient, requested from neighboring upstream cells
 (Fig. 2 and Biemans et al. 2011). Actually withdrawn irrigation water is
 always reduced by conveyance losses.
 
-Irrigation scheduling is simulated to be controlled by $`prec`$ and the
-irrigation threshold ($`IT`$), which defines the allowed degree of soil
+Irrigation scheduling is simulated to be controlled by *prec* and the
+irrigation threshold (*IT*), which defines the allowed degree of soil
 water depletion prior to irrigation. In sensitivity analyses we found
-that $`IT`$ is dependent on the CFT. C4 crops (maize, tropical cereals,
+that *IT* is dependent on the CFT. C4 crops (maize, tropical cereals,
 sugarcane) are less sensitive to drought stress, because in contrast to
-C3 crops, they use a more efficient enzyme on the pathway of CO$`_2`$
+C3 crops, they use a more efficient enzyme on the pathway of *CO<sub>2</sub>*
 fixation (Amthor et al. 1995). The maximum yield for C4 crops is at
-$`IT=0.7`$ (global median, Fig. S2). Values of $`IT`$ for C3 crops (0.8-0.9)
-are found to be affected by annual $`prec`$; paddy rice is always
-parameterized with $`IT=1`$ (Table 1). Available irrigation water is
+*IT=0.7* (global median, Fig. S2). Values of *IT* for C3 crops (0.8-0.9)
+are found to be affected by annual *prec*; paddy rice is always
+parameterized with *IT=1* (Table 1). Available irrigation water is
 reduced by available precipitation and the amount that is not released
-(if $`S>IT`$, see Fig. 2) is added to $`Store`$ (model-internal
+(if *S>IT*, see Fig. 2) is added to *Store* (model-internal
 compensation for local water availability) and kept available until the
 next irrigation event.
 
 Surface and drip systems are simulated to apply irrigation water below
 canopy, and sprinkler systems above-canopy with associated interception
 losses:  
-```math
-I=PET \times pt \times min(1,wet) \times f_v,  
-```
-where $`pt`$ is the Priestley-Taylor coefficient (1.32), $`f_v`$ is the
-fraction of vegetated soil cover, and $`wet`$ is fraction of the day with
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=I=PET&space;\times&space;pt&space;\times&space;min(1,wet)&space;\times&space;f_v" target="_blank"><img src="https://latex.codecogs.com/gif.latex?I=PET&space;\times&space;pt&space;\times&space;min(1,wet)&space;\times&space;f_v" title="I=PET \times pt \times min(1,wet) \times f_v" /></a>,  
+
+where *pt* is the Priestley-Taylor coefficient (1.32), *f_v* is the
+fraction of vegetated soil cover, and *wet* is fraction of the day with
 wet leaf surface, calculated as:  
-```math   
-wet=\frac{min(1,intc \times LAI) \times (W_i)}{PET \times pt},  
-```
-where $`intc`$ is a CFT-specific interception storage parameter
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=wet=\frac{min(1,intc&space;\times&space;LAI)&space;\times&space;(W_i)}{PET&space;\times&space;pt}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?wet=\frac{min(1,intc&space;\times&space;LAI)&space;\times&space;(W_i)}{PET&space;\times&space;pt}" title="wet=\frac{min(1,intc \times LAI) \times (W_i)}{PET \times pt}" /></a>,
+
+where *intc* is a CFT-specific interception storage parameter
 (Gerten2004).
 
 Droplet evaporation with sprinkler systems, presumably \<1.5% of the
@@ -155,7 +155,7 @@ only run off laterally or percolate into deeper layers.
 
 We design drip systems, in contrast, with a loss-free infiltration into
 the first two soil layers, i.e. no surface or lateral runoff are
-subtracted from $`W_i`$. Soil evaporation losses from drip systems (only
+subtracted from *W_i*. Soil evaporation losses from drip systems (only
 blue water) are reduced by 60%, to account for its localized subsurface
 application of water (Table 1).
 
