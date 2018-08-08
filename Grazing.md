@@ -69,7 +69,7 @@ landuse/daily\_grassland.c and landuse/harvest\_stand.c
     Parameters to be chosen are  
     const int mowingDays\[\] = {152, 335}; // mowing on fixed dates
     1-june or 1-dec  
-    \#define STUBBLE\_HEIGHT\_MOWING 25; // \[g C m<sup>{-2}</sup>\] equals 5
+    \#define STUBBLE\_HEIGHT\_MOWING 25; // \[g C m<sup>-2</sup>\] equals 5
     cm. The leaf biomass that remains on the paddock after mowing.
 3.  **Extensive grazing = GS\_GRAZING\_EXT = 2**  
     This option should reflect low density grazing all year round.  
@@ -91,7 +91,7 @@ landuse/daily\_grassland.c and landuse/harvest\_stand.c
     (LiveStockUnit). Stocking densities for both grazing systems are
     rough estimates. These values have to be tested when doing global
     runs.  
-    \#define STUBBLE\_HEIGHT\_GRAZING\_EXT 5; // \[g C m<sup>{-2}</sup>\]
+    \#define STUBBLE\_HEIGHT\_GRAZING\_EXT 5; // \[g C m<sup>-2</sup>\]
     Minimal threshold to start extensive grazing  
     \#define GRAZING\_STUBLE 5; // \[g C m<sup>-2</sup>\] Grazing stops when
     less than this threshold is left in the leaves 
