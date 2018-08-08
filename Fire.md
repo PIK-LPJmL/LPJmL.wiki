@@ -75,7 +75,7 @@ replacing” fires are the norm and the trees are adapted for efficient
 post-fire regeneration, rather than fire resistance. Grass species with
 their meristems below-ground are able to survive fire. Herbaceous leaf
 foliage, above-ground litter, and dead woody tissue are fully consumed
-in the fractional area burnt, and released to the atmosphere as CO2.
+in the fractional area burnt, and released to the atmosphere as CO<sub>2</sub>.
 
 # Technical note
 
