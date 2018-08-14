@@ -1,33 +1,33 @@
-# CO$`_2`$ fertilization effect
+# CO<sub>2</sub> fertilization effect
 
-We describe the most important crop responses to atmospheric CO$`_2`$
+We describe the most important crop responses to atmospheric CO<sub>2</sub>
 concentrations, the problems and uncertainties related to this effect
-and describe how crop models include the CO$`_2`$ fertilization effect.
+and describe how crop models include the CO<sub>2</sub> fertilization effect.
 Another section is supposed to describe the problem exactly representing
 the effect in LPJmL.
 
 [[_TOC_]]
 
-## Modelling the CO$`_2`$ effect
+## Modelling the CO<sub>2</sub> effect
 
-### Bio-physical plant response to elevated CO$`_2`$
+### Bio-physical plant response to elevated CO<sub>2</sub>
 
   - decrease in stomatal conductance (reducing crop transpiration -\>
     lower evaporative cooling -\> lower crop water use, amelioration of
     stress during periods of drought)
-  - increase in net photosynthetic CO$`_2`$ uptake (only in C3 plants;
-    RuBisCo is not saturated at current atm. CO$`_2`$, and CO$`_2`$ inhibits
-    photorespiration) (Ainsworth et al. 2008) 
+  - increase in net photosynthetic CO<sub>2</sub> uptake (only in C3 plants;
+    RuBisCo is not saturated at current atm. CO<sub>2</sub>, and CO<sub>2</sub> inhibits
+    photorespiration) (Ainsworth et al. 2008)
   - C4 plants also benefit, but at lower level (only through increased
     water use efficiency), “no yield increase would be expected for
     well-watered C4 crops” (Long et al. 2006)
-  - “The response of plant production to CO$`_2`$ is approximately
+  - “The response of plant production to CO<sub>2</sub> is approximately
     hyperbolic, increasing linearly at subambient concentration and
     saturating at around 800 to 2000 ppm” (Long et al., 2006)
-  - “At 25°C, an increase in CO$`_2`$ to 550 ppm should increase
+  - “At 25°C, an increase in CO<sub>2</sub> to 550 ppm should increase
     light-saturated photosynthesis by 36. The average increase observed
     for C3 crops in FACE was 20 for the daily integral of photosynthetic
-    CO$`_2`$ uptake, 17% for total biomass, and just 13% for yield” (Long et
+    CO<sub>2</sub> uptake, 17% for total biomass, and just 13% for yield” (Long et
     al., 2006)  
     \-\> " discrepancy is possibly related to a fact that the crop
     models usually predict with non-limited supply of water and
@@ -35,12 +35,12 @@ the effect in LPJmL.
     2009)
   - “winter wheat production is more sensitive to climatic variability
     than summer maize. … This can be interpreted in that wheat as a C3
-    crop is sensitive to the CO$`_2`$ fertilizing effects on leaf stomatal
+    crop is sensitive to the CO<sub>2</sub> fertilizing effects on leaf stomatal
     conductance, which may compensate for the warming effects on ET,
-    whereas maize as a C4 crop is not so sensitive to CO$`_2`$ fertilizing
+    whereas maize as a C4 crop is not so sensitive to CO<sub>2</sub> fertilizing
     effects.” (Mo et al. 2009)
 
-### CO$`_2`$ Fertilization in Current Crop Models (Tubiello et al. 2007)
+### CO<sub>2</sub> Fertilization in Current Crop Models (Tubiello et al. 2007)
 
   - **DSSAT-CERES** constant multipliers for daily total crop biomass
     under elevated CO2, equally applied to either stressed or unstressed
@@ -57,47 +57,47 @@ the effect in LPJmL.
 
 <img src="Picture1.png" alt="Figure 1" width="80%"/>  
 **Figure 1**:
-Response rations for CO$`_2`$ crop response (Tubiello et al. 2007).
+Response rations for CO<sub>2</sub> crop response (Tubiello et al. 2007).
 
 ## Uncertainties and future research needs
 
 ### Chamber vs. FACE experiments
 
 <span class="underline">Chambers:</span> plants grown in pots alter the
-response of plants to elevated CO$`_2`$, large environmental differences
+response of plants to elevated CO<sub>2</sub>, large environmental differences
 between inside and outside the chamber like e.g. temperature and water
 vapor pressure deficit -\> the effect of the chamber on plants is often
-greater than that of elevated CO$`_2`$ (Long et al. 2006)
+greater than that of elevated CO<sub>2</sub> (Long et al. 2006)
 
 <span class="underline">FACE:</span> small sample size and large
 standard errors (Tubiello et al. 2007, McGrath et al. 2011), most of the
-FACE systems do not elevate CO$`_2`$ at night, elevated CO$`_2`$ has been
+FACE systems do not elevate CO<sub>2</sub> at night, elevated CO<sub>2</sub> has been
 suggested to inhibit dark respiration (artifact of earlier measurement
 systems) (Ainsworth et al. 2005), no FACE experiments in the tropics
 (Long et al. 2006)
 
 Contrasting conclusions: “chamber studies might be inadequate for
 predicting future yields” (Long et al. 2006) ?  
-„crop yield responses to elevated CO$`_2`$ are similar across FACE and
+„crop yield responses to elevated CO<sub>2</sub> are similar across FACE and
 non-FACE experimental data” (Tubiello et al. 2007)
 
 ### Stress factors
 
-<span class="underline">Nitrogen:</span> “the CO$`_2`$ fertilization effect
+<span class="underline">Nitrogen:</span> “the CO<sub>2</sub> fertilization effect
 may be small without large additions of N” (Long et al. 2006),“low N
-tended to reduce the response of light-saturated CO$`_2`$ uptake to elevated
+tended to reduce the response of light-saturated CO<sub>2</sub> uptake to elevated
 CO2” (Ainsworth et al. 2005)
 
 <span class="underline">Water:</span> „Under wet conditions \[for C4
-crops\], there was no increase in yield with elevated CO$`_2`$” (Ainsworth et
+crops\], there was no increase in yield with elevated CO<sub>2</sub>” (Ainsworth et
 al. 2005)
 
 <span class="underline">Temperature:</span> Interactions of increased
-temperatures and elevated CO$`_2`$ remain yet to be quantified, e.g. heat
+temperatures and elevated CO<sub>2</sub> remain yet to be quantified, e.g. heat
 stress, shorter growing season, temperature optimum
 
 <span class="underline">Ozone:</span> “Chamber studies suggest that
-elevated CO$`_2`$ may provide some protection against elevated O$`_3`$ and
+elevated CO<sub>2</sub> may provide some protection against elevated O<sub>3</sub> and
 therefore the effects will not be additive, but this has yet to be
 verified for any crop under open-air field conditions.” (Long et al.
 2006)
@@ -110,19 +110,19 @@ Tubiello et al. (2007):
     grains, and in climate regimes other than temperate, especially
     those of importance to developing countries in the sub-tropics”
   - “…more research is needed to increase understanding of the
-    interactions of elevated CO$`_2`$ with increasing temperatures, worsening
+    interactions of elevated CO<sub>2</sub> with increasing temperatures, worsening
     air pollution, changes in moisture availability and mineral
-    nutrition, and altered incidence of pests, diseases and weeds.” 
+    nutrition, and altered incidence of pests, diseases and weeds.”
 
 Ainsworth et al. (2005):
 
   - “…more extensive FACE experimentation with the major crops and
-    within the major growing zones” 
+    within the major growing zones”
   - “Future FACE experiments should also consider multiple levels of
-    elevated CO$`_2`$, ranging from 50 ppm above current ambient to double
-    current ambient CO$`_2`$”
+    elevated CO<sub>2</sub>, ranging from 50 ppm above current ambient to double
+    current ambient CO<sub>2</sub>”
 
-## CO$`_2`$ fertilization in LPJmL
+## CO<sub>2</sub> fertilization in LPJmL
 
 ### Key problems
 
@@ -132,7 +132,7 @@ Ainsworth et al. (2005):
   - decrease if we consider leaf ? plant ? canopy.
   - there is often a correlation between photosynthetic capacity and
     stomatal conductance which tends to keep the ratio of internal to
-    external CO$`_2`$ constant
+    external CO<sub>2</sub> constant
 
 <!-- end list -->
 
@@ -141,9 +141,9 @@ Ainsworth et al. (2005):
 
 <!-- end list -->
 
-  - leaf temperature influences Vmax 
+  - leaf temperature influences Vmax
   - an effect of temperature on the relative reduction in midday
-    stomatal conductance at elevated CO$`_2`$ has been examined (not for
+    stomatal conductance at elevated CO<sub>2</sub> has been examined (not for
     maize)
 
 <!-- end list -->
@@ -160,7 +160,7 @@ Ainsworth et al. (2005):
     saturation deficit is imposed on the leaf surface without local
     adjustment
   - They are poorly-coupled to the atmosphere, if the surface saturation
-    deficit finds its own value by local equilibration. 
+    deficit finds its own value by local equilibration.
   - Many crops are very poorly-coupled to the atmosphere because they
     are not very tall ? transpiration from the crops is likely to depend
     strongly on radiation
@@ -172,17 +172,17 @@ Ainsworth et al. (2005):
     stomatal conductance, because of the poorer aerodynamic coupling of
     the canopy to the atmosphere in crops
 
-### Simulated CO$`_2`$ effect so far (06/2012)
+### Simulated CO<sub>2</sub> effect so far (06/2012)
 
 <img src="Picture2.png" alt="Figure 2" width="80%"/>  
 **Figure 2**:
 Change in annual crop harvest in gC/m2 in year x compared to year y
-**with** CO$`_2`$ fertilization effect (prepared from S.Schaphoff).
+**with** CO<sub>2</sub> fertilization effect (prepared from S.Schaphoff).
 
 <img src="Picture3.png" alt="Figure 3" width="80%"/>  
 **Figure 3**:
-Change in annual crop harvest in gC/m$`_2`$ in year x compared to year y
-**without** CO$`_2`$ fertilization effect (prepared from
+Change in annual crop harvest in gC/m<sup>2</sup>  in year x compared to year y
+**without** CO<sub>2</sub> fertilization effect (prepared from
 S.Schaphoff).
 
 ### Effects which are likely to lessen the impact of a variation in stomatal conductance on transpiration
@@ -208,7 +208,7 @@ relation of Adt to stomatal conductance keeps constant.
 
   - Experiments have shown that the control exerted by stomata on the
     transpiration of a crop is poor when the stomatal conductance is
-    large, 
+    large,
   - the control of water losses by stomata is effective for small
     conductance
 
