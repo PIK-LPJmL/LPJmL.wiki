@@ -9,7 +9,7 @@
 Short description on your motivation and/or introduction (what is it
 about? what is it for?) 1-2 sentences
 
-$`r^{yield}_{t,j,v,w}`$:
+<a href="https://www.codecogs.com/eqnedit.php?latex=r^{yield}_{t,j,v,w}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?r^{yield}_{t,j,v,w}" title="r^{yield}_{t,j,v,w}" /></a>
 
 ## Details
 
@@ -19,7 +19,7 @@ Refer to references if you have any using footnotes\[1\].
 
 Each year, new woody PFT individuals and herbaceous PFTs are
 established, available space permitting. Woody PFTs are subject to a
-maximum establishment rate of 0.24 saplings $m^{-2}$;. Woody PFT
+maximum establishment rate of 0.24 saplings m<sup>-2</sup>. Woody PFT
 saplings can establish in the proportion of the grid cel not currently
 occupied by woody PFTs, representing the illuminated understorey, or
 open ground; shading reduces establishment as summed woody FPC
