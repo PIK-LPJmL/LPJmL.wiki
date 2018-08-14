@@ -20,7 +20,7 @@ The information about the location, building year, capacity, area and
 purposes of the reservoirs are obtained from the GRanD database (Lehner
 et al, 2011). The coordinates of the reservoirs did not always fall in
 the right gridcell on the 0.5 degree river network. Therefore, all
-reservoir larger than 5 km$`^3`$ were checked and eventually relocated to
+reservoir larger than 5 km<sup>3</sup> were checked and eventually relocated to
 the corresponding location on the gridded network. Therefore, there are
 two different input files to use with the STN network and the DDM
 network (see input)
@@ -37,18 +37,14 @@ reservoir is compared with the maximum storage capacity of the
 reservoir. To adjust the reservoir release to interannual fluctuations
 in inflow, a release coefficient is calculated:
 
-```math
-k_{rls,y}=S_{first,y}/\alpha C,
-```
+<a href="https://www.codecogs.com/eqnedit.php?latex=k_{rls,y}=S_{first,y}/\alpha&space;C" target="_blank"><img src="https://latex.codecogs.com/gif.latex?k_{rls,y}=S_{first,y}/\alpha&space;C" title="k_{rls,y}=S_{first,y}/\alpha C" /></a>
 
-where $`S_{first,y}`$ is the actual reservoir storage at the beginning of
-the operational year y, C is the maximum storage capacity of the
-reservoir and $`\alpha`$ is a dimensionless constant that can be
+where S<sub>first,y</sub> is the actual reservoir storage at the beginning of the operational year y, C is the maximum storage capacity of the reservoir and <a href="https://www.codecogs.com/eqnedit.php?latex=\alpha" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\alpha" title="\alpha" /></a> is a dimensionless constant that can be
 interpreted as the preferred storage level at the start of the new
-operational year. $`\alpha`$ is currently set to 0.85, as in Hanasaki et
+operational year. <a href="https://www.codecogs.com/eqnedit.php?latex=\alpha" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\alpha" title="\alpha" /></a> is currently set to 0.85, as in Hanasaki et
 al. (2006).
 
-A monthly ‘target release’ $`r'_{m,y}`$ (L d$`^{-1}`$) for month m in
+A monthly ‘target release’ *r<sub>m,y</sub>* (L d<sup<-1</sup>) for month m in
 operational year y can be interpreted as the optimal release of the
 reservoir if reservoir capacity would not be limited. The target release
 depends on the function of the reservoir: for a reservoir that is not
@@ -56,25 +52,14 @@ built primarily for irrigation (but e.g. hydropower, flood control,
 navigation), the target release is assumed to be constant during the
 year
 
-```math
-r'_{m,y}=i_{mean}
-```  
-
-where $`i_{mean}`$ is the mean annual inflow (L d$`^{-1}`$) over the last
+<a href="https://www.codecogs.com/eqnedit.php?latex=r'_{m,y}=i_{mean}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?r'_{m,y}=i_{mean}" title="r'_{m,y}=i_{mean}" /></a>
+where i<sub>mean</sub> is the mean annual inflow (L d<sup>-1</sup>) over the last
 20 years. The target release for irrigation reservoirs is defined as:
 
-```math
-r'_{m,y}=\left \{
-\begin{array}{rr}
-\frac{i_{mean,m}}{10}+\frac{9}{10}\cdot i_{mean}\cdot \frac{d_{mean.m}}{d_{mean}} & \text{if} \quad d_{mean} \ge 0.5 i_{mean}\\
-i_{mean}+d_{mean.m}-d_{mean} & \text{if} \quad d_{mean}<0.5 i_{mean}
-\end{array}
-\right .
-```
+<a href="https://www.codecogs.com/eqnedit.php?latex=r^{'}_{m,y}=\left\{\begin{matrix}&space;\frac{i_{mean,m}}{10}&plus;&space;\frac{9}{10}\cdot&space;i_{mean}&space;\cdot&space;\frac{d_{mean,m}}{d_{mean}}&space;\quad&space;\mathrm{if}&space;\quad&space;d_{mean}\geq&space;0.5&space;i_{mean}&space;\\&space;i_{mean}&space;&plus;&space;d_{mean,m}&space;-&space;d_{mean}&space;\quad&space;\mathrm{if}&space;\quad&space;d_{mean}&space;<&space;0.5&space;i_{mean}&space;\end{matrix}\right." target="_blank"><img src="https://latex.codecogs.com/gif.latex?r^{'}_{m,y}=\left\{\begin{matrix}&space;\frac{i_{mean,m}}{10}&plus;&space;\frac{9}{10}\cdot&space;i_{mean}&space;\cdot&space;\frac{d_{mean,m}}{d_{mean}}&space;\quad&space;\mathrm{if}&space;\quad&space;d_{mean}\geq&space;0.5&space;i_{mean}&space;\\&space;i_{mean}&space;&plus;&space;d_{mean,m}&space;-&space;d_{mean}&space;\quad&space;\mathrm{if}&space;\quad&space;d_{mean}&space;<&space;0.5&space;i_{mean}&space;\end{matrix}\right." title="r^{'}_{m,y}=\left\{\begin{matrix} \frac{i_{mean,m}}{10}+ \frac{9}{10}\cdot i_{mean} \cdot \frac{d_{mean,m}}{d_{mean}} \quad \mathrm{if} \quad d_{mean}\geq 0.5 i_{mean} \\ i_{mean} + d_{mean,m} - d_{mean} \quad \mathrm{if} \quad d_{mean} < 0.5 i_{mean} \end{matrix}\right." /></a>
 
-where $`i_{mean,m}`$ is the mean monthly inflow, and $`d_{mean}`$ and
-$`d_{mean,m}`$ are the mean annual and mean monthly irrigation demand to
-the reservoir respectively (all in L d$`^{-1}`$ calculated over the last
+where i<sub>mean,m</sub> is the mean monthly inflow, and d<sub>mean</sub> and d<sub>mean,m</sub> are the mean annual and mean monthly irrigation demand to
+the reservoir respectively (all in L d<sup>-1</sup> calculated over the last
 20 years). This release algorithm is based on Hanasaki et al. (2006),
 but has been slightly adjusted. The minimum release of a reservoir is
 set to 10% of the mean monthly inflow, allowing the outflow to follow
@@ -82,17 +67,11 @@ the irrigation demand as much as possible, but always leaving 10% of the
 mean monthly inflow in the river, following the natural intra-annual
 flow variability.
 
-The actual reservoir release $`r_{m,y}`$ in month m year y (L d$`^{-1}`$)
+The actual reservoir release *r<subs>m,y</sub>* in month m year y (L d<sup>-1</sup>)
 depends on the relative size of the reservoir:
 
-```math
-r_{m,y}=\left \{
-\begin{array}{lr}
-k_{rls,y} \times r'_{m,y} &, (c > 0.5) \\
-\left (\frac{c}{0.5}\right )^2 k_{rls,y}\times r'_{m,y}+\left \{ 1-\left (\frac{c}{0.5}\right )^2\right \} i_{m,y} & ,(0 \le c \le 0.5)	
-\end{array}
-\right .
-```
+<a href="https://www.codecogs.com/eqnedit.php?latex=r_{m,y}=\left&space;\{&space;\begin{array}{lr}&space;k_{rls,y}&space;\times&space;r'_{m,y}&space;&,&space;(c&space;>&space;0.5)&space;\\&space;\left&space;(\frac{c}{0.5}\right&space;)^2&space;k_{rls,y}\times&space;r'_{m,y}&plus;\left&space;\{&space;1-\left&space;(\frac{c}{0.5}\right&space;)^2\right&space;\}&space;i_{m,y}&space;&&space;,(0&space;\le&space;c&space;\le&space;0.5)&space;\end{array}&space;\right&space;." target="_blank"><img src="https://latex.codecogs.com/gif.latex?r_{m,y}=\left&space;\{&space;\begin{array}{lr}&space;k_{rls,y}&space;\times&space;r'_{m,y}&space;&,&space;(c&space;>&space;0.5)&space;\\&space;\left&space;(\frac{c}{0.5}\right&space;)^2&space;k_{rls,y}\times&space;r'_{m,y}&plus;\left&space;\{&space;1-\left&space;(\frac{c}{0.5}\right&space;)^2\right&space;\}&space;i_{m,y}&space;&&space;,(0&space;\le&space;c&space;\le&space;0.5)&space;\end{array}&space;\right&space;." title="r_{m,y}=\left \{ \begin{array}{lr} k_{rls,y} \times r'_{m,y} &, (c > 0.5) \\ \left (\frac{c}{0.5}\right )^2 k_{rls,y}\times r'_{m,y}+\left \{ 1-\left (\frac{c}{0.5}\right )^2\right \} i_{m,y} & ,(0 \le c \le 0.5) \end{array} \right ." /></a>
+
 where c equals maximum storage capacity / mean annual inflow
 
 If the reservoir is not built for irrigation purposes, the water is
