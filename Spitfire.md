@@ -107,51 +107,45 @@ where *T*<sub>max</sub>} and *T*<sub>dew</sub> are the daily maximum and dew-poi
 <a href="https://www.codecogs.com/eqnedit.php?latex=P_\mathrm{spread}=\left\{&space;\begin{array}{r}&space;1-\omega_0/m_e,&space;\quad&space;\omega_0&space;\le&space;m_e\\&space;0,&space;\quad&space;\omega_0>m_e&space;\end{array}&space;\right&space;." target="_blank"><img src="https://latex.codecogs.com/gif.latex?P_\mathrm{spread}=\left\{&space;\begin{array}{r}&space;1-\omega_0/m_e,&space;\quad&space;\omega_0&space;\le&space;m_e\\&space;0,&space;\quad&space;\omega_0>m_e&space;\end{array}&space;\right&space;." title="P_\mathrm{spread}=\left\{ \begin{array}{r} 1-\omega_0/m_e, \quad \omega_0 \le m_e\\ 0, \quad \omega_0>m_e \end{array} \right ." /></a>
 
 Combining NI and $`P_\mathrm{spread}`$, we can calculate the fire danger index FDI:
-```math
-\mathrm{FDI}=\max\left\{0,1-\frac{1}{m_e}\cdot \exp\left(-\mathrm{NI}\cdot\sum_{p=1}^{n} \frac{\alpha_p}{n}  \right) \right\}
-```
-to interpret the qualitative fire risk in quantitative terms. The value of $`\alpha_p`$ defines the slope of the probability risk function given as the average PFT parameter for all existing PFTs (n). SPITFIRE considers human-caused and lightning-caused fires as sources for fire ignition. Lightning-caused ignition rates are prescribed from the OTD/LIS satellite product Christian et al. 2003). Since it quantifies total flash rate, we assume that 20\% of these are cloud-to-ground flashes Latham et al. 2001) and that, under favourable burning conditions, their effectiveness to start fires is 0.04 (Latham et al. 2001,1989). Human-caused ignitions are modelled as a function of human population density assuming that ignition rates are higher in remote regions and declines with increasing level of urbanisation and associated effects of landscape fragmentation, infrastructure and improved fire monitoring. The function is:
-```math
-n_{h,\mathrm{ig}}=P_D \cdot k(P_D) \cdot a(N_D)/100,
-```
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\mathrm{FDI}=\max\left\{0,1-\frac{1}{m_e}\cdot&space;\exp\left(-\mathrm{NI}\cdot\sum_{p=1}^{n}&space;\frac{\alpha_p}{n}&space;\right)&space;\right\}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\mathrm{FDI}=\max\left\{0,1-\frac{1}{m_e}\cdot&space;\exp\left(-\mathrm{NI}\cdot\sum_{p=1}^{n}&space;\frac{\alpha_p}{n}&space;\right)&space;\right\}" title="\mathrm{FDI}=\max\left\{0,1-\frac{1}{m_e}\cdot \exp\left(-\mathrm{NI}\cdot\sum_{p=1}^{n} \frac{\alpha_p}{n} \right) \right\}" /></a>
+
+to interpret the qualitative fire risk in quantitative terms. The value of *&alpha;*<sub>p</sub> defines the slope of the probability risk function given as the average PFT parameter for all existing PFTs (n). SPITFIRE considers human-caused and lightning-caused fires as sources for fire ignition. Lightning-caused ignition rates are prescribed from the OTD/LIS satellite product Christian et al. 2003). Since it quantifies total flash rate, we assume that 20\% of these are cloud-to-ground flashes Latham et al. 2001) and that, under favourable burning conditions, their effectiveness to start fires is 0.04 (Latham et al. 2001,1989). Human-caused ignitions are modelled as a function of human population density assuming that ignition rates are higher in remote regions and declines with increasing level of urbanisation and associated effects of landscape fragmentation, infrastructure and improved fire monitoring. The function is:
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=n_{h,\mathrm{ig}}=P_D&space;\cdot&space;k(P_D)&space;\cdot&space;a(N_D)/100," target="_blank"><img src="https://latex.codecogs.com/gif.latex?n_{h,\mathrm{ig}}=P_D&space;\cdot&space;k(P_D)&space;\cdot&space;a(N_D)/100," title="n_{h,\mathrm{ig}}=P_D \cdot k(P_D) \cdot a(N_D)/100," /></a>
+
 where 
-```math
-k(P_D)=30.0\cdot \exp(-0.5 \cdot \sqrt{P_D}).
-```
+<a href="https://www.codecogs.com/eqnedit.php?latex=k(P_D)=30.0\cdot&space;\exp(-0.5&space;\cdot&space;\sqrt{P_D})." target="_blank"><img src="https://latex.codecogs.com/gif.latex?k(P_D)=30.0\cdot&space;\exp(-0.5&space;\cdot&space;\sqrt{P_D})." title="k(P_D)=30.0\cdot \exp(-0.5 \cdot \sqrt{P_D})." /></a>
 
-$`P_D`$ is the population density [individuals km$`^{-2}`$], and $`a(N_D)`$ [ignitions individual$`^{-1}`$ day$`^{-1}`$] is a parameter describing the inclination of humans to use fire and cause fire ignitions. In absence of further information $`a(N_D)`$ can be calculated from fire statistics using the following approach
-```math
-a(N_D)=\frac{N_{h,\mathrm{obs}}}{t_\mathrm{obs} \cdot \mathrm{LFS} \cdot \overline{P_D}},
-```
+*P*<sub>D</sub> is the population density [individuals km<sup>-2</sub>], and *a*(*N*<sub>D</sub> [ignitions individual<sup>-1</sup> day<sup>-1</sup>] is a parameter describing the inclination of humans to use fire and cause fire ignitions. In absence of further information *a*(*N*<sub>D</sub>) can be calculated from fire statistics using the following approach
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=a(N_D)=\frac{N_{h,\mathrm{obs}}}{t_\mathrm{obs}&space;\cdot&space;\mathrm{LFS}&space;\cdot&space;\overline{P_D}}," target="_blank"><img src="https://latex.codecogs.com/gif.latex?a(N_D)=\frac{N_{h,\mathrm{obs}}}{t_\mathrm{obs}&space;\cdot&space;\mathrm{LFS}&space;\cdot&space;\overline{P_D}}," title="a(N_D)=\frac{N_{h,\mathrm{obs}}}{t_\mathrm{obs} \cdot \mathrm{LFS} \cdot \overline{P_D}}," /></a>
 where $`N_{h,\mathrm{obs}}`$ is the average number of human-caused fires observed during the observation years $`t_\mathrm{obs}`$ in a region with the average length of fire season (LFS) and the mean human population density. Assuming that all fires ignited in one day have the same burning conditions in a 0.5$`^\circ`$ grid cell with the grid cell size $`A`$, we combine fire danger, potential ignitions and the mean fire area $`A_f`$ to obtain daily total burnt area with:
-```math
-A_b=\min(E(n_\mathrm{ig}) \cdot \mathrm{FDI} \cdot A_f,A)
-```
 
-We calculate $`E(n_\mathrm{ig})`$ with the sum of independent estimates of numbers of lightning ($`n_{l,\mathrm{ig}}`$) and human-caused ignition events ($`n_{h,\mathrm{ig}}`$), disregarding stochastic variations. $`A_f`$ is calculated from forward and backward rate of spread which depends on the dead fuel characteristics, fuel load in the respective dead fuel classes and wind speed. Dead plant material entering the litter pool is subdivided into 1-, 10-, 100- and 1000 hour fuel classes, describing the amount of time to dry a fuel particle of a specific size (1-hour fuel refers to leaves and twigs and 1000 hour fuel to tree boles). As described by Thonicke et al. 2010): "The forward rate of spread ROS$`_{f,\mathrm{surface}}`$ [m min$`^{-1}`$] is given by:
-```math
-\mathrm{ROS}_{f,\mathrm{surface}}=\frac{I_{R} \cdot \zeta \cdot (1+ \Phi_w)}{\rho_b\cdot\epsilon \cdot Q_\mathrm{ig}},
-```
-where $`I_R`$ is the reaction intensity, i.e. the energy release rate per unit area of fire front [kJ\,m$`^{-2}`$ min$`^{-1}`$]; $`\zeta`$ is the propagating flux ratio, i.e. the proportion of $`I_R`$  that heats adjacent fuel particles to ignition; $`\Phi_w`$ is a multiplier that accounts for the effect of wind in increasing the effective value of $`\zeta`$; $`\rho_b`$ is the fuel bulk density [kg m$`^{-3}`$], assigned by PFT and weighted over the 1-, 10- and 100-hour dead fuel classes;  $`\epsilon`$ is the effective heating number, i.e. the proportion of a fuel particle that is heated to ignition temperature at the time flaming combustion starts; and $`Q_\mathrm{ig}`$ is the heat of pre-ignition, i.e. the amount of heat required to ignite a given mass of fuel [kJ kg$`^{-1}`$]. With fuel bulk density $`\rho_b`$ defined as a PFT parameter, surface-area-to-volume ratios change with fuel load." Assuming that fires burn longer under high fire danger, we define fire duration ($`t_\mathrm{fire}`$) [min] as	
-```math
-t_\mathrm{fire}=\frac{241}{1+240 \cdot \exp(-11.06 \cdot \mathrm{FDI})}
-```
+<a href="https://www.codecogs.com/eqnedit.php?latex=a(N_D)=\frac{N_{h,\mathrm{obs}}}{t_\mathrm{obs}&space;\cdot&space;\mathrm{LFS}&space;\cdot&space;\overline{P_D}}," target="_blank"><img src="https://latex.codecogs.com/gif.latex?a(N_D)=\frac{N_{h,\mathrm{obs}}}{t_\mathrm{obs}&space;\cdot&space;\mathrm{LFS}&space;\cdot&space;\overline{P_D}}," title="a(N_D)=\frac{N_{h,\mathrm{obs}}}{t_\mathrm{obs} \cdot \mathrm{LFS} \cdot \overline{P_D}}," /></a>
+
+We calculate *E*(n<sub>ig</sub>) with the sum of independent estimates of numbers of lightning (*n<sub>l,ig</sub>) and human-caused ignition events (*n<sub>h,ig</sub>), disregarding stochastic variations. *A*<sub>f</sub> is calculated from forward and backward rate of spread which depends on the dead fuel characteristics, fuel load in the respective dead fuel classes and wind speed. Dead plant material entering the litter pool is subdivided into 1-, 10-, 100- and 1000 hour fuel classes, describing the amount of time to dry a fuel particle of a specific size (1-hour fuel refers to leaves and twigs and 1000 hour fuel to tree boles). As described by Thonicke et al. 2010): "The forward rate of spread ROS<sub>f,surface</sub> [m min<sup>-1</sup>] is given by:
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\mathrm{ROS}_{f,\mathrm{surface}}=\frac{I_{R}&space;\cdot&space;\zeta&space;\cdot&space;(1&plus;&space;\Phi_w)}{\rho_b\cdot\epsilon&space;\cdot&space;Q_\mathrm{ig}}," target="_blank"><img src="https://latex.codecogs.com/gif.latex?\mathrm{ROS}_{f,\mathrm{surface}}=\frac{I_{R}&space;\cdot&space;\zeta&space;\cdot&space;(1&plus;&space;\Phi_w)}{\rho_b\cdot\epsilon&space;\cdot&space;Q_\mathrm{ig}}," title="\mathrm{ROS}_{f,\mathrm{surface}}=\frac{I_{R} \cdot \zeta \cdot (1+ \Phi_w)}{\rho_b\cdot\epsilon \cdot Q_\mathrm{ig}}," /></a>
+
+where *I*<sub>R</sub> is the reaction intensity, i.e. the energy release rate per unit area of fire front [kJ\,m<sup>-2</sup> min<sup>-1</sup>; *&zeta;* is the propagating flux ratio, i.e. the proportion of *I<sub>R</sub>*  that heats adjacent fuel particles to ignition; *&Phi;*<sub>w</sub> is a multiplier that accounts for the effect of wind in increasing the effective value of *&zeta;*; *&rho;*<sub>b</sub> is the fuel bulk density [kg m<sup>-3</sup>}], assigned by PFT and weighted over the 1-, 10- and 100-hour dead fuel classes;  *&epsilon;* is the effective heating number, i.e. the proportion of a fuel particle that is heated to ignition temperature at the time flaming combustion starts; and *Q*<sub>ig</sub> is the heat of pre-ignition, i.e. the amount of heat required to ignite a given mass of fuel [kJ kg<sup>-1</sup>]. With fuel bulk density *&rho;*<sub>b</sub> defined as a PFT parameter, surface-area-to-volume ratios change with fuel load." Assuming that fires burn longer under high fire danger, we define fire duration (*t*<sub>fire</sub>}) [min] as	
+<a href="https://www.codecogs.com/eqnedit.php?latex=t_\mathrm{fire}=\frac{241}{1&plus;240&space;\cdot&space;\exp(-11.06&space;\cdot&space;\mathrm{FDI})}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?t_\mathrm{fire}=\frac{241}{1&plus;240&space;\cdot&space;\exp(-11.06&space;\cdot&space;\mathrm{FDI})}" title="t_\mathrm{fire}=\frac{241}{1+240 \cdot \exp(-11.06 \cdot \mathrm{FDI})}" /></a>
 
 In the absence of topographic influence and changing wind directions during one fire event or discontinuities of the fuel bed, fires burn an elliptical shape. Thus, the mean fire area [in ha] is defined as follows:
-```math
-\overline{A_f}=\frac{\pi}{4 \cdot L_B} \cdot D_T^2\cdot 10^{-4}
-```
-with $`L_B`$ is length to breadth ratio of elliptical fire, and $`D_T`$ is the length of major axis with:
-```math
-D_T=\mathrm{ROS}_{f,\mathrm{surface}} \cdot t_\mathrm{fire} + \mathrm{ROS}_{b,\mathrm{surface}} \cdot t_\mathrm{fire}
-```
-with ROS$`_{b,\mathrm{surface}}`$, surface as the backward rate of spread. $`L_B`$ for grass and trees, respectively, is weighted depending on the foliage projective cover of grasses relative to woody PFTs in each grid cell.  
-SPITFIRE differentiates fire effects depending on burning conditions (intra- and interannual). If fires have developed insufficient surface fire intensity (< 50 kW m$`^{-1}`$), ignitions are extinguished (and not counted in the model output). If the surface fire intensity has supported high enough scorch height of the flames, resulting scorching of the crown is simulated. Here, the tree architecture through the crown length, height of the tree determines fire effects and describes an important feedback between vegetation and fire in the model. PFT-specific parameters describe the trees sensitivity to or influence on scorch height and crown scorch. Surface fires consume dead fuel and live grass as a function of their fuel moisture content. The amount of biomass burnt results from crown scorch and surface fuel consumption.  
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\overline{A_f}=\frac{\pi}{4&space;\cdot&space;L_B}&space;\cdot&space;D_T^2\cdot&space;10^{-4}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\overline{A_f}=\frac{\pi}{4&space;\cdot&space;L_B}&space;\cdot&space;D_T^2\cdot&space;10^{-4}" title="\overline{A_f}=\frac{\pi}{4 \cdot L_B} \cdot D_T^2\cdot 10^{-4}" /></a>
+
+with *L*<sub>B</sub> is length to breadth ratio of elliptical fire, and *D*<sub>T</sub> is the length of major axis with:
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=D_T=\mathrm{ROS}_{f,\mathrm{surface}}&space;\cdot&space;t_\mathrm{fire}&space;&plus;&space;\mathrm{ROS}_{b,\mathrm{surface}}&space;\cdot&space;t_\mathrm{fire}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?D_T=\mathrm{ROS}_{f,\mathrm{surface}}&space;\cdot&space;t_\mathrm{fire}&space;&plus;&space;\mathrm{ROS}_{b,\mathrm{surface}}&space;\cdot&space;t_\mathrm{fire}" title="D_T=\mathrm{ROS}_{f,\mathrm{surface}} \cdot t_\mathrm{fire} + \mathrm{ROS}_{b,\mathrm{surface}} \cdot t_\mathrm{fire}" /></a>
+
+with ROS<sub>b,surface</sub>, surface as the backward rate of spread. *L*<sub>B</sub> for grass and trees, respectively, is weighted depending on the foliage projective cover of grasses relative to woody PFTs in each grid cell.  
+SPITFIRE differentiates fire effects depending on burning conditions (intra- and interannual). If fires have developed insufficient surface fire intensity (< 50 kW m<sup>-1</sub>), ignitions are extinguished (and not counted in the model output). If the surface fire intensity has supported high enough scorch height of the flames, resulting scorching of the crown is simulated. Here, the tree architecture through the crown length, height of the tree determines fire effects and describes an important feedback between vegetation and fire in the model. PFT-specific parameters describe the trees sensitivity to or influence on scorch height and crown scorch. Surface fires consume dead fuel and live grass as a function of their fuel moisture content. The amount of biomass burnt results from crown scorch and surface fuel consumption.  
 Post-fire mortality is modelled as a result of two fire mortality causes: crown and cambial damage. The latter occurs when insufficient bark thickness allows the heat of the fire to damage the cambium. It is defined as the ratio of the residence time of the fire to the critical time for cambial damage. The probability of mortality due to crown damage (CK) is:
-```math
-P_m(\mathrm{CK})=r_\mathrm{CK} \cdot \mathrm{CK}^p,
-```
-where $`r_\mathrm{CK}`$ is a resistance factor between 0 and 1, and $`p`$ is in the range of 3 to 4. The biomass of trees which die from either mortality cause is added to the respective dead fuel classes.  
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=P_m(\mathrm{CK})=r_\mathrm{CK}&space;\cdot&space;\mathrm{CK}^p," target="_blank"><img src="https://latex.codecogs.com/gif.latex?P_m(\mathrm{CK})=r_\mathrm{CK}&space;\cdot&space;\mathrm{CK}^p," title="P_m(\mathrm{CK})=r_\mathrm{CK} \cdot \mathrm{CK}^p," /></a>
+
+where *r*<sub>CK</sub> is a resistance factor between 0 and 1, and *p* is in the range of 3 to 4. The biomass of trees which die from either mortality cause is added to the respective dead fuel classes.  
 In summary, the PFT composition and productivity strongly influences fire risk through the moisture of extinction, fire spread through composition of fuel classes (fine vs. coarse fuel), openness of the canopy and fuel moisture, fire effects through stem diameter, crown length and bark thickness of the average tree individual. The higher the proportion of grasses in a grid cell the faster fires can spread, the smaller the trees and/or the thinner their bark the higher the proportion of the crown scorched and the higher their mortality.
 
 ## Technical Note
