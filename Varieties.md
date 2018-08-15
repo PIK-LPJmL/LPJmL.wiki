@@ -43,9 +43,7 @@ Phu is calculated:
   - for winter wheat/rapeseed (Fig1 and 2, left panel and [phen_variety.c](
     https://github.com/PIK-LPJmL/LPJmL/blob/master/src/crop/phen_variety.c))
 
-```math
-Phu_{winter}    =    max(Phu_{low},-0.1081*(sdate-keyday)^2+3.1633*(sdate-keyday)+Phu_{high})  
-```  
+<a href="https://www.codecogs.com/eqnedit.php?latex=Phu_{winter}&space;=&space;max(Phu_{low},-0.1081*(sdate-keyday)^2&plus;3.1633*(sdate-keyday)&plus;Phu_{high})" target="_blank"><img src="https://latex.codecogs.com/gif.latex?Phu_{winter}&space;=&space;max(Phu_{low},-0.1081*(sdate-keyday)^2&plus;3.1633*(sdate-keyday)&plus;Phu_{high})" title="Phu_{winter} = max(Phu_{low},-0.1081*(sdate-keyday)^2+3.1633*(sdate-keyday)+Phu_{high})" /></a>
 
 with
 
@@ -64,10 +62,9 @@ and
     [phen_variety.c](
     https://github.com/PIK-LPJmL/LPJmL/blob/master/src/crop/phen_variety.c))
 
-```math 
-PHU_{spring} = min(PHU_{low},max(T_{B},T_{A20})*200)  
-```   
-where $`T_{B}`$ is the base temperature (0°C) and $`T_A20`$ is the 20-year mean
+<a href="https://www.codecogs.com/eqnedit.php?latex=PHU_{spring}&space;=&space;min(PHU_{low},max(T_{B},T_{A20})*200)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?PHU_{spring}&space;=&space;min(PHU_{low},max(T_{B},T_{A20})*200)" title="PHU_{spring} = min(PHU_{low},max(T_{B},T_{A20})*200)" /></a>
+ 
+where *T<sub>B</sub>* is the base temperature (0°C) and *T<sub>A20</sub>* is the 20-year mean
 annual temperature
 
 and
@@ -93,10 +90,9 @@ spring rapeseed.
 PHU is calculated (Fig.3)
 as:
 
-```math 
-PHU = min(1600, max(1000, max(T_{value},T_{A20})*167) 
-```   
-with $` T_{value}`$ = 6°C 
+<a href="https://www.codecogs.com/eqnedit.php?latex=PHU&space;=&space;min(1600,&space;max(1000,&space;max(T_{value},T_{A20})*167)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?PHU&space;=&space;min(1600,&space;max(1000,&space;max(T_{value},T_{A20})*167)" title="PHU = min(1600, max(1000, max(T_{value},T_{A20})*167)" /></a>
+
+with *T<sub>value</sub> = 6°C 
 
 ![](sunflower_phu.png) 
 Figure 3: PHU for sunflower calculated from 20-years mean annual
@@ -107,10 +103,9 @@ temperature.
 Distinguish between a tropical and a temperate cultivar with different
 base temperatures depending on the mean annual temperature (Fig4).
 
-```math 
-T_{B}=min(T_{value,min},max(T_{value},T_{A20}-T_{value,diff}))  
-```
-with $` T_{value}`$ = 5°C, $` T_{value,min}`$ = 15°C and $`T_{value,diff}`$ = 3°C.
+<a href="https://www.codecogs.com/eqnedit.php?latex=T_{B}=min(T_{value,min},max(T_{value},T_{A20}-T_{value,diff}))" target="_blank"><img src="https://latex.codecogs.com/gif.latex?T_{B}=min(T_{value,min},max(T_{value},T_{A20}-T_{value,diff}))" title="T_{B}=min(T_{value,min},max(T_{value},T_{A20}-T_{value,diff}))" /></a>
+
+with *T<sub>value</sub> = 5°C, *T<sub>value,min</sub> = 15°C and *T<sub>value,diff</sub> = 3°C.
 
 ![](maize_basetemp.png)
 Figure 4: Base temperature for maize calculated from 20-years mean
