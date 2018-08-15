@@ -106,7 +106,7 @@ where *T*<sub>max</sub>} and *T*<sub>dew</sub> are the daily maximum and dew-poi
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=P_\mathrm{spread}=\left\{&space;\begin{array}{r}&space;1-\omega_0/m_e,&space;\quad&space;\omega_0&space;\le&space;m_e\\&space;0,&space;\quad&space;\omega_0>m_e&space;\end{array}&space;\right&space;." target="_blank"><img src="https://latex.codecogs.com/gif.latex?P_\mathrm{spread}=\left\{&space;\begin{array}{r}&space;1-\omega_0/m_e,&space;\quad&space;\omega_0&space;\le&space;m_e\\&space;0,&space;\quad&space;\omega_0>m_e&space;\end{array}&space;\right&space;." title="P_\mathrm{spread}=\left\{ \begin{array}{r} 1-\omega_0/m_e, \quad \omega_0 \le m_e\\ 0, \quad \omega_0>m_e \end{array} \right ." /></a>
 
-Combining NI and $`P_\mathrm{spread}`$, we can calculate the fire danger index FDI:
+Combining NI and *P*<sub>spread</sub>, we can calculate the fire danger index FDI:
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=\mathrm{FDI}=\max\left\{0,1-\frac{1}{m_e}\cdot&space;\exp\left(-\mathrm{NI}\cdot\sum_{p=1}^{n}&space;\frac{\alpha_p}{n}&space;\right)&space;\right\}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\mathrm{FDI}=\max\left\{0,1-\frac{1}{m_e}\cdot&space;\exp\left(-\mathrm{NI}\cdot\sum_{p=1}^{n}&space;\frac{\alpha_p}{n}&space;\right)&space;\right\}" title="\mathrm{FDI}=\max\left\{0,1-\frac{1}{m_e}\cdot \exp\left(-\mathrm{NI}\cdot\sum_{p=1}^{n} \frac{\alpha_p}{n} \right) \right\}" /></a>
 
@@ -117,10 +117,11 @@ to interpret the qualitative fire risk in quantitative terms. The value of *&alp
 where 
 <a href="https://www.codecogs.com/eqnedit.php?latex=k(P_D)=30.0\cdot&space;\exp(-0.5&space;\cdot&space;\sqrt{P_D})." target="_blank"><img src="https://latex.codecogs.com/gif.latex?k(P_D)=30.0\cdot&space;\exp(-0.5&space;\cdot&space;\sqrt{P_D})." title="k(P_D)=30.0\cdot \exp(-0.5 \cdot \sqrt{P_D})." /></a>
 
-*P*<sub>D</sub> is the population density [individuals km<sup>-2</sub>], and *a*(*N*<sub>D</sub> [ignitions individual<sup>-1</sup> day<sup>-1</sup>] is a parameter describing the inclination of humans to use fire and cause fire ignitions. In absence of further information *a*(*N*<sub>D</sub>) can be calculated from fire statistics using the following approach
+*P*<sub>D</sub> is the population density [individuals km<sup>-2</sup>], and *a*(*N*<sub>D</sub> [ignitions individual<sup>-1</sup> day<sup>-1</sup>] is a parameter describing the inclination of humans to use fire and cause fire ignitions. In absence of further information *a*(*N*<sub>D</sub>) can be calculated from fire statistics using the following approach
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=a(N_D)=\frac{N_{h,\mathrm{obs}}}{t_\mathrm{obs}&space;\cdot&space;\mathrm{LFS}&space;\cdot&space;\overline{P_D}}," target="_blank"><img src="https://latex.codecogs.com/gif.latex?a(N_D)=\frac{N_{h,\mathrm{obs}}}{t_\mathrm{obs}&space;\cdot&space;\mathrm{LFS}&space;\cdot&space;\overline{P_D}}," title="a(N_D)=\frac{N_{h,\mathrm{obs}}}{t_\mathrm{obs} \cdot \mathrm{LFS} \cdot \overline{P_D}}," /></a>
-where $`N_{h,\mathrm{obs}}`$ is the average number of human-caused fires observed during the observation years $`t_\mathrm{obs}`$ in a region with the average length of fire season (LFS) and the mean human population density. Assuming that all fires ignited in one day have the same burning conditions in a 0.5$`^\circ`$ grid cell with the grid cell size $`A`$, we combine fire danger, potential ignitions and the mean fire area $`A_f`$ to obtain daily total burnt area with:
+
+where *N*<sub>h,obs</sub> is the average number of human-caused fires observed during the observation years *t*<sub>obs</sub> in a region with the average length of fire season (LFS) and the mean human population density. Assuming that all fires ignited in one day have the same burning conditions in a 0.5&deg; grid cell with the grid cell size *A*, we combine fire danger, potential ignitions and the mean fire area *A*<sub>f</sub> to obtain daily total burnt area with:
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=a(N_D)=\frac{N_{h,\mathrm{obs}}}{t_\mathrm{obs}&space;\cdot&space;\mathrm{LFS}&space;\cdot&space;\overline{P_D}}," target="_blank"><img src="https://latex.codecogs.com/gif.latex?a(N_D)=\frac{N_{h,\mathrm{obs}}}{t_\mathrm{obs}&space;\cdot&space;\mathrm{LFS}&space;\cdot&space;\overline{P_D}}," title="a(N_D)=\frac{N_{h,\mathrm{obs}}}{t_\mathrm{obs} \cdot \mathrm{LFS} \cdot \overline{P_D}}," /></a>
 
