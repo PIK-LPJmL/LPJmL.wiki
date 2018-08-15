@@ -30,8 +30,8 @@ Stefanie Rost
 
 ## See Also
 
-[Plant functional types](Plant_functional_types), [Crop functional types](Crop_functional_types), [River routing](river routing), [Soilwater](Soilwater), [Photosynthesis](Photosynthesis), [CO2
-fertilization](CO2 fertilization), [water balance](water_balance)
+[Plant functional types](Plant_functional_types), [Crop functional types](Crop_functional_types), [River routing](River_routing), [Soilwater](Soilwater), [Photosynthesis](Photosynthesis), [CO2
+fertilization](CO2_fertilization), [water balance](water_balance)
 
 ## References
 
