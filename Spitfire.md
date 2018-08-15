@@ -98,18 +98,14 @@ Kirsten and Susanne are implementing and testing a version with
 
 ## Equations
 
-In SPITFIRE, fire disturbances are simulated as the fire processes risk, ignition, spread and effects separately. The climatic fire danger is based on the Nesterov index  NI$`(N_d)`$, which describes atmospheric conditions critical to fire risk for day $`N_d`$:
-```math
-\mathrm{NI}(N_d)=\sum_{if \mathrm{Pr}(d)\le 3 mm}^{N_d}T_{\max}(d)\cdot \big(T_{\max}(d)-T_\mathrm{dew}(d)\big)
-```
-where $`T_{\max}`$ and $`T_\mathrm{dew}`$ are the daily maximum and dew-point temperature, and $`d`$ is a positive temperature day with a precipitation of less than 3 mm. The probability of fire spread $`P_\mathrm{spread}`$ decreases linearly as litter moisture $`\omega_0`$ increases towards its moisture of extinction $`m_e`$:
-```math
-P_\mathrm{spread}=\left\{ 
- \begin{array}{r}
-  1-\omega_0/m_e, \quad \omega_0 \le m_e\\
-  0, \quad \omega_0>m_e
-   \end{array} \right .
-```
+In SPITFIRE, fire disturbances are simulated as the fire processes risk, ignition, spread and effects separately. The climatic fire danger is based on the Nesterov index  NI(*N<sub>d</sub>*), which describes atmospheric conditions critical to fire risk for day *N*<sub>d</sub>:
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\mathrm{NI}(N_d)=\sum_{if&space;\mathrm{Pr}(d)\le&space;3&space;mm}^{N_d}T_{\max}(d)\cdot&space;\big(T_{\max}(d)-T_\mathrm{dew}(d)\big)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\mathrm{NI}(N_d)=\sum_{if&space;\mathrm{Pr}(d)\le&space;3&space;mm}^{N_d}T_{\max}(d)\cdot&space;\big(T_{\max}(d)-T_\mathrm{dew}(d)\big)" title="\mathrm{NI}(N_d)=\sum_{if \mathrm{Pr}(d)\le 3 mm}^{N_d}T_{\max}(d)\cdot \big(T_{\max}(d)-T_\mathrm{dew}(d)\big)" /></a>
+
+where *T*<sub>max</sub>} and *T*<sub>dew</sub> are the daily maximum and dew-point temperature, and *d* is a positive temperature day with a precipitation of less than 3 mm. The probability of fire spread *P*<sub>spread</sub> decreases linearly as litter moisture *&omega;*<sub>0</sub> increases towards its moisture of extinction *m*<sub>e</sub>:
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=P_\mathrm{spread}=\left\{&space;\begin{array}{r}&space;1-\omega_0/m_e,&space;\quad&space;\omega_0&space;\le&space;m_e\\&space;0,&space;\quad&space;\omega_0>m_e&space;\end{array}&space;\right&space;." target="_blank"><img src="https://latex.codecogs.com/gif.latex?P_\mathrm{spread}=\left\{&space;\begin{array}{r}&space;1-\omega_0/m_e,&space;\quad&space;\omega_0&space;\le&space;m_e\\&space;0,&space;\quad&space;\omega_0>m_e&space;\end{array}&space;\right&space;." title="P_\mathrm{spread}=\left\{ \begin{array}{r} 1-\omega_0/m_e, \quad \omega_0 \le m_e\\ 0, \quad \omega_0>m_e \end{array} \right ." /></a>
+
 Combining NI and $`P_\mathrm{spread}`$, we can calculate the fire danger index FDI:
 ```math
 \mathrm{FDI}=\max\left\{0,1-\frac{1}{m_e}\cdot \exp\left(-\mathrm{NI}\cdot\sum_{p=1}^{n} \frac{\alpha_p}{n}  \right) \right\}
