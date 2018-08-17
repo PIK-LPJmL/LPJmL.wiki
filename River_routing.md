@@ -4,47 +4,44 @@
 
 The river routing module computes the lateral exchange of discharge
 between grid cells through the river network. For the transport
-directions we use the global ($`0.5^\circ\times 0.5^\circ`$)
+directions we use the global (<a href="https://www.codecogs.com/eqnedit.php?latex=0.5^\circ\times&space;0.5^\circ" target="_blank"><img src="https://latex.codecogs.com/gif.latex?0.5^\circ\times&space;0.5^\circ" title="0.5^\circ\times 0.5^\circ" /></a>)
 Simulated Topological Network ([STN-30](http://daac.ornl.gov//ISLSCP_II/guides/river_routing_stn_xdeg.html) drainage direction map (Vörösmarty et al., 2000). STN-30 organizes the
 Earth’s land area into drainage basins and provides the river network
 topology under the assumption that each grid cell can drain into one of
 the eight next-neighbor cells.
 
 The transport of water in the river channel is approximated by a cascade
-of linear reservoirs. River sections of length $`d`$ are divided into $`n`$
-homogeneous segments of length $`L`$, each behaving like a linear
+of linear reservoirs. River sections of length *d* are divided into *n*
+homogeneous segments of length *L*, each behaving like a linear
 reservoir:  
-```math
-n=\frac{d}{L}  
-```
-Following the unit hydrograph method (Nash, 1957), the outflow
-$`Q_{out}(t)`$ of a linear reservoir cascade for an instantaneous
-inflow $`Q_{in}`$ is given as:  
-```math
-Q_{out}(t) = Q_{in}(t) \cdot \dfrac{1}{K\Gamma(n)}
-\left( \dfrac{t}{K} \right) ^{n-1} \cdot e^{-t/K}  
-``` 
-where $`\Gamma(n)`$ is the gamma function that replaces $`(n-1)\!`$ to
-allow for non-integer values of $`n`$. $`K`$ is the storage parameter,
-defined as the hydraulic retention time of a single linear reservoir
-segment of length $`L`$. It can be calculated as the average travel time
-of water through a single river segment:  
-```math
-K = \dfrac{L}{v}  
-```
-where $`v`$ is the average flow velocity.
 
-The discharge routing in LPJmL is calculated at a time step of $`\Delta
-t=3`$ h. We assume a globally constant flow velocity $`v`$ of 1 m s$`^{-1}`$
-and a segment length $`L`$ of 10 km to calculate the parameters $`n`$ and
-$`K`$ for each route between grid cell mid points. At simulation begin,
+<a href="https://www.codecogs.com/eqnedit.php?latex=n=\frac{d}{L}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?n=\frac{d}{L}" title="n=\frac{d}{L}" /></a>  
+
+Following the unit hydrograph method (Nash, 1957), the outflow
+*Q<sub>out</sub>(t)* of a linear reservoir cascade for an instantaneous
+inflow *Q<sub>in</sub> is given as:  
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=Q_{out}(t)&space;=&space;Q_{in}(t)&space;\cdot&space;\dfrac{1}{K\Gamma(n)}&space;\left(&space;\dfrac{t}{K}&space;\right)&space;^{n-1}&space;\cdot&space;e^{-t/K}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?Q_{out}(t)&space;=&space;Q_{in}(t)&space;\cdot&space;\dfrac{1}{K\Gamma(n)}&space;\left(&space;\dfrac{t}{K}&space;\right)&space;^{n-1}&space;\cdot&space;e^{-t/K}" title="Q_{out}(t) = Q_{in}(t) \cdot \dfrac{1}{K\Gamma(n)} \left( \dfrac{t}{K} \right) ^{n-1} \cdot e^{-t/K}" /></a>
+ 
+where *&Gamma;(n)* is the gamma function that replaces (*n*-1) to
+allow for non-integer values of *n*. *K* is the storage parameter,
+defined as the hydraulic retention time of a single linear reservoir
+segment of length *L*. It can be calculated as the average travel time
+of water through a single river segment:  
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=K&space;=&space;\dfrac{L}{v}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?K&space;=&space;\dfrac{L}{v}" title="K = \dfrac{L}{v}" /></a>
+
+where *v* is the average flow velocity.
+
+The discharge routing in LPJmL is calculated at a time step of &Delta;*t*=3h. We assume a globally constant flow velocity *v* of 1 m s<sup>-1</sup>
+and a segment length *L* of 10 km to calculate the parameters *n* and
+*K* for each route between grid cell mid points. At simulation begin,
 for each route the unit hydrograph for a rectangular input impulse of
-length $`\Delta t`$ is calculated. Because the first equation assumes and
+length &Delta;*t* is calculated. Because the first equation assumes and
 instantaneous input impulse, we numerically determine the response to a
 rectangular input impulse by adding up the responses of a series of 100
 consecutive instantaneous input impulses. From the obtained unit
-hydrograph, the sum of outflow during each subsequent time step $`\Delta
-t`$ is recorded until 99% of the total input impulse has been released
+hydrograph, the sum of outflow during each subsequent time step &Delta;*t*  is recorded until 99% of the total input impulse has been released
 (maximum 24 time steps). During simulation the thus determined response
 function is then used to calculate the convolution integral for the flow
 packages routed through the network.
