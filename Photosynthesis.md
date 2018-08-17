@@ -47,15 +47,15 @@ Gross photosynthesis rate *A<sub>g</sub>* is the minimum of
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=A_g&space;=&space;min(J_E,J_C)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?A_g&space;=&space;min(J_E,J_C)" title="A_g = min(J_E,J_C)" /></a>
 
-Daily net photosynthesis $`A_{nd}`$ is given by  
+Daily net photosynthesis *A<sub>nd</sub>* is given by  
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=JJ&space;=&space;\frac{J_E&space;&plus;&space;J_C~~\sqrt{(J_E&space;&plus;&space;J_C&space;)^2~~&space;4&space;\theta&space;J_E&space;J_C}}{&space;2\theta}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?JJ&space;=&space;\frac{J_E&space;&plus;&space;J_C~~\sqrt{(J_E&space;&plus;&space;J_C&space;)^2~~&space;4&space;\theta&space;J_E&space;J_C}}{&space;2\theta}" title="JJ = \frac{J_E + J_C~~\sqrt{(J_E + J_C )^2~~ 4 \theta J_E J_C}}{ 2\theta}" /></a>
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=A_{nd}&space;=JJ\times&space;daylength&space;-&space;R_D" target="_blank"><img src="https://latex.codecogs.com/gif.latex?A_{nd}&space;=JJ\times&space;daylength&space;-&space;R_D" title="A_{nd} =JJ\times daylength - R_D" /></a>
 
-with leaf respiration $`R_D=b\cdot V_R`$ so that $`V_R`$ is included in
-$`J_C`$ and $`R_D`$. To calculate optimal $`A_{nd}`$, the zero point of the
-first derivative is calculated (i.e. $`\frac{\partial A_{nd}}{\partial V_R}=0`$). The so derived maximum Rubisco capacity $`V_M`$ is  
+with leaf respiration *R<sub>D</sub>*=*b*&middot; *V<sub>R</sub>* so that *V<sub>R</sub>* is included in
+*J<sub>C</sub>* and *R<sub>D</sub>*. To calculate optimal *A<sub>nd</sub>*, the zero point of the
+first derivative is calculated (i.e. <a href="https://www.codecogs.com/eqnedit.php?latex=\frac{\partial&space;A_{nd}}{\partial&space;V_R}=0" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{\partial&space;A_{nd}}{\partial&space;V_R}=0" title="\frac{\partial A_{nd}}{\partial V_R}=0" /></a>). The so derived maximum Rubisco capacity *V<sub>M</sub>* is  
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=V_M=\frac{1}{b}&space;\frac{c_1}{c_2}\left((2\theta-1)s-(2\theta&space;s-c_2)&space;\sigma\right)APAR" target="_blank"><img src="https://latex.codecogs.com/gif.latex?V_M=\frac{1}{b}&space;\frac{c_1}{c_2}\left((2\theta-1)s-(2\theta&space;s-c_2)&space;\sigma\right)APAR" title="V_M=\frac{1}{b} \frac{c_1}{c_2}\left((2\theta-1)s-(2\theta s-c_2) \sigma\right)APAR" /></a>
 
@@ -66,10 +66,10 @@ with
 The form of *JJ* as a function of *J<sub>C</sub>* can be visualized for different
 values of *&theta;* when *J<sub>E</sub>* is assumed to be 10 with
 
-
 <img src="And_func.png" width="80%"/>  
 
-Values for $`\theta`$ close to one are reported by Collatz et al. (1990,
+
+Values for *&theta;* close to one are reported by Collatz et al. (1990,
 Plant, Cell and Environment), [Collatz et al.](http://www.sciencedirect.com/science/article/pii/0168192391900028)
 (Agricultural and Forest Meteorology, 1991).  
 The net daytime photosynthesis is given by adding the dark
@@ -81,7 +81,7 @@ This is a bit confusing because this correction assumes that dark
 respiration occurs only during daytime.
 
 In addition the photosynthesis rate can be related to canopy conductance
-through the $`CO_2`$ diffusion gradient between the atmosphere and
+through the *CO<sub>2</sub>* diffusion gradient between the atmosphere and
 intercellular air spaces:  
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=g_c=g_{\min}&plus;\frac{1.6A_{dt}}{p_a(1-\lambda)}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?g_c=g_{\min}&plus;\frac{1.6A_{dt}}{p_a(1-\lambda)}" title="g_c=g_{\min}+\frac{1.6A_{dt}}{p_a(1-\lambda)}" /></a>
@@ -89,15 +89,15 @@ intercellular air spaces:
  
 <a href="https://www.codecogs.com/eqnedit.php?latex=A_{V2}&space;=&space;A_{dt}&space;=p_a(g_c-g_{\min})(1-\lambda)/1.6" target="_blank"><img src="https://latex.codecogs.com/gif.latex?A_{V2}&space;=&space;A_{dt}&space;=p_a(g_c-g_{\min})(1-\lambda)/1.6" title="A_{V2} = A_{dt} =p_a(g_c-g_{\min})(1-\lambda)/1.6" /></a>
 
-where $`g_{\min}`$ is the PFT-specific minimum canopy conductance scaled
-by FPC. Combining both methods determining $`A_{dt}`$ as $`A_{V1}`$ and
-$`A_{V2}`$ gives:  
+where *g<sub>min</sub>* is the PFT-specific minimum canopy conductance scaled
+by FPC. Combining both methods determining *A<sub>dt</sub>* as *A<sub>V1</sub>* and
+*A<sub>V2</sub>* gives:  
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=0=A_{dt}-A_{dt}=&space;A_{V1}-A_{V2}=A_{nd}&plus;(1-daylength/24)R_D-p_a(g_c-g_{\min})(1-\lambda)/1.6" target="_blank"><img src="https://latex.codecogs.com/gif.latex?0=A_{dt}-A_{dt}=&space;A_{V1}-A_{V2}=A_{nd}&plus;(1-daylength/24)R_D-p_a(g_c-g_{\min})(1-\lambda)/1.6" title="0=A_{dt}-A_{dt}= A_{V1}-A_{V2}=A_{nd}+(1-daylength/24)R_D-p_a(g_c-g_{\min})(1-\lambda)/1.6" /></a>
 
-This equation has to be solved for $`\lambda`$ which is not possible
-analytically because of occurrence in $`A_{nd}`$ and in the second term.
-Therefore a numerical bisection algorithm is used to obtain $`\lambda`$
+This equation has to be solved for *&lambda;* which is not possible
+analytically because of occurrence in *A<sub>nd</sub>* and in the second term.
+Therefore a numerical bisection algorithm is used to obtain *&lambda;*
 solving the equation. Canopy conductance is calculated as a function of
 potential photosynthesis rate and water stress, through coupling of the
 photosynthesis and water balance modules.
@@ -107,7 +107,7 @@ photosynthesis and water balance modules.
 **Farquhar et al. (1980)**
 
 Farquhar et al. (1980) developed a model of photosynthetic assimilation
-of $`CO_2`$ in C3 species leaves. This model estimates leaf photosynthesis by
+of CO<sub>2</sub> in C3 species leaves. This model estimates leaf photosynthesis by
 simulating and integrating its biochemical processes at the
 sub-organelle level. The model outputs are compatible with their direct
 comparison with measurements of gas exchange and other variables carried
@@ -138,7 +138,7 @@ step.
 | Js(Tl,Vm)         | is photosynthetic rate, limited by sucrose synthesis |
 | Rd(Tl,Vm)         | is the rate of “day respiration”                     |
 
-$`An=min(Je,Jc,Js)-Rd`$
+<a href="https://www.codecogs.com/eqnedit.php?latex=An=min(Je,Jc,Js)-Rd" target="_blank"><img src="https://latex.codecogs.com/gif.latex?An=min(Je,Jc,Js)-Rd" title="An=min(Je,Jc,Js)-Rd" /></a>
 
 Je, Jc, Js are functions of kinetic constant, leaf properties and
 environmental factors. The parameters that may vary from leaf to leaf
@@ -154,14 +154,12 @@ practice the solve two quadractic equations (A8 and A9 in: Collatz et
 al., 1991) for their smaller roots. The solution is given by the
 quadratic formula for the roots of the general quadratic equation:
 
-```math
-0=ax^2+bx+c
-```
-```math
-x=\frac{-b-\sqrt{b^2-4ac}}{2a}  
-```
+<a href="https://www.codecogs.com/eqnedit.php?latex=0=ax^2&plus;bx&plus;c" target="_blank"><img src="https://latex.codecogs.com/gif.latex?0=ax^2&plus;bx&plus;c" title="0=ax^2+bx+c" /></a>
 
-that is how the photosynthesis rate assumes its form (see eq. for $`A_{nd}`$).
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=x=\frac{-b-\sqrt{b^2-4ac}}{2a}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?x=\frac{-b-\sqrt{b^2-4ac}}{2a}" title="x=\frac{-b-\sqrt{b^2-4ac}}{2a}" /></a>
+
+that is how the photosynthesis rate assumes its form (see eq. for *A<sub>nd</sub>*).
 
 The two sub-models (stomatal conductance and photosynthesis ) are
 interdependent at the leaf level (An requires gs, and gs require An). A
@@ -170,11 +168,11 @@ methods.
 
 **Haxeltine and Prentice (1996a,b)**  
 Their photosynthesis model is based on Farquhar et al. (1980) and
-Collatz et al. (1991). They calculate $`Je`$, $`Jc`$, $`Rd`$ as in Collatz et
-al. (1991), but not considering Js.
+Collatz et al. (1991). They calculate *Je*, *Jc*, *Rd* as in Collatz et
+al. (1991), but not considering *Js*.
 
 Furthermore, instead of prescribing values for the Rubisco capacity
-($`Vm`$), they developed an optimization algorithm to predict the value of
+(*Vm*), they developed an optimization algorithm to predict the value of
 Vm (monthly). It gives the maximum, non-water stressed, daily rate of
 net photosynthesis. This has the important feature that it can predict
 light efficiencies independently of PAR (Haxeltine and Prentice, 1996b).
@@ -183,9 +181,9 @@ the underlying theory makes it possible to predict the light-use
 efficiency from environmental variables (Sitch et al., 2003).
 
 Another difference with Collatz et al. (1991) is due to the introduction
-of the parameter $`lambda`$, which is equal to the (constant) ratio of
+of the parameter *&lambda;*, which is equal to the (constant) ratio of
 intercellular (ci) to ambient (ca) CO2 concentration. So eq. A4 (Collatz
-et al., 1991) is replaced by $`ci=\lambda\cdot ca`$ (Haxeltine and Prentice,
+et al., 1991) is replaced by *ci=&lambda;&middot; ca* (Haxeltine and Prentice,
 1996a, pg. 554). The lambda value used in the photosynthesis function is
 its maximum value under non-water stressed conditions (Eq.7 in:
 Haxeltine and Prentice, 1996b). The use of this parameter, avoids the
@@ -200,13 +198,13 @@ The following step is then to calculate the photosynthesis rate under
 **water-stressed conditions**:
 
 Water-stress results in a lower average day time canopy conductance
-($`gc`$), which is computed by Eq. 20 (Haxeltine and Prentice, 1996b).
+(*gc*), which is computed by Eq. 20 (Haxeltine and Prentice, 1996b).
 
 A **water stressed lambda value** (lower than the optimal one) is
 needed, because photosynthesis may be related to canopy conductance
 through the diffusion gradient in CO2 concentration implied by the
 difference in CO2 concentration between the atmosphere and intercellular
-air spaces (Eq. 18 in: Haxeltine and Prentice, 1996b). $`lambda`$ is
+air spaces (Eq. 18 in: Haxeltine and Prentice, 1996b). *lambda* is
 computed by a bisection method (an iterative mathematical procedure to
 find a solution which is known to lie inside an certain interval?).
 
