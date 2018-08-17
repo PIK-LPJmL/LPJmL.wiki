@@ -7,15 +7,14 @@ ammonia. Then the litter decomposition is calculated.
 
 ## Soil mineralization
 
-Fluxes ($`F`$) of carbon and nitrogen for slow ($`s`$) and fast ($`f`$) pools
-($`P`$) depending on parameters $`k_{soil10}^{f}=`$0.03 and
-$`k_{soil10}^{s}=`$0.001 (per year) and the $`R(T)`$ as a function of
-temperature ($`T`$) and soil moisture ($`M`$) per soil layer ($`l`$).
+Fluxes (*F*) of carbon and nitrogen for slow (*s*) and fast (*f*) pools
+(*P*) depending on parameters *k<sub>soil10</sub><sup>f</sup>=0.03* and
+*k<sub>soil10</sub><sup>s</sup>=0.001* (per year) and the *R(T)* as a function of
+temperature (*T*) and soil moisture (*M*) per soil layer (*l*).
 
-  - $`R(T_{l}) = T_{l} \cdot (0.04021601 - 5.00505434 \cdot M_{l}^3 +4.26937932 \cdot M_{l}^2 + 0.71890122 \cdot M_{l})`$
-  - $`F_l^x = \max(0, P_l^x \cdot (1 - \exp(-k_{soil10}^{x} \cdot
-    R (T_l))), x \in ~(s,f)`$
-  - $`miner_{soil, l} = F_l^f + F_l^s`$
+  - <a href="https://www.codecogs.com/eqnedit.php?latex=R(T_{l})&space;=&space;T_{l}&space;\cdot&space;(0.04021601&space;-&space;5.00505434&space;\cdot&space;M_{l}^3&space;&plus;4.26937932&space;\cdot&space;M_{l}^2&space;&plus;&space;0.71890122&space;\cdot&space;M_{l})" target="_blank"><img src="https://latex.codecogs.com/gif.latex?R(T_{l})&space;=&space;T_{l}&space;\cdot&space;(0.04021601&space;-&space;5.00505434&space;\cdot&space;M_{l}^3&space;&plus;4.26937932&space;\cdot&space;M_{l}^2&space;&plus;&space;0.71890122&space;\cdot&space;M_{l})" title="R(T_{l}) = T_{l} \cdot (0.04021601 - 5.00505434 \cdot M_{l}^3 +4.26937932 \cdot M_{l}^2 + 0.71890122 \cdot M_{l})" /></a>
+  - <a href="https://www.codecogs.com/eqnedit.php?latex=F_l^x&space;=&space;\max(0,&space;P_l^x&space;\cdot&space;(1&space;-&space;\exp(-k_{soil10}^{x}&space;\cdot&space;R&space;(T_l))),&space;x&space;\in&space;~(s,f)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?F_l^x&space;=&space;\max(0,&space;P_l^x&space;\cdot&space;(1&space;-&space;\exp(-k_{soil10}^{x}&space;\cdot&space;R&space;(T_l))),&space;x&space;\in&space;~(s,f)" title="F_l^x = \max(0, P_l^x \cdot (1 - \exp(-k_{soil10}^{x} \cdot R (T_l))), x \in ~(s,f)" /></a>
+  - <a href="https://www.codecogs.com/eqnedit.php?latex=miner_{soil,&space;l}&space;=&space;F_l^f&space;&plus;&space;F_l^s" target="_blank"><img src="https://latex.codecogs.com/gif.latex?miner_{soil,&space;l}&space;=&space;F_l^f&space;&plus;&space;F_l^s" title="miner_{soil, l} = F_l^f + F_l^s" /></a>
 
 Whereas the fluxes for carbon go completely to the atmosphere,
 mineralized nitrogen is going to an intermediate ammonia pool in order
@@ -31,17 +30,16 @@ The decomposition is as described in Sitch et al. 2003 and nitrogen
 decomposition is linked into this. Here, the partition of the entire
 decomposed material is described.
 
-Carbon and nitrogen material that is to be decomposed ($Decom$ for C and
-N) is divided between the mineralized part ($`Af`$) and the part for
-humification $`(1-Af)`$.  
+Carbon and nitrogen material that is to be decomposed (*Decom* for C and
+N) is divided between the mineralized part (*Af*) and the part for
+humification *(1-Af)*.  
 The mineralized carbon goes to the atmosphere and the nitrogen goes to
-an intermediate NH$`_4`$ pool.  
-The other part is divided between slow ($s$) and fast ($f$) carbon and
-nitrogen soil pools ($P$) with parameter $Ff$ for the portion that goes
+an intermediate *NH$<sub>4</sub>* pool.  
+The other part is divided between slow (*s*) and fast (*f*) carbon and
+nitrogen soil pools (*P*) with parameter *Ff* for the portion that goes
 to the fast soil pool.
 
-  - $`P_l^f = P_l^f + Ff \cdot (1-Af)\cdot Decom \cdot
-    Soilshift_l^f`$
+  - <a href="https://www.codecogs.com/eqnedit.php?latex=P_l^f&space;=&space;P_l^f&space;&plus;&space;Ff&space;\cdot&space;(1-Af)\cdot&space;Decom&space;\cdot&space;Soilshift_l^f" target="_blank"><img src="https://latex.codecogs.com/gif.latex?P_l^f&space;=&space;P_l^f&space;&plus;&space;Ff&space;\cdot&space;(1-Af)\cdot&space;Decom&space;\cdot&space;Soilshift_l^f" title="P_l^f = P_l^f + Ff \cdot (1-Af)\cdot Decom \cdot Soilshift_l^f" /></a>
   - $`P_l^s = P_l^s + (1-Ff)\cdot (1-Af)\cdot Decom \cdot
     Soilshift_l^s`$
 
