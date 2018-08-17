@@ -9,7 +9,7 @@ Managed land with grassy vegetation is treated as pasture on which the grass is 
 So far, removal of grass biomass on managed grassland occurred globally
 with only one rule: reducing the leaf biomass to 50% when the
 accumulated NPP since the last harvest event was more than 100 g C
-m$`^{-2}`$. Here, this option is accompanied by a second rule and
+*m<sup>-2</sup>*. Here, this option is accompanied by a second rule and
 allocation is changed to daily.
 
 ## Details
@@ -39,11 +39,11 @@ and allocation.
     not be any growth!
   - biomass increment is the daily NPP
   - actual biomass increment is used to achieve today’s lmtorm.
-      - bm_inc $`>`$ 0: none of the pools decreases, no reallocation
+      - bm_inc > 0: none of the pools decreases, no reallocation
         between leaves and roots can occur (i.e. the increment which is
         going to the leaf must be between 0 and the total daily
         increment).
-      - bm_inc $`<`$ 0: both pools are reduced proportionally
+      - bm_inc < 0: both pools are reduced proportionally
 
 ### Harvest conditions
 
@@ -51,10 +51,10 @@ In order to enhance the productivity of marginal areas and to preserve
 the productivity of areas with the landuse ‘other’, we introduce two
 conditions for a harvest event:
 
-1.  Leaf biomass $`>`$ 100 gC m$`^{-2}`$ induces harvest of 75% of leaf
+1.  Leaf biomass > 100 gC m<sup>-2</sup> induces harvest of 75% of leaf
     biomass
-2.  Leaf biomass $`<`$ 75% of maximum leaf biomass AND leaf biomass $`>`$
-    1 gC m$`^{-2}`$ induces harvest of 75% of leaf biomass
+2.  Leaf biomass < 75% of maximum leaf biomass AND leaf biomass >
+    1 gC m<sup>-2</sup> induces harvest of 75% of leaf biomass
 
 For the second condition, maximum leaf biomass is recorded in a variable
 Pftgrass->max_leaf (grass.h, introduced in reading the restart in
