@@ -9,14 +9,14 @@ intercepted at an LAI of 3 (e.g. maize) to 5.
 The LAI is closely related to the [fpar](fpar) computations based on
 Lambert and Beer’s law  
 
-$`fpar = 1 - \exp (-0.5  \cdot LAI)`$
+<a href="https://www.codecogs.com/eqnedit.php?latex=fpar&space;=&space;1&space;-&space;\exp&space;(-0.5&space;\cdot&space;LAI)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?fpar&space;=&space;1&space;-&space;\exp&space;(-0.5&space;\cdot&space;LAI)" title="fpar = 1 - \exp (-0.5 \cdot LAI)" /></a>
 
 but this may not be suitable for all crops. It works well for wheat, but
 not for maize.  
 For maize, which basically does not ever reach LAI values of \>5, a
 linear relationship of LAI and fpar has been described,  
 
-$`fpar = 0.2558 \cdot LAI-0.0024`$
+<a href="https://www.codecogs.com/eqnedit.php?latex=fpar&space;=&space;0.2558&space;\cdot&space;LAI-0.0024" target="_blank"><img src="https://latex.codecogs.com/gif.latex?fpar&space;=&space;0.2558&space;\cdot&space;LAI-0.0024" title="fpar = 0.2558 \cdot LAI-0.0024" /></a>
 
 ![fpar_maize](/uploads/2edc195188bff13f5aac329002adbb4d/fpar_maize.png)
 
