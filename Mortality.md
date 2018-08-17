@@ -22,19 +22,19 @@ For a detailed description see Sitch et al. 2003
 In [src/tree/mortality_tree.c](https://github.com/PIK-LPJmL/LPJmL/blob/master/src/tree/mortality_tree.c) :  
 Growth efficiency mortality:  
 
-$`bm_{\delta}=\frac{bm_inc}{nind}-turnover_{ind}`$ 
+<a href="https://www.codecogs.com/eqnedit.php?latex=bm_{\delta}=\frac{bm_inc}{nind}-turnover_{ind}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?bm_{\delta}=\frac{bm_inc}{nind}-turnover_{ind}" title="bm_{\delta}=\frac{bm_inc}{nind}-turnover_{ind}" /></a> 
 
-if($`bm_{\delta}<0`$)  
-   $`bm_{\delta}=0`$
+if(*bm<sub>&delta;</sub><0*)  
+   *bm<sub>&delta;=0*
 
-$`mort=\frac{mort_{max}}{(1+k_{mort} \cdot bm_{\delta}/ind.leaf/sla)}`$
+<a href="https://www.codecogs.com/eqnedit.php?latex=mort=\frac{mort_{max}}{(1&plus;k_{mort}&space;\cdot&space;bm_{\delta}/ind.leaf/sla)}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?mort=\frac{mort_{max}}{(1&plus;k_{mort}&space;\cdot&space;bm_{\delta}/ind.leaf/sla)}" title="mort=\frac{mort_{max}}{(1+k_{mort} \cdot bm_{\delta}/ind.leaf/sla)}" /></a>
 
 Mortality from heat stress:  
 <code>
-if(mtemp\_max\>pft~~<span style="text-align:right;">par</span>~~\>twmax)  
+if(mtemp\_max\>pft~~<span style="text-align:right;">par</span>~~\>twmax) 
 {  
- heatstress=tree-\>gddtw/ramp\_gddtw;  
- if(heatstress\>1)  
+ heatstress=tree-\>gddtw/ramp\_gddtw;
+   if(heatstress\>1)  
   heatstress=1;  
  mort+=heatstress;  
 }  
