@@ -6,32 +6,32 @@
 
 |            |                                                  |
 | ---------- | ------------------------------------------------ |
-| $`u\le-v`$  | $`daylength=0`$                                    |
-| $`-v<u<v`$ | $`daylength=24\cdot \arccos(-u/v)\cdot 1/\pi`$ |
-| $`u\ge v`$  | $`daylength=24`$                                   |
+| *u &#8804; -v*| *daylength=0*                                    |
+| *-v<u<v* | *daylength=24 &middot; arccos(-u/v) &middot; 1/&pi;* |
+| *u &#8805; v*  | *daylength=24*                                   |
 
 ## PAR: Photosynthetically Active Radiation
 
-$`PAR`$ is Photosynthetically Active Radiation $`[Wm^{-2}]`$. It is
+*PAR* is Photosynthetically Active Radiation *[Wm<sup>-2</sup>]*. It is
 assumed to be 50% of shortwave incoming solar radiation (Prentice et
 al., 1993; Haxeltine and Prentice, 1996).  
-$`FPAR`$ is the Fraction of absorbed $`PAR`$, dimensionless [0-1]  
-$`APAR = PAR \cdot FPAR`$
+*FPAR* is the Fraction of absorbed *PAR*, dimensionless [0-1]  
+*APAR = PAR &middot; FPAR*
 
 according to Prentice et al. 1993, daily short-wave radiation is  
-$`rs_{day} = 2 \cdot w \cdot ( u\cdot \arccos(-u/v) + v\cdot\sin(\arccos(-u/v)) ) \cdot k`$  
+<a href="https://www.codecogs.com/eqnedit.php?latex=rs_{day}&space;=&space;2&space;\cdot&space;w&space;\cdot&space;(&space;u\cdot&space;\arccos(-u/v)&space;&plus;&space;v\cdot\sin(\arccos(-u/v))&space;)&space;\cdot&space;k" target="_blank"><img src="https://latex.codecogs.com/gif.latex?rs_{day}&space;=&space;2&space;\cdot&space;w&space;\cdot&space;(&space;u\cdot&space;\arccos(-u/v)&space;&plus;&space;v\cdot\sin(\arccos(-u/v))&space;)&space;\cdot&space;k" title="rs_{day} = 2 \cdot w \cdot ( u\cdot \arccos(-u/v) + v\cdot\sin(\arccos(-u/v)) ) \cdot k" /></a>
 and par is  
-$`par = w\cdot (u\cdot \arccos(-u/v)+v\cdot \sin(\arccos(-u/v)))\cdot k`$,  
-because $`par = rs_{day} \cdot 0.5`$
+<a href="https://www.codecogs.com/eqnedit.php?latex=par&space;=&space;w\cdot&space;(u\cdot&space;\arccos(-u/v)&plus;v\cdot&space;\sin(\arccos(-u/v)))\cdot&space;k" target="_blank"><img src="https://latex.codecogs.com/gif.latex?par&space;=&space;w\cdot&space;(u\cdot&space;\arccos(-u/v)&plus;v\cdot&space;\sin(\arccos(-u/v)))\cdot&space;k" title="par = w\cdot (u\cdot \arccos(-u/v)+v\cdot \sin(\arccos(-u/v)))\cdot k" /></a>,  
+because <a href="https://www.codecogs.com/eqnedit.php?latex=par&space;=&space;rs_{day}&space;\cdot&space;0.5" target="_blank"><img src="https://latex.codecogs.com/gif.latex?par&space;=&space;rs_{day}&space;\cdot&space;0.5" title="par = rs_{day} \cdot 0.5" /></a>
 
 in LPJmL code is implemented
 as:
 
 |            |                                                                              |
 | ---------- | ---------------------------------------------------------------------------- |
-| $`u\le -v`$ | $`par=0`$                                                                      |
-| $`-v<u<v`$ | $`par=w\cdot (u\cdot \arccos(-u/v)+v\cdot \sin(\arccos(-u/v)))\cdot k`$ |
-| $`u\ge v`$  | $`par=w\cdot u\cdot \pi\cdot k`$                                           |
+| *u &#8804; -v* | *par=0*                                                                      |
+| *-v<u<v* | *par=w &middot; (u &middot; arccos(-u/v)+v &middot; sin(arccos(-u/v))) &middot; k* |
+| *u &#8805; v*  | *par=w &middot; u &middot; &pi; &middot; k*                                           |
 
 ## PET: Potential Evapotranspiration
 
@@ -51,22 +51,22 @@ Potential Evapotranspiration (e.g., Thornthwaite, 1948; Penman, 1948;
 Turc, 1954; Priestley and Taylor, 1972), based entirely on weather
 variables (Jarvis and McNaughton, 1986).
 
-In LPJmL code, $`pet`$ ($`kg H_{2}O m^{-2} d^{-1} or mm d^{-1}`$)
+In LPJmL code, *pet* (*kg H<sub>2</sub>O m^<sup>-2</sup> d<sup>-1</sup> or mm d<sup>-1</sup>)
 equation is in the form of the Priestley-Taylor
 equation:
 
-$`pet=\frac{s}{(s+\gamma_t(T))}\cdot\frac{(2\cdot par)}{\lambda(T)}`$
+<a href="https://www.codecogs.com/eqnedit.php?latex=pet=\frac{s}{(s&plus;\gamma_t(T))}\cdot\frac{(2\cdot&space;par)}{\lambda(T)}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?pet=\frac{s}{(s&plus;\gamma_t(T))}\cdot\frac{(2\cdot&space;par)}{\lambda(T)}" title="pet=\frac{s}{(s+\gamma_t(T))}\cdot\frac{(2\cdot par)}{\lambda(T)}" /></a>
 
-Where $`\gamma_t (Pa K^{-1}`$) is the psychrometer constant,
-approximately $`65 Pa K^{-1}`$; $`\lambda`$ ($`J kg^{-1}`$) is the latent
-heat of vaporization of water, approximately $`2.5\times 10^6`$ $`J
-kg^{-1}`$; $`par`$ ($`MJ d^{-1}`$) is multiplied by 2, because it is assumed
-to be 50% of shortwave incoming solar radiation ($`2\cdot par =
-rs_{day}`$, daily total net radiation flux); $`s`$ ($`Pa K^{-1}`$) is the
-rate of increase of saturated vapor pressure with temperature $`T$,
+Where *&gamma;<sub>t</sub>* (*Pa K<sup>-1</sup>*) is the psychrometer constant,
+approximately *65 Pa K<sup>-1</sup>; *&lambda;* (*J kg<sup>-1</sup>*) is the latent
+heat of vaporization of water, approximately *2.5 times 10^6 J
+kg<sup>-1</sup>; *par* (*MJ d<sup>-1</sup>) is multiplied by 2, because it is assumed
+to be 50% of shortwave incoming solar radiation (*2 &middot; par =
+rs<sub>day</sub>, daily total net radiation flux); *s* (*Pa K<sup>-1</sup>) is the
+rate of increase of saturated vapor pressure with temperature *T*,
 computed as:
 
-$`s=2.503\times 10^6\cdot\exp((17.269\cdot T)/(237.3+T))\cdot(1/(237.3+T)^2 )`$
+<a href="https://www.codecogs.com/eqnedit.php?latex=s=2.503\times&space;10^6\cdot\exp((17.269\cdot&space;T)/(237.3&plus;T))\cdot(1/(237.3&plus;T)^2&space;)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?s=2.503\times&space;10^6\cdot\exp((17.269\cdot&space;T)/(237.3&plus;T))\cdot(1/(237.3&plus;T)^2&space;)" title="s=2.503\times 10^6\cdot\exp((17.269\cdot T)/(237.3+T))\cdot(1/(237.3+T)^2 )" /></a>
 
 ## Technical notes
 
