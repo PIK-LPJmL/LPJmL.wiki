@@ -3,7 +3,7 @@
 [[_TOC_]]
 
 Process based photosynthesis is described here and the effect of
-increasing CO$_2`$ concentrations, referred to as
+increasing CO<sub>2</sub> concentrations, referred to as
 [CO2 fertilization](CO2_fertilization_effect) 
 
 ## Description
@@ -27,74 +27,74 @@ Photosynthesis requires the following information
 APAR is calculated for each PFT from the net photosynthetically active
 radiation (PAR) multiplied by the fraction of incoming PAR absorbed by
 green vegetation (FPAR) given by  
-```math
-APAR_{PFT}=PAR \times FPAR_{PFT}  
-```
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=APAR_{PFT}=PAR&space;\times&space;FPAR_{PFT}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?APAR_{PFT}=PAR&space;\times&space;FPAR_{PFT}" title="APAR_{PFT}=PAR \times FPAR_{PFT}" /></a>
+
 where  
-```math
-FPAR_{PFT}=FPC_{PFT}\times dphen_{PFT}  
-```
-$`dphen_{PFT}`$ is the average daily phenology status expressed as a
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=FPAR_{PFT}=FPC_{PFT}\times&space;dphen_{PFT}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?FPAR_{PFT}=FPC_{PFT}\times&space;dphen_{PFT}" title="FPAR_{PFT}=FPC_{PFT}\times dphen_{PFT}" /></a>
+
+*dphen<sub>PFT</sub>* is the average daily phenology status expressed as a
 fraction between 0 and 1 representing the fraction of full leaf coverage
-currently attained by the PFT. $`FPC_{PFT}`$ is the foliage projective
+currently attained by the PFT. *FPC<sub>PFT</sub>* is the foliage projective
 cover of respective PFT.
 
-Gross photosynthesis rate $`A_g`$ is the minimum of
+Gross photosynthesis rate *A<sub>g</sub>* is the minimum of
 
-  - [light limited](light_limited) $`J_E`$ ($`mol C m^{-2}`$ $`hour^{-1}`$) and the
-  - [Rubisco-limited](Rubisco-limited) $`J_C`$ ($`mol C m^{-2}`$ $`hour^{-1}`$) rates.
+  - [light limited](light_limited) *J<sub>E</sub>* (*mol C m<sup>-2</sup> hour<sup>-1</sup>*) and the
+  - [Rubisco-limited](Rubisco-limited) *J<sub>C</sub>* (*mol C m<sup>-2</sup> hour<sup>-1</sup>*) rates.
 
-```math
-A_g = min(J_E,J_C)  
-```
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=A_g&space;=&space;min(J_E,J_C)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?A_g&space;=&space;min(J_E,J_C)" title="A_g = min(J_E,J_C)" /></a>
+
 Daily net photosynthesis $`A_{nd}`$ is given by  
-```math
-JJ = \frac{J_E + J_C~~\sqrt{(J_E + J_C )^2~~ 4 \theta J_E J_C}}{ 2\theta}
-```
-```math
-A_{nd} =JJ\times daylength - R_D  
-```
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=JJ&space;=&space;\frac{J_E&space;&plus;&space;J_C~~\sqrt{(J_E&space;&plus;&space;J_C&space;)^2~~&space;4&space;\theta&space;J_E&space;J_C}}{&space;2\theta}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?JJ&space;=&space;\frac{J_E&space;&plus;&space;J_C~~\sqrt{(J_E&space;&plus;&space;J_C&space;)^2~~&space;4&space;\theta&space;J_E&space;J_C}}{&space;2\theta}" title="JJ = \frac{J_E + J_C~~\sqrt{(J_E + J_C )^2~~ 4 \theta J_E J_C}}{ 2\theta}" /></a>
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=A_{nd}&space;=JJ\times&space;daylength&space;-&space;R_D" target="_blank"><img src="https://latex.codecogs.com/gif.latex?A_{nd}&space;=JJ\times&space;daylength&space;-&space;R_D" title="A_{nd} =JJ\times daylength - R_D" /></a>
+
 with leaf respiration $`R_D=b\cdot V_R`$ so that $`V_R`$ is included in
 $`J_C`$ and $`R_D`$. To calculate optimal $`A_{nd}`$, the zero point of the
 first derivative is calculated (i.e. $`\frac{\partial A_{nd}}{\partial V_R}=0`$). The so derived maximum Rubisco capacity $`V_M`$ is  
-```math
-V_M=\frac{1}{b} \frac{c_1}{c_2}\left((2\theta-1)s-(2\theta
-s-c_2) \sigma\right)APAR  
-```
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=V_M=\frac{1}{b}&space;\frac{c_1}{c_2}\left((2\theta-1)s-(2\theta&space;s-c_2)&space;\sigma\right)APAR" target="_blank"><img src="https://latex.codecogs.com/gif.latex?V_M=\frac{1}{b}&space;\frac{c_1}{c_2}\left((2\theta-1)s-(2\theta&space;s-c_2)&space;\sigma\right)APAR" title="V_M=\frac{1}{b} \frac{c_1}{c_2}\left((2\theta-1)s-(2\theta s-c_2) \sigma\right)APAR" /></a>
+
 with  
-```math
-\sigma= \sqrt{1-\frac{c_2-2}{c_2-\theta s}} \ and\ s=24/daylength \cdot b  
-```
-The form of $`JJ`$ as a function of $`J_C`$ can be visualized for different
-values of $`\theta`$ when $`J_E`$ is assumend to be 10 with
-![](And_func.png)  
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=\sigma=&space;\sqrt{1-\frac{c_2-2}{c_2-\theta&space;s}}&space;\&space;and\&space;s=24/daylength&space;\cdot&space;b" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\sigma=&space;\sqrt{1-\frac{c_2-2}{c_2-\theta&space;s}}&space;\&space;and\&space;s=24/daylength&space;\cdot&space;b" title="\sigma= \sqrt{1-\frac{c_2-2}{c_2-\theta s}} \ and\ s=24/daylength \cdot b" /></a>
+
+The form of *JJ* as a function of *J<sub>C</sub>* can be visualized for different
+values of *&theta;* when *J<sub>E</sub>* is assumed to be 10 with
+
+
+<img src="And_func.png" width="80%"/>  
+
 Values for $`\theta`$ close to one are reported by Collatz et al. (1990,
 Plant, Cell and Environment), [Collatz et al.](http://www.sciencedirect.com/science/article/pii/0168192391900028)
 (Agricultural and Forest Meteorology, 1991).  
 The net daytime photosynthesis is given by adding the dark
 respiration:  
-```math
-A_{V1} = A_{dt}=A_{nd}+(1-daylength/24)R_D  
-```
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=A_{V1}&space;=&space;A_{dt}=A_{nd}&plus;(1-daylength/24)R_D" target="_blank"><img src="https://latex.codecogs.com/gif.latex?A_{V1}&space;=&space;A_{dt}=A_{nd}&plus;(1-daylength/24)R_D" title="A_{V1} = A_{dt}=A_{nd}+(1-daylength/24)R_D" /></a>
+
 This is a bit confusing because this correction assumes that dark
 respiration occurs only during daytime.
 
 In addition the photosynthesis rate can be related to canopy conductance
 through the $`CO_2`$ diffusion gradient between the atmosphere and
 intercellular air spaces:  
-```math
-g_c=g_{\min}+\frac{1.6A_{dt}}{p_a(1-\lambda)} 
-```
-```math 
-A_{V2} = A_{dt} =p_a(g_c-g_{\min})(1-\lambda)/1.6  
-```
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=g_c=g_{\min}&plus;\frac{1.6A_{dt}}{p_a(1-\lambda)}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?g_c=g_{\min}&plus;\frac{1.6A_{dt}}{p_a(1-\lambda)}" title="g_c=g_{\min}+\frac{1.6A_{dt}}{p_a(1-\lambda)}" /></a>
+
+ 
+<a href="https://www.codecogs.com/eqnedit.php?latex=A_{V2}&space;=&space;A_{dt}&space;=p_a(g_c-g_{\min})(1-\lambda)/1.6" target="_blank"><img src="https://latex.codecogs.com/gif.latex?A_{V2}&space;=&space;A_{dt}&space;=p_a(g_c-g_{\min})(1-\lambda)/1.6" title="A_{V2} = A_{dt} =p_a(g_c-g_{\min})(1-\lambda)/1.6" /></a>
+
 where $`g_{\min}`$ is the PFT-specific minimum canopy conductance scaled
 by FPC. Combining both methods determining $`A_{dt}`$ as $`A_{V1}`$ and
 $`A_{V2}`$ gives:  
-```math
-0=A_{dt}-A_{dt}=
-A_{V1}-A_{V2}=A_{nd}+(1-daylength/24)R_D-p_a(g_c-g_{\min})(1-\lambda)/1.6  
-```
+
+<a href="https://www.codecogs.com/eqnedit.php?latex=0=A_{dt}-A_{dt}=&space;A_{V1}-A_{V2}=A_{nd}&plus;(1-daylength/24)R_D-p_a(g_c-g_{\min})(1-\lambda)/1.6" target="_blank"><img src="https://latex.codecogs.com/gif.latex?0=A_{dt}-A_{dt}=&space;A_{V1}-A_{V2}=A_{nd}&plus;(1-daylength/24)R_D-p_a(g_c-g_{\min})(1-\lambda)/1.6" title="0=A_{dt}-A_{dt}= A_{V1}-A_{V2}=A_{nd}+(1-daylength/24)R_D-p_a(g_c-g_{\min})(1-\lambda)/1.6" /></a>
+
 This equation has to be solved for $`\lambda`$ which is not possible
 analytically because of occurrence in $`A_{nd}`$ and in the second term.
 Therefore a numerical bisection algorithm is used to obtain $`\lambda`$
