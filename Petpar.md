@@ -51,7 +51,7 @@ Potential Evapotranspiration (e.g., Thornthwaite, 1948; Penman, 1948;
 Turc, 1954; Priestley and Taylor, 1972), based entirely on weather
 variables (Jarvis and McNaughton, 1986).
 
-In LPJmL code, *pet* (*kg H<sub>2</sub>O m^<sup>-2</sup> d<sup>-1</sup> or mm d<sup>-1</sup>)
+In LPJmL code, *pet* (*kg H<sub>2</sub>O m^<sup>-2</sup> d<sup>-1</sup> or mm d<sup>-1</sup>*)
 equation is in the form of the Priestley-Taylor
 equation:
 
@@ -60,7 +60,7 @@ equation:
 Where *&gamma;<sub>t</sub>* (*Pa K<sup>-1</sup>*) is the psychrometer constant,
 approximately *65 Pa K<sup>-1</sup>; *&lambda;* (*J kg<sup>-1</sup>*) is the latent
 heat of vaporization of water, approximately *2.5 times 10^6 J
-kg<sup>-1</sup>; *par* (*MJ d<sup>-1</sup>) is multiplied by 2, because it is assumed
+kg<sup>-1</sup>*; *par* (*MJ d<sup>-1</sup>) is multiplied by 2, because it is assumed
 to be 50% of shortwave incoming solar radiation (*2 &middot; par =
 rs<sub>day</sub>, daily total net radiation flux); *s* (*Pa K<sup>-1</sup>) is the
 rate of increase of saturated vapor pressure with temperature *T*,
