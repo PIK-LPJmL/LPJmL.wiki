@@ -35,8 +35,8 @@ with values.
 
 ## See Also
 
-[harvest](harvest), [Output](Output), [carbon pools](carbon_pools), \[\[Crop
-functional types\]\]
+[harvest](harvest), [Output](Output), [carbon pools](carbon_pools), [Crop
+functional types](Crop_functional_types)
 
 ## References
 
