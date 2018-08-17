@@ -40,22 +40,21 @@ nitrogen soil pools (*P*) with parameter *Ff* for the portion that goes
 to the fast soil pool.
 
   - <a href="https://www.codecogs.com/eqnedit.php?latex=P_l^f&space;=&space;P_l^f&space;&plus;&space;Ff&space;\cdot&space;(1-Af)\cdot&space;Decom&space;\cdot&space;Soilshift_l^f" target="_blank"><img src="https://latex.codecogs.com/gif.latex?P_l^f&space;=&space;P_l^f&space;&plus;&space;Ff&space;\cdot&space;(1-Af)\cdot&space;Decom&space;\cdot&space;Soilshift_l^f" title="P_l^f = P_l^f + Ff \cdot (1-Af)\cdot Decom \cdot Soilshift_l^f" /></a>
-  - $`P_l^s = P_l^s + (1-Ff)\cdot (1-Af)\cdot Decom \cdot
-    Soilshift_l^s`$
+  - <a href="https://www.codecogs.com/eqnedit.php?latex=P_l^s&space;=&space;P_l^s&space;&plus;&space;(1-Ff)\cdot&space;(1-Af)\cdot&space;Decom&space;\cdot&space;Soilshift_l^s" target="_blank"><img src="https://latex.codecogs.com/gif.latex?P_l^s&space;=&space;P_l^s&space;&plus;&space;(1-Ff)\cdot&space;(1-Af)\cdot&space;Decom&space;\cdot&space;Soilshift_l^s" title="P_l^s = P_l^s + (1-Ff)\cdot (1-Af)\cdot Decom \cdot Soilshift_l^s" /></a>
 
-Net mineralized material $`miner_{litter, l}`$ is
+Net mineralized material *miner<sub>litter, l</sub>* is
 
-  - $`miner_{litter, l} = Af \cdot Decom \cdot (Ff \cdot Soilshift_l^f + (1-Ff) \cdot Soilshift_l^s)`$
+  - <a href="https://www.codecogs.com/eqnedit.php?latex=miner_{litter,&space;l}&space;=&space;Af&space;\cdot&space;Decom&space;\cdot&space;(Ff&space;\cdot&space;Soilshift_l^f&space;&plus;&space;(1-Ff)&space;\cdot&space;Soilshift_l^s)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?miner_{litter,&space;l}&space;=&space;Af&space;\cdot&space;Decom&space;\cdot&space;(Ff&space;\cdot&space;Soilshift_l^f&space;&plus;&space;(1-Ff)&space;\cdot&space;Soilshift_l^s)" title="miner_{litter, l} = Af \cdot Decom \cdot (Ff \cdot Soilshift_l^f + (1-Ff) \cdot Soilshift_l^s)" /></a>
 
 which adds for nitrogen to the intermediate NH4 mineralization pool as
 well
 
-  - $`miner_l = miner_{soil,~ l} + miner_{litter,~ l}`$
+  - <a href="https://www.codecogs.com/eqnedit.php?latex=miner_l&space;=&space;miner_{soil,~&space;l}&space;&plus;&space;miner_{litter,~&space;l}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?miner_l&space;=&space;miner_{soil,~&space;l}&space;&plus;&space;miner_{litter,~&space;l}" title="miner_l = miner_{soil,~ l} + miner_{litter,~ l}" /></a>
 
-A fraction of $K\_{nit}=0.2$ of this pool is nitrified directly per day
-to NO$\_3$ (see equation 2 in [Parton et
+A fraction of *K<sub>nit</sub>=0.2* of this pool is nitrified directly per day
+to *NO<sub>3</sub>* (see equation 2 in [Parton et
 al. 2001](http://onlinelibrary.wiley.com/doi/10.1029/2001JD900101/abstract\))
 and the fluxes are added to the soil pools for ammonia and nitrate
 
-  - $`NH_{4\_{~l}} = NH_{4_{~l}} + (1-K_{nit}) \cdot miner_l`$
-  - $`NO\_{3\_{~l}} = NO_{3_{~l}} + K_{nit} \cdot miner_l`$
+  - <a href="https://www.codecogs.com/eqnedit.php?latex=NH_{4\_{~l}}&space;=&space;NH_{4_{~l}}&space;&plus;&space;(1-K_{nit})&space;\cdot&space;miner_l" target="_blank"><img src="https://latex.codecogs.com/gif.latex?NH_{4\_{~l}}&space;=&space;NH_{4_{~l}}&space;&plus;&space;(1-K_{nit})&space;\cdot&space;miner_l" title="NH_{4\_{~l}} = NH_{4_{~l}} + (1-K_{nit}) \cdot miner_l" /></a>
+  - <a href="https://www.codecogs.com/eqnedit.php?latex=NO\_{3\_{~l}}&space;=&space;NO_{3_{~l}}&space;&plus;&space;K_{nit}&space;\cdot&space;miner_l" target="_blank"><img src="https://latex.codecogs.com/gif.latex?NO\_{3\_{~l}}&space;=&space;NO_{3_{~l}}&space;&plus;&space;K_{nit}&space;\cdot&space;miner_l" title="NO\_{3\_{~l}} = NO_{3_{~l}} + K_{nit} \cdot miner_l" /></a>
