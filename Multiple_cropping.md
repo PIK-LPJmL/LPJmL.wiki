@@ -82,6 +82,7 @@ irrigated sequential cropping systems are negligible in most countries
 of sub-Saharan Africa.
 
 <img src="fig2.png" width="80%"/>  
+
 Figure 1:
 Scheme of possible timing and length of growing periods of crops in
 single cropping systems (A–C) and sequential cropping systems (D–G)
@@ -107,27 +108,25 @@ in a single cropping system, one for a crop grown in a sequential
 cropping system.
 
 We calculate phenological heat units (PHUs) for a short-growing crop
-cultivar grown in sequential cropping systems ($`PHU_{seq}`$) and a
+cultivar grown in sequential cropping systems (*PHU<sub>seq</sub>*) and a
 long-growing crop cultivar grown in single cropping systems
-($`PHU_{sin}`$) from observed growing periods and daily temperatures in
-sub-Saharan Africa. $`PHU_{sin}`$ and $`PHU_{seq}`$ are calculated by
+(*PHU<sub>sin</sub>*) from observed growing periods and daily temperatures in
+sub-Saharan Africa. *PHU<sub>sin</sub>* and *PHU<sub>seq</sub>* are calculated by
 accumulating daily temperatures above a base temperature threshold
 summed over the growing period that is reported in the household survey.
-In order to estimate $`PHU_{sin}`$ for each crop in each grid cell in
+In order to estimate *PHU<sub>sin</sub>* for each crop in each grid cell in
 sub-Saharan Africa, we use a multiple linear regression model between
-$`PHU_{sin}`$ and climatic parameters in each grid cell. We found a
-correlation, although light for maize and groundnut, between $`PHU_{sin}`$ ,
+*PHU<sub>sin</sub>* and climatic parameters in each grid cell. We found a
+correlation, although light for maize and groundnut, between *PHU<sub>sin</sub>* ,
 mean annual temperature and moisture conditions during the growing
 season:
 
-```math  
-PHU_{sin} = \alpha + \beta T + \gamma P_{gs} + \delta PET_{gs}  
-```
+<a href="https://www.codecogs.com/eqnedit.php?latex=PHU_{sin}&space;=&space;\alpha&space;&plus;&space;\beta&space;T&space;&plus;&space;\gamma&space;P_{gs}&space;&plus;&space;\delta&space;PET_{gs}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?PHU_{sin}&space;=&space;\alpha&space;&plus;&space;\beta&space;T&space;&plus;&space;\gamma&space;P_{gs}&space;&plus;&space;\delta&space;PET_{gs}" title="PHU_{sin} = \alpha + \beta T + \gamma P_{gs} + \delta PET_{gs}" /></a>
 
-where T is the annual mean temperature, $`P_{gs}`$ the sum of monthly
-precipitation during the growing season, $`PET_{gs}`$ the sum of monthly
-potential evapotranspiration during the growing season, and $`\alpha`$,
-$`\beta`$, $`\gamma`$ and $`\delta`$ are empirical parameters.
+where T is the annual mean temperature, *P<sub>gs</sub>* the sum of monthly
+precipitation during the growing season, *PET<sub>gs</sub>* the sum of monthly
+potential evapotranspiration during the growing season, and *&alpha;*,
+*&beta;*, *&gamma;* and *&delta;* are empirical parameters.
 
 A crop´s PHU is significantly longer in a single cropping system than in
 a sequential cropping system (by 900°Cd on average).
