@@ -58,11 +58,11 @@ equation:
 <a href="https://www.codecogs.com/eqnedit.php?latex=pet=\frac{s}{(s&plus;\gamma_t(T))}\cdot\frac{(2\cdot&space;par)}{\lambda(T)}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?pet=\frac{s}{(s&plus;\gamma_t(T))}\cdot\frac{(2\cdot&space;par)}{\lambda(T)}" title="pet=\frac{s}{(s+\gamma_t(T))}\cdot\frac{(2\cdot par)}{\lambda(T)}" /></a>
 
 Where *&gamma;<sub>t</sub>* (*Pa K<sup>-1</sup>*) is the psychrometer constant,
-approximately *65 Pa K<sup>-1</sup>; *&lambda;* (*J kg<sup>-1</sup>*) is the latent
+approximately *65 Pa K<sup>-1</sup>*; *&lambda;* (*J kg<sup>-1</sup>*) is the latent
 heat of vaporization of water, approximately *2.5 times 10^6 J
-kg<sup>-1</sup>*; *par* (*MJ d<sup>-1</sup>) is multiplied by 2, because it is assumed
+kg<sup>-1</sup>*; *par* (*MJ d<sup>-1</sup>*) is multiplied by 2, because it is assumed
 to be 50% of shortwave incoming solar radiation (*2 &middot; par =
-rs<sub>day</sub>, daily total net radiation flux); *s* (*Pa K<sup>-1</sup>) is the
+rs<sub>day</sub>, daily total net radiation flux*); *s* (*Pa K<sup>-1</sup>*) is the
 rate of increase of saturated vapor pressure with temperature *T*,
 computed as:
 
