@@ -11,12 +11,12 @@ where
 
 Components are
 
-  - *&alpha;<sub>c3</sub> and *&alpha;<sub>c4</sub> are intrinsic quantum
+  - *&alpha;<sub>c3</sub>* and *&alpha;<sub>c4</sub>* are intrinsic quantum
     efficiencies for CO<sub>2</sub> uptake for C3 and C4 plants, respectively
     (in source:trunk/par/param.par)
   - *c<sub>mass</sub>=12* molar mass of carbon, 
-  - *c<sub>q</sub> conversion factor for solar radiation at 550 *&mu;m* from
-    *J/m<sup>2</su>* to *E/m<sup>2</sup>, 
+  - *c<sub>q</sub>* conversion factor for solar radiation at 550 *&mu;m* from
+    *J/m<sup>2</su>* to *E/m<sup>2</sup>*, 
   - *p<sub>i</sub>* is the internal partial pressure of CO<sub>2</sub> given as *P<sub>i</sub>* =
     *&lambda;* *&middot;* *p<sub>a</sub>*, *p<sub>a</sub>* is ambient partial pressure, 
   - *&lambda;* describes the ratio of the intercellular to ambient
@@ -25,7 +25,7 @@ Components are
     limiting photosynthesis at low and high temperatures,
   - &Gamma;<sub>*</sub> is the carbon dioxide compensation point.
   - The factor *&lambda;/&lambda;<sub>mc4</sub>* reproduces the effect of
-    reduced *p<sub>i</sub> on C4 photosynthesis, *&lambda;<sub>mc4</sub>* is the
+    reduced *p<sub>i</sub>* on C4 photosynthesis, *&lambda;<sub>mc4</sub>* is the
     non-water-stressed value of *&lambda;* in C4 plants. 
 
 Temperature stress *T<sub>stress</sub>* is formulated with PFT-specific
@@ -39,7 +39,7 @@ al. 2003](http://onlinelibrary.wiley.com/enhanced/doi/10.1046/j.1365-2486.2003.0
 Carbon compensation point is determined with the partial pressure of
 oxygen *pO<sub>2</sub>* and *&tau;*: &Gamma;<sub>*</sub> = (*pO<sub>2</sub>*)/(*&tau;)
 
-*&tau; in the code is calculated in
+*&tau;* in the code is calculated in
 [photosynthesis.c[(https://github.com/PIK-LPJmL/LPJmL/blob/master/src/lpj/photosynthesis.c) as  
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=\tau=\tau_{25}\cdot&space;q10_{\tau}^{(T-25)\cdot&space;0.1}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\tau=\tau_{25}\cdot&space;q10_{\tau}^{(T-25)\cdot&space;0.1}" title="\tau=\tau_{25}\cdot q10_{\tau}^{(T-25)\cdot 0.1}" /></a>
