@@ -74,7 +74,7 @@ where *Store* is a storage buffer (see below).
 For pressurized water transportation (sprinkler and drip), *E<sub>c</sub>* is set
 to 0.95, as we assume inevitable losses from leakage of 5% (Brouwer et
 al. 1989). We associate surface irrigation with open canal
-transportation and we further link *E<sub>c</sub> to the hydraulic conductivity
+transportation and we further link *E<sub>c</sub>* to the hydraulic conductivity
 (*Ks*) of the soil type. *E<sub>c</sub> estimates from (Brouwer et al. 1989) are
 adopted, see Table 1. We assume half of conveyance losses are due to
 evaporation from water surfaces and the remainder is drainage and added
