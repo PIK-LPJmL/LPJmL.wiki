@@ -18,7 +18,8 @@ linear relationship of LAI and fpar has been described,
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=fpar&space;=&space;0.2558&space;\cdot&space;LAI-0.0024" target="_blank"><img src="https://latex.codecogs.com/gif.latex?fpar&space;=&space;0.2558&space;\cdot&space;LAI-0.0024" title="fpar = 0.2558 \cdot LAI-0.0024" /></a>
 
-![fpar_maize](/uploads/2edc195188bff13f5aac329002adbb4d/fpar_maize.png)
+
+![fpar_maize](https://user-images.githubusercontent.com/11943892/44329755-97c93c00-a465-11e8-9cbb-e3902ec3218b.png)
 
 For the phenology of crops, a maximum LAI (LAImax) is prescribed,
 currently at country level, which can vary between 7 (5 for maize) and
