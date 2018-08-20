@@ -96,7 +96,10 @@ irrigation system (Table 1) and *w<sub>fw</sub>* is the available free water
 (actual soil water content between saturation and field capacity).
 
 <img src="Fig2_irrigation_flow_chart.png" alt="Figure 2" width="80%"/>  
-**Figure 2.** Irrigation water flows in LPJmL from
+
+**Figure 2.** 
+
+Irrigation water flows in LPJmL from
 plant-specific net irrigation requirement to actual field application.
 Variables represented in grey-shaded boxes depend on system-specific
 parameters that are presented in Table 1.
@@ -165,7 +168,9 @@ application of water (Table 1).
 ## Development of new input data set for grid-level irrigation system distribution
 
 <img src="Fig3_irrigation_system_distribution_cntr.png" alt="Figure 4" width="80%"/>  
-**Figure 4.** Global distribution of irrigation systems at country
+**Figure 4.** 
+
+Global distribution of irrigation systems at country
 level, based on AQUASTAT statistics. Cells that include irrigated areas
 are hatched, based on Siebert et al. (2015).
 
@@ -248,6 +253,8 @@ doi:10.1016/j.agwat.2011.05.016, 2012.
 ## Code Details
 
 <img src="soil_water_and_irrigation_flowchart.png" alt="Figure 5" width="100%"/>  
-**Figure 5.** Flowchart of the soil water and
+**Figure 5.** 
+
+Flowchart of the soil water and
 irrigation processes. This frame includes new water management measures
 that are currently not yet part of the trunk version.
