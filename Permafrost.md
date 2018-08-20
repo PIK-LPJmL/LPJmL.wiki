@@ -13,7 +13,7 @@ conduction equation is:
 
 where:
 
-\alpha=\frac{\lambda}{c}
+<a href="https://www.codecogs.com/eqnedit.php?latex=\alpha=\frac{\lambda}{c}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\alpha=\frac{\lambda}{c}" title="\alpha=\frac{\lambda}{c}" /></a>
 
 
 *&alpha;* is thermal diffusivity, *&lambda;* thermal conductivity, *c*
