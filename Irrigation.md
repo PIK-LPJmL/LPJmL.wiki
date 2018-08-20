@@ -66,7 +66,7 @@ requested to meet crop water demand. Therefore, we account for
 conveyance efficiency and calculate application requirements (*AR*) for
 each system, which add up to gross irrigation requirements (*GIR*,
 mm), the water amount requested for abstraction (Fig. 2):  
- 
+
 <a href="https://www.codecogs.com/eqnedit.php?latex=GIR=\frac{NIR&plus;AR-Store}{E\_c}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?GIR=\frac{NIR&plus;AR-Store}{E\_c}" title="GIR=\frac{NIR+AR-Store}{E\_c}" /></a>,  
 
 where *Store* is a storage buffer (see below).
@@ -75,7 +75,7 @@ For pressurized water transportation (sprinkler and drip), *E<sub>c</sub>* is se
 to 0.95, as we assume inevitable losses from leakage of 5% (Brouwer et
 al. 1989). We associate surface irrigation with open canal
 transportation and we further link *E<sub>c</sub>* to the hydraulic conductivity
-(*Ks*) of the soil type. *E<sub>c</sub> estimates from (Brouwer et al. 1989) are
+(*Ks*) of the soil type. *E<sub>c</sub>* estimates from (Brouwer et al. 1989) are
 adopted, see Table 1. We assume half of conveyance losses are due to
 evaporation from water surfaces and the remainder is drainage and added
 to return flow.
