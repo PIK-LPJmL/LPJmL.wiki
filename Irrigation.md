@@ -32,7 +32,10 @@ More irrigation parameters are set in par/param.par, see below.
 ### Pathways of irrigation water fluxes
 
 <img src="Fig1_definition_of_irrigation_fluxes.png" alt="Figure 1" width="80%"/>  
-**Figure 1.** Pathways of irrigation water fluxes. All
+
+**Figure 1.** 
+
+Pathways of irrigation water fluxes. All
 diverted water is either consumed (non-)beneficially, or re-enters
 rivers, reservoirs and aquifers, which makes it recoverable through
 return flow. Non-beneficial consumption and non-recoverable return flow
