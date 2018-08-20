@@ -88,7 +88,7 @@ calculate *AR* as a system-specific scalar of the free water capacity:
 <a href="https://www.codecogs.com/eqnedit.php?latex=AR=max(0,(W_{sat}-W_{fc})&space;\times&space;du&space;-&space;w_{fw})" target="_blank"><img src="https://latex.codecogs.com/gif.latex?AR=max(0,(W_{sat}-W_{fc})&space;\times&space;du&space;-&space;w_{fw})" title="AR=max(0,(W_{sat}-W_{fc}) \times du - w_{fw})" /></a>,  
 
 where *W<sub>sat</sub>* is soil water content at saturation point, in *mm*;
-$DU$ is the water distribution uniformity scalar, depending on the
+*DU* is the water distribution uniformity scalar, depending on the
 irrigation system (Table 1) and *w<sub>fw</sub>* is the available free water
 (actual soil water content between saturation and field capacity).
 
@@ -138,7 +138,7 @@ losses:
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=I=PET&space;\times&space;pt&space;\times&space;min(1,wet)&space;\times&space;f_v" target="_blank"><img src="https://latex.codecogs.com/gif.latex?I=PET&space;\times&space;pt&space;\times&space;min(1,wet)&space;\times&space;f_v" title="I=PET \times pt \times min(1,wet) \times f_v" /></a>,  
 
-where *pt* is the Priestley-Taylor coefficient (1.32), *f_v* is the
+where *pt* is the Priestley-Taylor coefficient (1.32), *f<sub>v</sub>** is the
 fraction of vegetated soil cover, and *wet* is fraction of the day with
 wet leaf surface, calculated as:  
 
@@ -155,7 +155,7 @@ only run off laterally or percolate into deeper layers.
 
 We design drip systems, in contrast, with a loss-free infiltration into
 the first two soil layers, i.e. no surface or lateral runoff are
-subtracted from *W_i*. Soil evaporation losses from drip systems (only
+subtracted from *W<sub>i</sub>**. Soil evaporation losses from drip systems (only
 blue water) are reduced by 60%, to account for its localized subsurface
 application of water (Table 1).
 
