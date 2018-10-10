@@ -9,7 +9,7 @@ Data can be converted to .clm from plain binary input files (BIP) with
 the binary cru2clm (after make all in /bin) that has been provided with
 the LPJ distribution (source:trunk/src/utils/cru2clm.c). In case you
 want to look at \*.clm input files:  
-\- use freadheader(…) to read the climate header  
+\- use freadheader(…) to read the [climate input file header](input header)  
 \- data is either stored as “YEARCELL” (band interleaved by pixel) or
 “CELLYEAR” (a mixture between BIP/BSQ, check in the code of cru2clm.c
 if you really need to know the format)
