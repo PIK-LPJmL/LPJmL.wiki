@@ -1,25 +1,7 @@
 # Input
 
-[[_TOC_]]
-
-ALL inputs with the new header \[from rev.1681, 12.02.2013\] can be
-found at ~~/iplex/01/2012/open/input\_VERSION2/~~
-/p/projects/lpjml/input/historical/input\_VERSION2
-
-The daily ISI-MIP climate model inputs (from the fast track) for LPJmL
-can be found at /iplex/01/2011/isimip-lpj/konzmann/main\_clm/. These run
-from 1951 to 2099.  
-The daily historical datasets provided for phase 2 of ISI-MIP (GSWP3,
-Princeton PGFv2, WATCH and WATCH+WFDEI) can be found at
-/iplex/01/2011/isimip-lpj/ISIMIP2/input\_CLM2/. These start in 1901 and
-end between 2001 and 2012. Note that a discontinuity exists in the
-WATCH+WFDEI data at the transition from WATCH to WFDEI (****1978-1979), and
-results must be interpreted with caution. All 4 historical datasets are
-preceded by 120 years of climate data to be used to spin-up LPJmL. These
-are detrended, randomly shuffled data from the original 1901-1930
-period. You may set the cycle length during spin-up to up to 120 years.
-
-See Issue ~~\#672~~ for explanation on header formats.
+We don't provide any input data, as these may be subject to license restrictions.
+So you will have to generate your own input data sets. Here's some information on which are needed and how these look like.
 
 All input data needs to be stored in the same order as the input grid.
 
@@ -60,8 +42,7 @@ information.
 
 There is a new compilation of country codes for the data set with 67420
 grid cells including the land area per grid cells (i.e.excluding water
-surfaces) described in page \[\[grid cell
-mapping\]\].
+surfaces) described in page [grid cell mapping](grid_cell_mapping).
 
 ## Soil
 
