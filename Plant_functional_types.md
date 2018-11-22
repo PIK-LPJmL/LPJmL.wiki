@@ -22,9 +22,9 @@ something to add here]. A paper on the idea of plant functional types
 and their limitations can be found here:  
 http://onlinelibrary.wiley.com/doi/10.1029/2010JG001430/full
 
-## 9 PFTs in LPJmL
+## 11 PFTs in LPJmL
 
-9 plant functional types are defined in the parameter file
+11 plant functional types are defined in the parameter file
 source:trunk/par/pft.par (in directory LPJROOT/par) in the following
 order:
 
@@ -35,8 +35,11 @@ order:
 5.  Temperate broadleaved summergreen tree 
 6.  Boreal needleleaved evergreen tree 
 7.  Boreal broadleaved summergreen tree
-8.  C3 perennial grass
-9.  C4 perennial grass
+8.  Boreal needleleaved summergreen tree  
+9.  Tropical herbaceous (C4)  
+10. Temperate herbaceous (C3)
+11. Polar herbaceous (C3)
+
 
 They are differentiated by physiological, morphological, phenological,
 bioclimatic and fire-response attributes.  
@@ -48,30 +51,27 @@ PFTs can be mixed within a stand.
 
 BFT = Bioenergy Functional Type
 
-1.  Bioenergy tropical tree
-2.  Bioenergy temperate tree
-3.  Bioenergy C4 grass
+1.  Bioenergy tropical tree  
+2.  Bioenergy temperate tree  
+3.  Bioenergy C4 grass  
 
 ## 12 CFTs in LPJmL
 
 CFT = Crop Functional Type
 
-1.  Temperate cereals
-2.  Rice
-3.  Maize
-4.  Tropical cereals
-5.  Pulses
-6.  Temperate roots
-7.  Tropical roots
-8.  Oil crops sunflower
-9.  Oil crops soybean
-10. Oil crops groundnut
-11. Oil crops rapeseed
-12. Sugarcane
-
-## PFT parameters and their meaning
-
-see [[parameter|here]]
+1.  Temperate cereals  
+2.  Rice  
+3.  Maize  
+4.  Tropical cereals  
+5.  Pulses  
+6.  Temperate roots  
+7.  Tropical roots  
+8.  Oil crops sunflower  
+9.  Oil crops soybean  
+10. Oil crops groundnut  
+11. Oil crops rapeseed  
+12. Sugarcane  
+(13. others)  
 
 ## PFT-specific outputs
 
@@ -89,10 +89,12 @@ are:
 
 These can be grid-scaled or not. For grid-based output, set
 WITH_GRIDBASED in the LPJmL .conf file. Then the stand fraction (for
-PFTs) and the cftfrac (for CFTs) is multiplied with the output data.
+PFTs) and the cftfrac (for CFTs) is multiplied with the output data.  
+Note that only **PFT_NPP** and **PFT_GCGP** contain natural vegetation. 
+These outputs have 43 bands, the others have 32 bands.
 
 Note that the output file for the fractional projective cover **fpc.nc**
-contains the following 10 PFT types (**10 bands**):
+contains the following **12 bands** (1 nat_veg_fraction + 11 PFT types):
 
 1 fraction natural vegetation (\<1 when with landuse)  
 2 Tropical broadleaved evergreen tree  
@@ -102,39 +104,65 @@ contains the following 10 PFT types (**10 bands**):
 6 Temperate broadleaved summergreen tree  
 7 Boreal needleleaved evergreen tree  
 8 Boreal broadleaved summergreen tree  
-9 C3 perennial grass  
-10 C4 perennial grass
+9 Boreal needleleaved summergreen tree  
+10 Tropical herbaceous (C4)   
+11 Temperate herbaceous (C3)  
+12 Polar herbaceous (C3)   
 
-So there are 10 natural PFTs (the first band in fpc.nc is total frac
-natural vegetation).
+In the pft_outputs, the order of the PFTs is as follows:
 
-In the pft_harvest.SUFFIX.nc, the order of the PFTs is as follows:
+## Order of the PFTs in the output files
 
-**pft_harvest.grid.nc** is harvested carbon and contains **32 bands**
-comprising 16 rainfed and 16 irrigated cfts
+natural PFTs  
+1 Tropical broadleaved evergreen tree  
+2 Tropical broadleaved raingreen tree  
+3 Temperate needleleaved evergreen tree  
+4 Temperate broadleaved evergreen tree  
+5 Temperate broadleaved summergreen tree  
+6 Boreal needleleaved evergreen tree  
+7 Boreal broadleaved summergreen tree  
+8 Boreal needleleaved summergreen tree  
+9 Tropical herbaceous (C4)   
+10 Temperate herbaceous (C3)  
+11 Polar herbaceous (C3)   
+
 
 Rainfed CFTs  
-1 Temperate cereals (wheat, rye, barley; wheat)  
-2 Rice (paddy rice; rice)  
-3 Maize (maize for food; maize)  
-4 Tropical cereals (millet, sorghum; millet)  
-5 Pulses (pulses; field peas)  
-6 Temperate roots (sugar beet; sugar beet)  
-7 Tropical roots (cassava; cassava)  
-8 Sunflower (sunflower; sunflower)  
-9 Soybean (soybean; soybean)  
-10 Groundnuts (groundnuts; groundnuts)  
-11 Rapeseed (rapeseed; rapeseed)  
-12 Sugarcane (sugarcane: sugarcane)  
-13 others (potatoes, oil palm, citrus, date palm, grapes/vine, cotton,
+12 Temperate cereals (wheat, rye, barley; wheat)  
+13 Rice (paddy rice; rice)  
+14 Maize (maize for food; maize)  
+15 Tropical cereals (millet, sorghum; millet)  
+16 Pulses (pulses; field peas)  
+17 Temperate roots (sugar beet; sugar beet)  
+18 Tropical roots (cassava; cassava)  
+19 Sunflower (sunflower; sunflower)  
+20 Soybean (soybean; soybean)  
+21 Groundnuts (groundnuts; groundnuts)  
+22 Rapeseed (rapeseed; rapeseed)  
+23 Sugarcane (sugarcane: sugarcane)  
+24 others (potatoes, oil palm, citrus, date palm, grapes/vine, cotton,
 cocoa, coffee, other perennial crops, other annual crops; managed
 grassland)  
-14 managed grasslands (pastures; managed grasslands)  
-15 bio-energy grass  
-16 bio-energy tree  
-Number 17 until 32 are in the same order as 1-16 and contain the
-irrigated CFTs
+25 managed grasslands (pastures; managed grasslands)  
+26 bio-energy grass  
+27 bio-energy tree  
 
-So, 16 rainfed + 16 irrigated cfts = 32 variables.
-
-**pft_npp.grid.nc** contains **41 bands** = 9 PFT + 32 CFTs
+Irrigated CFTs (the same as above)  
+28 Temperate cereals (wheat, rye, barley; wheat)  
+29 Rice (paddy rice; rice)  
+30 Maize (maize for food; maize)  
+31 Tropical cereals (millet, sorghum; millet)  
+32 Pulses (pulses; field peas)  
+33 Temperate roots (sugar beet; sugar beet)  
+34 Tropical roots (cassava; cassava)  
+35 Sunflower (sunflower; sunflower)  
+36 Soybean (soybean; soybean)  
+37 Groundnuts (groundnuts; groundnuts)  
+38 Rapeseed (rapeseed; rapeseed)  
+39 Sugarcane (sugarcane: sugarcane)  
+40 others (potatoes, oil palm, citrus, date palm, grapes/vine, cotton,
+cocoa, coffee, other perennial crops, other annual crops; managed
+grassland)  
+41 managed grasslands (pastures; managed grasslands)  
+42 bio-energy grass  
+43 bio-energy tree  
