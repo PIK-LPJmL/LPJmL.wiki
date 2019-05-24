@@ -174,7 +174,6 @@ crops.
 ## New Input files
 
 If you need to read new input files, you need to change the code and
-conf files in several places. For a general overview, see \[\[adding new
-input files|here\]\].
+conf files in several places. For a general overview, see [adding new
+input files](../Adding_new_input_files).
 
-[HAPPI Input Data Conversion](HAPPI_Input_Data_Conversion****)
