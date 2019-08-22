@@ -21,11 +21,10 @@ Read here how to create these **[country-specific input files](country-specific_
 
 If you have established all your required input files, you can rename
 the default lpjml.[conf|js] and input.[conf|js] to something else according to
-your specific simulation setup. In this example, we use Mexico-specific
+your specific simulation setup. In this example, we assume Mexico-specific
 input files in a simulation with landuse (no river routing, no fire).
 
-Look at the **configuration in lpjmlMexicoLanduse.conf** attached to
-this page. It is important to set the
+It is important to set the
 variable
 ```ruby
 #define WITH_LANDUSE 1 /*NO_LANDUSE: land use disabled; WITH_LANDUSE: land use enabled */
@@ -42,8 +41,7 @@ Likewise, you can set or comment out the variable
 which is only included if you have already generated a restart file
 (also see below: “running settings”).
 
-In the **input section**, you read in the Mexico-specific input file
-called `inputMexicoLanduse.conf`:
+In the **input section**, you read in the Mexico-specific input file, let's assume it's called `inputMexicoLanduse.conf`:
 ```ruby
 #include "inputMexicoLanduse.conf"    /* Input files of CRU dataset */
 ```
@@ -52,13 +50,13 @@ input files](country-specific_input_files) you have generated before are read.
 <span class="underline">Their sequence is important, so do not change
 their order without thinking\! Or switch to the `js` file format.</span>
 
-Further below in the lpjmlMexicoLanduse.conf is the **output section**,
+Further below in the configuration file is the **output section**,
 where you can define your output files. The output is binary and you can
 read them into the statistical software R later on. Examples for
 important output files are vegc.bin, mnpp.bin, and fpc.bin. Read this to
 find out more about available [Output](Output) files in LPJmL.
 
-The last section of the lpjmlMexicoLanduse.conf defines the **running
+The last section of the lpjml.conf defines the **running
 settings**. Here, it is important to set
 ```ruby
 ALL /* all grid cells */
@@ -127,6 +125,3 @@ simulation with landuse from 1901 until 2005. It writes out another
 restart file `restart_390a_spinup.lpj` which you might want to use later
 in a different simulation.
 
-[inputMexicoLanduse.conf](/uploads/2a77ac44f68ae0cb0dcece12f16db123/inputMexicoLanduse.conf)
-
-[lpjmlMexicoLanduse.conf](/uploads/f6ee7bc6539bd8e9018f630c27c97cab/lpjmlMexicoLanduse.conf)
