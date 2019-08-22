@@ -8,17 +8,16 @@ To establish a **new grid** for Mexico, log in to the cluster
 <!-- end list -->
 
   - then you need to set the PATH to the binaries of LPJmL. If lpjml is,
-    e.g. located in `/home/minoli/lpjml/trunk/bin`, then set `export PATH=$PATH:/home/minoli/lpjml/trunk/bin`
+    e.g. located in `/home/username/lpjml/trunk/bin`, then set `export PATH=$PATH:/home/username/lpjml/trunk/bin`
  
 <!-- end list -->
 
   - and go to the directory
-    `/p/projects/lpjml/input/historical/input_VERSION2`
+    `/your/data/directory`
 
-which contains input data until 2006.  
-Here, you find the country file for managed lands cow\_mg\_2006.bin and
-the global grid file grid.bin.  
-You will need these two files to “cut out” the grid for Mexico.
+which contains input data.  
+If you have a country file for managed lands here (e.g. cow\_mg\_2006.bin) and
+the global grid file grid.bin, you can use these two files to “cut out” the grid for Mexico.
 
 You can **print the header of the binary country file**
 cow_mg_2006.bin with the command  
@@ -85,20 +84,20 @@ Run the corresponding command for the other input files `wet.clm`,
 
 For `soil.bin` and `drainclass.bin` (scalar data), use the command
 
-`regridsoil -same /p/projects/lpjml/input/historical/input_VERSION2/grid.bin grid_mexico.clm /p/projects/lpjml/input/historical/input_VERSION2/soil.bin soil_mexico.bin`
+`regridsoil -same /path/to/data/grid.bin grid_mexico.clm /path/to/data/soil.bin soil_mexico.bin`
 
 Last but not least, you need **landuse data** if you run a simulation
 including landuse and crop functional types in LPJmL. The default files
 are  
 ```
-/p/projects/lpjml/input/historical/input_VERSION2/cow_mg_2006.bin  
-/p/projects/lpjml/input/historical/input_VERSION2/cft1700_2005_16cfts_SR.bin
+/path/to/data/cow_mg_2006.bin  
+/path/to/data/cft1700_2005_16cfts_SR.bin
 ```
 To “cut out” the Mexico-specific data, you need again the same utility
 functional as for the climate data. Run the commands
 ```
-regridclm -same /p/projects/lpjml/input/historical/input_VERSION2/grid.bin grid_mexico.clm /p/projects/lpjml/input/historical/input_VERSION2/cow_mg_2006.bin cow_mg_2006_mexico.bin
-regridclm -same /p/projects/lpjml/input/historical/input_VERSION2/grid.bin grid_mexico.clm /p/projects/lpjml/input/historical/input_VERSION2/cft1700_2005_16cfts_SR.bin cft1700_2005_16cfts_SR_mexico.bin
+regridclm -same /path/to/data/grid.bin grid_mexico.clm /path/to/data/cow_mg_2006.bin cow_mg_2006_mexico.bin
+regridclm -same /path/to/data/grid.bin grid_mexico.clm /path/to/data/cft1700_2005_16cfts_SR.bin cft1700_2005_16cfts_SR_mexico.bin
 ```
 and you’re done.
 
