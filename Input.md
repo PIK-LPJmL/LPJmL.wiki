@@ -12,7 +12,7 @@ want to look at \*.clm input files:
 \- use freadheader(…) to read the [climate input file header](input_header)    
 \- data is either stored as “YEARCELL” (band interleaved by pixel) or
 “CELLYEAR” (a mixture between BIP/BSQ, check in the code of cru2clm.c
-if you really need to know the format)
+if you really need to know the format). The “YEARCELL” format is no longer supported by the current version.
 
 ## Landuse
 
@@ -33,9 +33,9 @@ tree
 |                      |                                                 |                 |                       |                         |                    |                                                      |                                                 |
 | -------------------- | ----------------------------------------------- | --------------- | --------------------- | ----------------------- | ------------------ | ---------------------------------------------------- | ----------------------------------------------- |
 | **content**          | **examplary name**                              | **file format** | **data type\[size\]** | **data unit\[scaled\]** | **header\[size\]** | **number of bands**                                  | **comments**                                    |
-| coordinates          | grid.bin                                        | binary          | short\[2 bytes\]      | degree\[deg\*100\]      | yes\[43 bytes\]    | 2(lat,lon)\*67420 [grid cells](grid_cells)                 |                                                 |
-| [country code](country_code) | cow\_mg\_2006.bin                               | binary          | short\[2 bytes\]      | country ID              | yes\[43 bytes\]    | 2(countrycode, regioncode)\*67420 [grid cells](grid_cells) | country IDs can be found in include/managepar.h |
-| land-use             | cft1700\_2005\_irrigation\_systems\_64bands.bin | binary          | short\[2 bytes\]      | fraction\[\*1000\]      | yes\[43 bytes\]    | \[\[Crop functional types                            | ncft\]\]\*4\*67420 [grid cells](grid_cells)\*nyears   |
+| coordinates          | grid.bin                                        | binary          | short\[2 bytes\]      | degree\[deg\*100\]      | yes\[43 bytes\]    | 2(lon,lat)\*67420 [grid cells](grid_cells)                 |                                                 |
+| country code | cow\_full\_2018.bin                               | binary          | short\[2 bytes\]      | country ID              | yes\[43 bytes\]    | 2(countrycode, regioncode)\*67420 [grid cells](grid_cells) | country IDs can be found in include/managepar.h (currently 0...235) |
+| land-use             | cft1700\_2005\_irrigation\_systems\_64bands.bin | binary          | short\[2 bytes\]      | fraction\[\*1000\]      | yes\[43 bytes\]    | [crop functional types](Crop_functional_types) \*4\*67420 [grid cells](grid_cells)\*nyears   |
 
 Please see [compilation of land use datasets](compilation_of_land_use_datasets) for more
 information.
@@ -49,18 +49,12 @@ surfaces) described in page [grid cell mapping](grid_cell_mapping).
 |             |                      |                 |                       |                         |                    |                             |                                                                                                                                                                                         |
 | ----------- | -------------------- | --------------- | --------------------- | ----------------------- | ------------------ | --------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **content** | **examplary name**   | **file format** | **data type\[size\]** | **data unit\[scaled\]** | **header\[size\]** | **number of bands**         | **comments**                                                                                                                                                                            |
-| soil        | soil.bin             | binary          | char\[1 byte\]        | 0-9                     | no                 | 1\*67420 [grid cells](grid_cells) | soil parameters can be found in par/soil.par                                                                                                                                            |
-| (new) soil  | soil\_new\_67420.bin | binary          | char\[1 byte\]        | 1-13 (except for 10)    | no                 | 1\*67420 [grid cells](grid_cells) | new soil input data for latest LPJmL version including new hydrology and permafrost (which currently can be found in ISI-MIP branch), soil parameters can be found in par/soil\_new.par |
+| (new) soil  | soil\_new\_67420.bin | binary          | char\[1 byte\]        | 1-13 (except for 10)    | no                 | 1\*67420 [grid cells](grid_cells) | default soil input data since LPJmL version 4, soil parameters can be found in par/soil.par |
 
-Be aware: The classification in soil.bin differs from the one in
-soil\_new.par\!  
-Entries in soil.bin include 0 (-\> skip this grid cell) and the soil
-classes 1 to 14.  
-Class definitions in soil\_new.par range from 1 to 13.  
+Class definitions in soil.par range from 1 to 13.  
 That means that site specific adjustments of soil characteristics have
 to look for the class in soil.bin (say this is 4) and change the values
-in soil\_new.par for class x-1 (in the example
-3).
+in soil.par for class x-1 (in the example 3).
 
 ## Climate
 
@@ -71,9 +65,11 @@ in soil\_new.par for class x-1 (in the example
 | precipitation   | pre.clm            | binary          | short\[2 bytes\]      | mm/month                | yes\[38 bytes\]    | 12 months\*67420 [grid cells](grid_cells)\*nyears |                                         |
 | cloudiness      | cld.clm            | binary          | short\[2 bytes\]      | percent                 | yes\[38 bytes\]    | 12 months\*67420 [grid cells](grid_cells)\*nyears |                                         |
 | wet days        | wet.clm            | binary          | short\[2 bytes\]      | number of wet days      | yes\[38 bytes\]    | 12 months\*67420 [grid cells](grid_cells)\*nyears | important for [weather generator](weather_generator) |
+| long-wave net radiation | lwnet\_erainterim\_1901-2011.clm | binary | short\[2 bytes\] | W/m2 | yes \[43 bytes\] | 12 months\*67420 [grid cells](grid_cells)\*nyears | if running with USE_RADIATION |
+| short-wave downward radiation | swdown\_erainterim\_1901-2011.clm | binary | short\[2 bytes\] | W/m2 | yes \[43 bytes\] | 12 months\*67420 [grid cells](grid_cells)\*nyears | if running with USE_RADIATION |
 | CO2             | co2\_1901-2007.dat | ascii           | char\[1 byte\]        | ppmv                    | no                 | nyears                                      | global annual mean CO2 concentration    |
 
-<span class="underline">Sorting of the climate data</span>  
+### Sorting of the climate data
 The sorting of the monthly climate data and of the landuse data does not
 correspond to a standard file format but is a mixture of BSQ (band
 sequential) and BIP (band interleaved by pixel). You start with 12
@@ -85,7 +81,7 @@ This format is called „cellyear“ in the LPJ vocabulary and is the only
 format that is supported from LPJ-version 3.2 and above (“YEARCELL” =
 BIP has been used in previous LPJ-versions).
 
-<span class="underline">Source of climate data</span>  
+### Source of climate data
 [Climate Research Unit](http://www.cru.uea.ac.uk/) at the University of
 East Anglia ([CRU](CRU))  
 [Global Precipitation Climatology Centre](http://gpcc.dwd.de/) operated
@@ -101,30 +97,23 @@ On a daily time-scale:
 (1) DTR = Tmax - Tmin  
 (2) Tmean = Tmin + (DTR/2)
 
-<span class="underline">Available historical climate datasets</span>  
-CRU TS 3.10: Monthly data, spanning 1901-2009. Because of known errors
-in the precipitation, use with “gpcc\_cru09” precipitation and wet-day
-frequency. **-\>Currently default in input.conf (Feb. 2015)**  
-CRU TS 3.21: Monthly data, spanning 1901-2012. Also has known
-precipitation errors in some regions (northern Africa, Middle East).
-Therefore, combine with “gpcc\_v6” precipitation and wet-day
-frequency.  
-GSWP3: Daily data, spanning 1901-2010. Uses radiation instead of
-cloudiness. Preceded by 120 years of spin-up data (1781-1900).  
-PGFv2: Daily data, spanning 1901-2012. Uses radiation instead of
-cloudiness. Preceded by 120 years of spin-up data (1781-1900).  
-WATCH: Daily data, spanning 1901-2001. Uses radiation instead of
-cloudiness. Preceded by 120 years of spin-up data (1781-1900).  
-WATCH+WFDEI: Daily data, spanning 1901-2010. Uses radiation instead of
-cloudiness. Preceded by 120 years of spin-up data (1781-1900). Has a
-discontinuity at the transition from WATCH to WFDEI (1978-1979).
+### Other historical climate datasets
+The [Intersectoral Impact Model Intercomparison Project](https://www.isimip.org) provides a number of historical re-analysis datasets which can also be used with LPJmL: 
 
-<span class="underline">Available climate projections</span>  
-[Bias-corrected monthly CMIP3 data](Bias-corrected_monthly_CMIP3_data): Monthly data for 64 SRES/GCM
-combinations, spanning 1900-2099.  
-[Bias-corrected monthly CMIP5 data](Bias-corrected_monthly_CMIP5_data): Monthly data for 141 RCP/GCM
-combinations, spanning
-1900-2099.
+GSWP3: Daily data, spanning 1901-2010. Uses radiation instead of
+cloudiness.
+
+PGFv2: Daily data, spanning 1901-2012. Uses radiation instead of
+cloudiness.
+
+WATCH: Daily data, spanning 1901-2001. Uses radiation instead of
+cloudiness.
+
+WATCH+WFDEI: Daily data, spanning 1901-2010. Uses radiation instead of
+cloudiness. Has a discontinuity at the transition from WATCH to WFDEI (1978-1979).
+
+### Available climate projections
+The [Intersectoral Impact Model Intercomparison Project](https://www.isimip.org) also provides a number of bias-adjusted GCM projections from CMIP5.
 
 ## River-routing
 
@@ -143,7 +132,7 @@ combinations, spanning
 | ---------------------------------------- | ---------------------------------------------------------------------------------------------------------------- | --------------- | -------------------------------------------------------------------------------------------------- | ----------------------- | ------------------ | -------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
 | **content**                              | **examplary name**                                                                                               | **file format** | **data type\[size\]**                                                                              | **data unit\[scaled\]** | **header\[size\]** | **number of bands**                    | **comments**                                                                                                                         |
 | elevation                                | elevation.bin                                                                                                    | binary          | short\[2 bytes\]                                                                                   | m\[above sea level\]    | yes\[40 bytes\]    | 1\*2\[data type\]\*67420\[grid cells\] | mean elevation of grid cell                                                                                                          |
-| 5 grand infos about reservoirs worldwide | reservoir\_info\_grand5.bin (for use with STN network) and reservoirs\_grand\_DDM.bin (for use with DDM network) | binary          | int\[4 bytes\], float\[4 bytes\], float\[4 bytes\], int\[4 bytes\], int\[4 bytes\], int\[4 bytes\] | year,km³,km²,m          | yes\[35 bytes\]    | 6 \[one for each info\]                | for each grid cell: operational year, max.capacity of reservoir, area of reservoir in cell, installed capacity (MW), height, purpose |
+| 5 grand infos about reservoirs worldwide | reservoir\_info\_grand5.bin (for use with STN network) and reservoirs\_grand\_DDM.bin (for use with DDM network) | binary          | int\[4 bytes\], float\[4 bytes\], float\[4 bytes\], int\[4 bytes\], int\[4 bytes\], int\[4 bytes\], int\[4 bytes\], int\[4 bytes\], int\[4 bytes\], int\[4 bytes\] | year,km³,km²,m          | yes\[35 bytes\]    | 10 \[one for each info\]                | for each grid cell: operational year, max.capacity of reservoir, area of reservoir in cell, installed capacity (MW), height, main purpose, secondary purpose (there are 5 bands reserved for purpose although only the first two are currently used with the rest empty) |
 
 ## Spitfire
 
