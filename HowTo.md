@@ -2,10 +2,6 @@
 
 [[_TOC_]]
 
-Check the [LPJmL introduction crash course](LPJmL_introduction_crash_course) powerpoint
-presentations which give you an overview of LPJmLs internal structure.
-They are also a good read before you start compiling and using the code.
-
 ## Linux Terminal Commands
 
 If you are working on a unix Computer, you are probably already familiar
