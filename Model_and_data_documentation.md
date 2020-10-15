@@ -2,8 +2,6 @@
 
 LPJmL4 requires a number of technical steps before you can get started. An overview is provided on this page. Since the model simulates a substantial amount of processes, the aim of this wiki is to provide a decent model description. Please help to update and improve it regularly and be part of the LPJmL community -many thanks!
 
-If you are starting to work with LPJmL4, perhaps this [LPJmL introduction crash course](LPJmL_introduction_crash_course) is useful for you. You may also want to look at the [Tutorials](Tutorials).
-
 ## Technical documentation   
 The [LPJmL technical documentation](LPJmL_technical_documentation) lists quite a number of [HowTo](HowTo) find   
 
