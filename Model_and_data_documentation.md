@@ -31,7 +31,8 @@ Model quality, i.e. [Benchmarking](Benchmarking), is maintained via these script
 
 See also out list of [Validation data](Validation_data) used. 
 
-The following list describes existing [Input](Input) data or how new ones can be created   
+The following list describes existing [Input](Input) data or how new ones can be created. Note that none of these are included in the LPJmL code release and they are not accessible outside of the PIK infrastructure. The LandInG toolbox (https://github.com/PIK-LPJmL/LandInG) can be used to generate all basic inputs required to run LPJmL except for climate inputs.
+   
 * [Adding new input files](Adding_new_input_files)
 * [Bias-corrected monthly CMIP3 data](Bias-corrected_monthly_CMIP3_data)
 * [Bias-corrected monthly CMIP5 data](Bias-corrected_monthly_CMIP5_data)
