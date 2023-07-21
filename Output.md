@@ -77,7 +77,7 @@ order issues)
 \- most image processing programs have an option to import binary data
 (but they usually need it in a rectangular grid, see point 9 b)
 
-\- R can read binary data
+\- R can read binary data. We now offer the [lpjmlkit](https://github.com/PIK-LPJmL/lpjmlkit) R package to help with reading both LPJmL input and output files. If you want to use lpjmlkit consider changing the output format from `RAW` to `CLM` in `lpjml.conf`/`lpjml.js` so that the necessary metadata about number of cells, number of bands etc. are included in files.
 
 \- ArcView / ArcGIS: they DO read binary input data, but the online help
 system will not tell you … You need to specify a header with data type,
