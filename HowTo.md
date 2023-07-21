@@ -131,6 +131,11 @@ its parameters to your needs. The three main files for this are:
 year), **input.conf** (setup of regional input files like climate, or
 landuse patterns) and **param.conf** (global model parameters).
 
+**Note that the model code does not include any input files like climate or
+landuse patterns. Unless you run LPJmL on the PIK infrastructure you will
+have to create all required input files yourself and update the paths to
+these files in the respective `input.conf` file.**
+
 \* change lpjml.conf to specify
 
 **** the location of parameter files and part of the input
