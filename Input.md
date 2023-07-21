@@ -3,6 +3,8 @@
 We don't provide any input data, as these may be subject to license restrictions.
 So you will have to generate your own input data sets. Here's some information on which are needed and how these look like.
 
+The LandInG toolbox (https://github.com/PIK-LPJmL/LandInG) can be used to generate all basic inputs required to run LPJmL except for climate inputs.
+
 All input data needs to be stored in the same order as the input grid.
 
 Data can be converted to .clm from plain binary input files (BIP) with
